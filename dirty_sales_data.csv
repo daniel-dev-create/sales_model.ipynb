@@ -1,0 +1,301 @@
+order_id,customer_name,order_date,product,quantity,unit_price,region,sales_rep
+20603,Joke Quadri,2023-10-11,Mouse,2,25.66,Centre,Chinwe Eze
+90285,Frank Udoh,2023-11-09,Keyboard,13,51.08,West,David Musa
+42426,Ike Mohammed,2023-12-10,Keyboard,16,$49.15,North,fatima yusuf
+84715,VICTOR OKAFOR,2023-04-17,USB Hub,7,33.96,Central,Chinwe Eze
+81539,ZARA DIKE,2023-06-18,Headset,8,79.31,North,David Musa
+41363,Efe  Thomas,05-16-2023,Docking Station,14,$118.34,NORTH,Chinwe Eze
+46455,BISI UDOH,208-04-22,KEYBOARD,18,$39.86,North,Tunde Bello  
+78109,Frank Zubair,2023-12-16,Laptop,13,490.76,West,David Musa
+40447,quincy adeyemi,2023-11-20,Monitor,14,222.06,North,David Musa
+50585,Irene Lawal,2023-05-05,Mause,18,N24.96,East,Chinwe Eze
+33846,JOKE RAJI,2023-05-05,Webcam,17,62.75,South,Chinwe Eze
+52415,yemi lawal,2023-02-25,Docking Station,8,134.57,West,David Musa
+67227,Quincy Raji,2023-07-07,Laptop,2,395.99,South,Emeka Nwosu
+10899,Quincy  Xavier,2023-02-02,Mouse,7,23.63,West,david musa
+40911,bob thomas,2023-05-13,Keybord,19,-41.86,Central,Chinwe Eze
+25070,Mike  Raji,2023-11-20,Docking Station,12 units,117.47,central,Chinwe Eze
+24195,Chidi Quadri,2023-10-27,Lapttop,16,446.78,West,amaka obi
+57297,Sam Salisu,01-19-2023,Keyboard,1,$38.66,Central,Tunde Bello
+28468,Femi Dike,2023-03-09,Mouse,3,22.37,South,Fatima Yusuf
+89697,IKE LAWAL,2023-11-18,MONITOR,9.0,247.76,west,
+91135,Yemi Vincent,26/11/2023,Docking Station,17 units,$130.89,,Tunde Bello
+63136,Mike Chukwu,2023-08-19,Keyboard,18,47.04,central,Amaka Obi
+42346,eve udoh,2023-10-23,Mouse,-16,27.58,central,Tunde Bello
+38198,James Udoh,2023-12-10,USB Hub,10,39.84,North,emeka nwosu
+28609,Henry Johnson,2023-02-08,USB Hub,2 units,33.24,Central,Fatima Yusuf
+10910,xena adeyemi,2023-06-17,Headsett,6,85.74,Nroth,FATIMA YUSUF
+20928,james peters,18/11/2023,Docking Station,10,121.03,East,  Amaka Obi
+48529,Zara Zubair,2023-11-20,Monitor,10,246.40,north,Chinwe Eze
+15374,Lola Hassan,206-09-08,Keyboard,3,46.84,South,Emeka Nwosu
+75157,GRACE OKAFOR,2023-01-08,Laptop,15, 478.48 ,East,Fatima Yusuf
+47763,Yemi Thomas,02/10/2023,Labtop,0,398.41,Central,
+96817,Tina Williams,205-01-04,Headset,-3,$73.73,East,Emeka Nwosu  
+46260,Nancy Yakubu,03/22/2023,USB Hub,19, 34.14 ,North,Chinwe Eze
+92833,  Ike Mohammed  ,2023-12-27,Keyboard,17,42.54,WEST,Chinwe Eze
+50375,Joke Lawal,2023-04-27,Mouse,9,N24.69,NORTH,
+10688,Rita Lawal,2023-06-17,Monitor,0,230.45,North,Chinwe Eze
+64766,Rita  Dike,2023-11-28,Monitor,13,199.90,North,David Musa
+51627,Joke Salisu,2023-03-07,monitor,14,193.78,Centre,Emeka Nwosu
+74479,Ugo Fashola,25/01/2023,Monitor,,210.99,South,  Fatima Yusuf
+94654,Eve Kingsley,2023-03-15,Moniter,-18,205.68,Wets,Fatima Yusuf
+81687,Chidi Udoh,2023-09-20,Keyboard,16,$50.30,South,David Musa
+68832,IKE CHUKWU,2023-05-26,Monitor,12,228.46,Central,Chinwe Eze
+92330,Bisi Xavier,27-12-2023,USB hub,11,,East,Fatima Yusuf
+41591,Gift Ibrahim,2023-08-17,Keyboard,-17,-43.21,Central,Amaka Obi
+29862,Alice Zubair,02-10-2023,Headset,4,81.58,Central,  Amaka Obi
+70802,Bisi Mohammed,2023-10-03,USB Hub,10,$32.03,Central,Chinwe Eze
+15076,SAM OKAFOR,2023-02-23,Webcam,,N/A,South,fatima yusuf
+66460,Gift Hassan,12/11/2023,USB Hub,0,33.90,South,David Musa
+52489,Irene Lawal,2026-04-15,Laptop,5,422.89,,Tunde Bello
+87504,Ugo Quadri,2023-12-14,Keyboard,3,38.45,west,Amaka Obi
+35505,  Quincy Ibrahim  ,12/04/2023,Webcam,3,61.92,East,Fatima Yusuf
+34019,henry johnson,2023-07-20,Monitor,,233.67,,Emeka Nwosu
+78451,wale yakubu,08/11/2023,Webcam,17,57.15,South,David Musa
+80270,  Zara Xavier  ,2023-11-12,Keyboard,3,44.43,North,Emeka Nwosu
+22944,James Udoh,2023-08-17,USB hub,,35.39,South,Emeka Nwosu
+73589,FEMI CHUKWU,2023-12-22,keyboard,18,41.70,North,Emeka Nwosu
+30703,Gift Yakubu,2023-09-14,Mouse,3,-28.51,West,Emeka Nwosu
+69025,  Victor Kingsley  ,2023-03-07,Laptop,-7,,Central,Tunde Bello
+63309,BISI HASSAN,2023-04-28,USB Hub,5,35.90,Central,Fatima Yusuf
+24672,Ugo Vincent,,Moniter,,242.62,West,Tunde Bello
+23587,Lola Bakare,2023-07-15,USB Hub,19,37.91,South,David Musa
+68786,Mike Adeyemi,2023-07-03,Mouse,0,N26.96,Centre,
+75340,Dele Xavier,2023-07-07,Webcam,19,62.11,South,Amaka Obi
+76485,frank thomas,12-20-2023,Mouse,10,23.82,Est,David Musa
+82145,Bisi Bakare,2023-05-04,Headsett,18.0,84.42,Central,
+88074,Ike Nwosu,2023-12-21,USB Hub,7,31.09,North,Fatima Yusuf
+10622,Ugo Nwosu,2023-02-03,Docking Station,20,122.92,EAST,Tunde Bello
+34029,Bisi Kingsley,2023-06-28,Docking Station,6,-139.08,,  Fatima Yusuf
+48582,Henry Quadri,2023-12-23,LAPTOP,0,386.07,,Tunde Bello
+24150,LOLA RAJI,2023-12-11,Laptop,4,420.43,South,Amaka Obi
+25111,YEMI YAKUBU,2023-12-08,Docking Station,10,126.13,East,Tunde Bello
+72833,James Lawal,2023-10-14,Docking Station,15,133.75,North,Tunde Bello
+68809,Oscar Raji,206-07-16,Mause,9,28.03,South,Amaka Obi
+41489,Wale Garba,205-12-04,Keyboard,14.0,46.73,Central,Emeka Nwosu
+47016,Mike Nwosu,2023-07-02,Docking Station,1,,South,TUNDE BELLO
+57317,BOB KINGSLEY,24/07/2023,Monitor,15.0,201.96,WEST,David Musa
+64278,Hana Williams,2023-05-11,Headset,15,81.40,North,Fatima Yusuf
+47232,Irene Williams,17/03/2023,MOUSE,,26.64,Central,AMAKA OBI
+19044,Victor Garba,2023-04-16,Docking Station,20,118.55,Centre,Emeka Nwosu
+88771,MIKE OKAFOR,03-17-2023,Keyboard,12,,East,Fatima Yusuf
+16795,Kemi Lawal,205-07-11,Headset,7,,West,Amaka Obi
+88758,Alice Zubair,02-10-2023,Headset,4,81.58,Central,  Amaka Obi
+11183,rita nwosu,2023-08-10,Laptop,11,$456.48,West,
+70943,KEMI VINCENT,2023-12-25,keyboard,11,50.73,CENTRAL,Emeka Nwosu
+83770,PRIYA NWOSU,2023-07-18,Mouse,6,25.56,West,Amaka Obi
+99700,Henry Kingsley,2023-09-27,Monitor,17,,Central,Amaka Obi
+86576,VICTOR ZUBAIR,2023-01-27,Headset,2 units,91.17,East,Chinwe Eze
+71994,Ugo Ibrahim,12-15-2023,USB Hub,7,-33.95,Wets,David Musa
+64689,hana johnson,2023-09-04,Keyboard,15,44.40,Nroth,Chinwe Eze
+99410,bisi nwosu,2023-09-25,Docking Station,18,130.31,Souht,Chinwe Eze
+95671,oscar peters,2023-01-21,Docking Station,4,117.51,Souht,Fatima Yusuf
+21210,Mike Mohammed,208-12-14,Lptop,3,402.83,East,FATIMA YUSUF
+32240,  Chidi Lawal  ,2023-12-10,Docking  Station,9,139.04,Soutth,Tunde Bello
+35796,  Victor Chukwu  ,2023-10-18,Headeset,7,90.82,East,
+22142,Xena Vincent,2023-06-12,Keyboard,14,43.32,East,Tunde Bello
+15435,Xena Fashola,2023-11-11,USB  Hub,16,N/A,South,
+16491,DAVID RAJI,2023-08-07,Laptop,4,405.73,South,Amaka Obi
+50785,Oscar Xavier,2023-10-04,Monitor,-5,219.72,North,tunde bello
+48585,TINA OKAFOR,2023-04-05,Mouse,4,N26.98,South,Tunde Bello
+66399,Joke Chukwu,207-06-23,Mous,12,23.83,Est,amaka obi
+43095,Gift Vincent,2023-12-22,Webcam,10,56.03,Central,Emeka Nwosu
+75400,Oscar Ekwueme,03/23/2023,Laptop,3.0,443.41,Central,Chinwe Eze
+16173,Eve  Quadri,04/09/2023,Laptop,-19,390.55,Central,Emeka Nwosu
+19412,Grace Yakubu,2023-06-01,Laptop,7,462.27,East,Amaka Obi
+79850,XENA DIKE,08-06-2023,USB Hub,15,34.41,North,Fatima Yusuf
+46625,Quincy  Lawal,2023-09-04,Headset,5,90.27,West,  Chinwe Eze
+55671,Frank Fashola,07/28/2023,Headsett,6,N77.97,West,Chinwe Eze
+38451,GIFT ADEYEMI,2023-04-10,Laptop,-7,477.8,East,Emeka Nwosu
+20901,Dele Yakubu,2023-05-09,Headset,6,75.46,North,Emeka Nwosu
+83308,Lola Raji,2023-06-08,Docking Station,4,145.11,,Amaka Obi
+26210,Alice Yakubu,05-06-2023,Keyboard,18, 45.49 ,East,CHINWE EZE
+65194,Xena  Raji,2023-07-23,Laptop,1,478.47,West,chinwe eze
+34490,Henry Dike,2023-06-01,Monitor,,252.85,South,Fatima Yusuf
+61211,Grace Ibrahim,2023-05-09,Docking Station,4,126.18,east,David Musa
+84433,Dele Bakare,2023-06-17,Monitor,20,232.26,,emeka nwosu
+44837,Gift Okafor,2023-04-21,Mouse,1,-26.06,North,emeka nwosu
+49398,David  Ibrahim,2023-07-27,Mouse,9 units,$24.35,,Emeka Nwosu  
+32488,  Hana Xavier  ,2023-09-15,Mouse,11,23.92,Est,Tunde Bello
+38062,ike salisu,2023-03-19,Docking Station,1,121.93,Central,
+54648,Carol Kingsley,03/02/2023,Docking Station,11,N136.65,WEST,David Musa
+29762,James Kingsley,08/10/2023,mouse,8,24.67,West,Chinwe Eze
+34209,Lola Hassan,2023-01-07,Mouse,12,23.69,Central,Chinwe Eze
+10535,grace mohammed,2023-10-23,Laptop,1,,West,
+41552,Priya Johnson,2026-10-16,DOCKING STATION,4,N130.90,West,Tunde Bello
+89955,Xena Peters,2023-04-01,Monitor,3, 193.07 ,east,Emeka Nwosu
+79581,Hana Ekwueme,06/07/2023,Docking Station,17,114.97,South,Chinwe Eze
+14562,ZARA DIKE,2023-06-18,Headset,8,79.31,North,David Musa
+78482,Ugo Fashola,2023-04-26,USB Hub,18,,Souht,David Musa
+32938,Wale  Zubair,2023-11-23,LAPTOP,12,N494.68,North,FATIMA YUSUF
+33165,Wale Thomas,2023-03-11,Headset,4,79.12,East,EMEKA NWOSU
+51924,IKE HASSAN,2023-03-08,Docking  Station,1,130.37,Central,Chinwe Eze
+69036,frank quadri,,Laptop,2,438.40,South,Emeka Nwosu
+52971,IRENE JOHNSON,206-05-08,Mouse,5,$23.03,Central,Amaka Obi
+80719,Alice Nwosu,2023-01-27,Headset,2,84.92,East,David Musa
+10981,FEMI XAVIER,2023-09-12,Laptop,16,$476.90,West,Tunde Bello
+52875,yemi kingsley,2023-06-26,Mouse,,24.45,Eastt,Fatima Yusuf
+62491,chidi xavier,2023-04-14,USB Hub,11,33.63,North,Fatima Yusuf
+91412,xena yakubu,2023-09-28,mouse,13,,East,Tunde Bello
+44709,Priya  Raji,2023-05-11,Labtop,-20, 385.29 ,central,TUNDE BELLO
+39831,Yemi  Dike,2023-03-20,Monitor,0,240.00,East,david musa
+42085,KEMI CHUKWU,2023-09-13,Laptop,10,509.71,West,Amaka Obi
+33084,Hana Hassan,2023-06-12,Laptop,0,,CENTRAL,David Musa
+28356,Carol Kingsley,209-09-19,Mous,,23.36,East,Amaka Obi
+22534,Dele Mohammed,2023-11-19,Laptop,8,$454.55,North,David Musa  
+41389,CHIDI MOHAMMED,2026-11-06,Docking Station,13 units,$127.85,Central,EMEKA NWOSU
+74906,quincy quadri,10/08/2023,Monitor,7,242.49,West,  Amaka Obi
+84439,DAVID JOHNSON,2023-09-10,Docking Station,1,144.48,Eastt,Emeka Nwosu
+30004,Henry Xavier,2023-03-12,Monitor,7.0,196.07,East,
+90404,Grace Raji,207-04-28,Laptop,17,415.52,East,CHINWE EZE
+93334,Oscar Chukwu,2023-09-23,Headset,4,88.37,South,Fatima Yusuf
+22026,  Irene Bakare  ,16-09-2023,usb hub,7,35.08,East,Amaka Obi
+92447,Bob Garba,2023-10-03,Monitor,10,$190.38,North,Emeka Nwosu
+63332,Victor Xavier,09-23-2023,Laptop,19,N/A,Central,Emeka Nwosu
+73356,Quincy Mohammed,2023-01-14,Mouse,5,22.26,North,David Musa
+70534,Eve Nwosu,2023-10-18,headset,6,70.47,North,David Musa
+93928,Hana Lawal,09/23/2023,Monitor,3,224.03,East,Emeka Nwosu
+84749,  Sam Hassan  ,2023-11-23,USB Hub,8.0,31.17,Eastt,David Musa
+99547,priya peters,2023-06-22,Docking Station,7,112.44,NORTH,CHINWE EZE
+29567,Priya  Williams,2023-01-16,Webcam,19,54.31,North,Fatima Yusuf
+10987,Efe Lawal,2023-09-23,Monitor,15,-230.33,East,Chinwe Eze
+92396,Femi Yakubu,15-05-2023,Mouse,12,26.96,South,Chinwe Eze
+72200,Efe Ibrahim,2023-07-24,Headset,3,$90.33,West,Fatima Yusuf
+17598,JAMES GARBA,03/06/2023,Monitor,15,-192.3,North,  Tunde Bello
+56779,James Kingsley,2023-05-13,Monitor,5,$249.28,South,Tunde Bello
+49615,Gift Adeyemi,2023-04-21,Headset,9,84.12,Central,David Musa
+18956,Hana Peters,,Keyboard,14,48.26,North,Emeka Nwosu
+92068,Bisi Kingsley,2023-12-09,Headset,4,72.88,West,Amaka Obi
+21812,Femi Bakare,2023-12-07,Mouse,17,26.27,East,Tunde Bello
+93258,david fashola,2023-02-20,Laptop,6,487.92,Central,Chinwe Eze
+96249,Lola Xavier,2023-05-26,USB Hub,14,38.83,,Emeka Nwosu
+53339,  Mike Udoh  ,2023-10-18,Headset,,79.80,south,david musa
+59138,Kemi Okafor,2023-09-16,Laptop,2,405.25,South,Emeka Nwosu
+65362,Mike Williams,2023-06-28,Lapttop,,409.03,North,Fatima Yusuf
+37017,Femi Adeyemi,2023-09-11,Docking Station,4,146.35,west,Tunde Bello
+84261,James Xavier,2023-08-18,USB Hub,0,37.90,East,David Musa
+23678,UGO RAJI,2023-04-11,USB Hub,,31.13,West,  Emeka Nwosu
+96906,Eve Quadri,2023-03-02,Laptop,7,417.94,Central,Amaka Obi
+63182,Chidi Xavier,,Keyboard,14,40.86,South,David Musa
+73730,alice okafor,2023-06-17,Mouse,16,,West,Amaka Obi
+36456,EFE SALISU,2023-01-07,LAPTOP,15,486.68,Central,Tunde Bello
+64605,Bisi Quadri,2023-06-14,Mause,2 units,N23.62,East,CHINWE EZE
+28871,Yemi Adeyemi,06-11-2023,Webecam,12,62.57,Central,
+72744,zara lawal,2023-10-01,Laptop,3,453.96,Central,Tunde Bello  
+19421,Alice Ibrahim,06-28-2023,Monitor,7,231.71,East,Amaka Obi
+96254,  Wale Thomas  ,2023-05-01,Mouse,0, 21.69 ,West,Fatima Yusuf  
+70874,Eve Lawal,2023-04-14,Headset,5,71.70,West,Amaka Obi
+19979,quincy bakare,2023-11-25,Headset,17,$72.55,West,Tunde Bello
+43232,dele okafor,03/22/2023,WEBCAM,6,62.77,Central,Amaka Obi
+73234,Ugo Peters,2023-12-27,Laptop,3,N444.81,West,David Musa  
+92212,Efe Lawal,2023-09-23,Monitor,15,-230.33,East,Chinwe Eze
+87064,Irene Fashola,2023-06-02,Headeset,11,89.25,WEST,Amaka Obi
+97127,Efe Nwosu,2023-12-07,Monitor,15,216.16,Central,Chinwe Eze
+30922,  Priya Adeyemi  ,23-01-2023,Mause,20,22.83,North,Amaka Obi
+38824,Kemi  Thomas,2023-12-13,Keyborad,-17,46.33,East,TUNDE BELLO
+48726,CHIDI EKWUEME,2023-07-26,Monitor,12,N193.00,East,Emeka Nwosu
+20393,IKE HASSAN,2023-11-23,USB Hub,7,38.20,South,
+41458,Joke Hassan,2023-03-28,Docking Station,15,N/A,West,
+59517,Grace Kingsley,07/04/2023,Docking  Station,13,$134.00,South,Amaka Obi
+28357,Joke Zubair,2023-09-09,WEBCAM,12,53.72,East,AMAKA OBI
+33060,Efe Ibrahim,2023-07-24,Headset,3,$90.33,West,Fatima Yusuf
+94398,Kemi  Fashola,2023-02-09,Docking Station,5,145.78,CENTRAL,Chinwe Eze
+97786,Oscar Udoh,2023-01-18,Mouse,2, 27.22 ,,Amaka Obi
+39740,Victor Vincent,2023-01-25,Mouse,,24.39,North,Tunde Bello
+57946,Priya Okafor,2023-07-22,monitor,15,-192.87,north,  David Musa
+71615,  Lola Xavier  ,2023-10-10,Mouse,14,26.93,East,Fatima Yusuf
+35839,Xena  Ekwueme,01/07/2023,Laptop,16,438.19,South,  Amaka Obi
+98795,Lola Yakubu,2023-10-09,webcam,4,63.43,West,DAVID MUSA
+81362,Bob Dike,2023-12-20,Keyboard,9,40.11,West,DAVID MUSA
+11578,BOB KINGSLEY,2023-09-04,Docking Station,17, 118.95 ,South,
+71684,Joke  Dike,2023-02-04,Mouse,11,28.26,SOUTH,David Musa
+34864,ugo xavier,2023-02-23,Lapttop,13 units,,Wets,Chinwe Eze
+74057,Zara Raji,2023-12-16,USB Hub,7,30.22,South,Fatima Yusuf
+87866,Gift Xavier,2023-03-25,Keyboard,9,41.47,South,Tunde Bello
+16149,eve ekwueme,2023-02-17,Usb Hub,4,36.56,North,Chinwe Eze
+43512,KEMI HASSAN,2023-10-04,Docking Station,3,N147.83,South,Tunde Bello
+53108,Lola  Okafor,09/25/2023,Monitor,7,202.13,West,
+60768,Yemi Okafor,2023-11-12,Monitor,14,201.13,Est,Tunde Bello
+30858,Femi Udoh,2023-10-01,Monitor,20,193.77,North,Chinwe Eze
+62550,YEMI RAJI,2023-04-25,Headset,0,90.40,North,EMEKA NWOSU
+68137,Frank  Xavier,08-09-2023,Webcam,11,57.10,SOUTH,Amaka Obi  
+46730,Bob Chukwu,12-17-2023,USB Hub,12,N33.08,,Tunde Bello
+83811,Quincy Yakubu,,Monitor,18,225.82,EAST,David Musa
+39226,sam bakare,2023-12-19,Docking Station,14,-129.42,east,David Musa
+74325,DAVID UDOH,2023-05-05,USB Hub,5,,,Chinwe Eze
+81443,Mike Peters,2023-11-10,Mouse,9,27.37,Central,Fatima Yusuf
+49154,  Frank Yakubu  ,2026-07-03,Docking Station,12,147.23,West,Amaka Obi
+81097,yemi udoh,2023-07-25,USB Hub,6,30.42,Central,David Musa
+13560,Eve Thomas,2023-01-15,Webcam,8,$56.07,South,Emeka Nwosu
+90602,FRANK QUADRI,2023-03-08,USB Hub,19,38.14,South,
+59350,joke lawal,2023-11-22,Webcam,18,63.25,West,Fatima Yusuf
+16144,Kemi Zubair,03/14/2023,Webcam,3,63.90,Nroth,Chinwe Eze
+80017,Alice Yakubu,2023-04-28,Mouse,,N21.98,Central,CHINWE EZE
+86972,Alice Chukwu,,Mouse,18.0,,West,  Emeka Nwosu
+60246,Bob Nwosu,27-11-2023,Keyboard,20,39.66,South,Amaka Obi
+71791,Femi Xavier,17-05-2023,webcam,17,61.26,North,Chinwe Eze
+53748,hana hassan,08/21/2023,USB Hub,8,38.74,East,Amaka Obi
+31319,Oscar Hassan,2023-09-09,Monitor,5,250.71,Norht,Chinwe Eze
+74697,Henry Salisu,2023-04-05,Keyboard,15,39.67,Central,David Musa
+93567,ugo udoh,2023-09-21,Headset,16,75.04,North,Emeka Nwosu
+68416,LOLA UDOH,2023-04-18,Headset,9,82.19,West,Emeka Nwosu
+10217,Mike Lawal,2023-03-04,Monitor,20,-209.61,North,David Musa
+87232,Grace Hassan,2023-10-08,keyboard,10,47.02,South,Emeka Nwosu
+96087,Ugo Chukwu,,Webcam,4,53.10,East,David Musa
+67187,Oscar Hassan,2023-01-04,Headset,7,-80.48,Central,Chinwe Eze
+91422,RITA HASSAN,2023-12-18,USB Hub,11,36.62,East,Fatima Yusuf
+24164,nancy chukwu,2023-07-16,Monitor,6,$214.00,North,Fatima Yusuf
+88716,EFE THOMAS,2026-06-16,Webcam,3,51.82,South,Tunde Bello
+32344,Efe Lawal,2023-10-04,USB Hub,-14,31.86,South,Amaka Obi
+53285,ike chukwu,2023-12-25,MOUSE,15,28.19,South,FATIMA YUSUF
+34003,  Priya Zubair  ,2023-01-20,Docking Station,,126.88,EAST,Fatima Yusuf  
+91428,Alice Ekwueme,2023-12-04,Docking Station,2,121.49,North,  Emeka Nwosu
+60944,Kemi Hassan,2023-10-14,USB Hub,8,N38.79,North,EMEKA NWOSU
+27963,Yemi Salisu,2023-02-19,Headset,18,$88.01,North,Emeka Nwosu
+97242,Hana Raji,11-01-2023,USB Hub,9,37.77,North,David Musa
+29889,Chidi  Adeyemi,2023-11-02,Keyboard,11,50.76,Central,Chinwe Eze  
+79878,Carol Mohammed,2023-01-15,Headset,,77.67,,Fatima Yusuf
+61223,Yemi Thomas,2023-10-19,Mouse,9,N26.19,Central,
+17126,Mike Quadri,2023-04-20,Mause,0,24.80,Central,Fatima Yusuf
+74682,Mike Williams,2023-02-09,Docking Station,16,149.35,Central,
+59980,  Alice Xavier  ,2023-02-15,Laptop,13,390.28,EAST,David Musa
+72137,Mike Lawal,2023-02-28,Lptop,16,431.27,South,FATIMA YUSUF
+85593,Hana Yakubu,2023-09-14,USB Hub,20,37.65,North,Emeka Nwosu
+62952,quincy yakubu,2023-02-13,USB Hub,-6,,West,Tunde Bello
+43060,James Williams,2023-04-03,usb hub,-18,36.49,Central,David Musa
+45760,  Wale Okafor  ,2023-12-15,USB Hub,4,N33.89,west,Emeka Nwosu
+25630,Victor Vincent,2023-01-25,Mouse,,24.39,North,Tunde Bello
+67133,Carol Ekwueme,2023-09-20,Monitor,19,$231.05,east,Emeka Nwosu
+12489,Joke Peters,2023-12-23,Keyboard,14, 46.61 ,,FATIMA YUSUF
+11905,Wale Kingsley,04/02/2023,Mous,9 units,21.89,East,  Amaka Obi
+94733,Carol Vincent,06-05-2023,Docking Station,16,135.37,Cenral,David Musa
+41676,Victor Garba,2023-03-12,LAPTOP,17,417.72,West,David Musa
+35694,Lola Yakubu,2023-02-26,Keyboard,6,42.62,Central,Amaka Obi
+40963,Grace Udoh,2023-01-08,Headset,10,75.73,South,fatima yusuf
+71756,Victor Williams,2023-05-09,USB Hub,18,32.15,West,emeka nwosu
+31901,Bob Thomas,2023-08-03,Laptop,8,394.17,North,Chinwe Eze
+10147,victor johnson,2023-06-28,Headset,10,91.65,North,David Musa
+36371,Xena Udoh,2023-10-23,Headset,19,79.15,North,Fatima Yusuf  
+75393,  Frank Bakare  ,2023-01-25,Docking Station,20,,Central,David Musa
+45982,Ugo Kingsley,208-05-24,usb hub,,38.30,South,
+80905,David  Ibrahim,2023-07-27,Mouse,9 units,$24.35,,Emeka Nwosu  
+51841,bisi thomas,2023-02-11,Mouse,8 units,28.71,East,Tunde Bello
+45937,Bisi Xavier,2023-07-17,Headset,4,68.44,Central,EMEKA NWOSU
+55523,Henry Thomas,2023-01-01,USB  Hub,4,29.95,West,
+70907,Chidi Okafor,2023-05-18,Laptop,20,403.06,West,
+96796,NANCY GARBA,02-23-2023,Webcam,4,56.00,Central,Chinwe Eze
+86276,QUINCY CHUKWU,01/09/2023,Webcam,7,N/A,East,fatima yusuf
+40211,wale lawal,2023-03-21,Laptop,15,411.13,North,Chinwe Eze
+95939,Efe Mohammed,2023-05-01,WEBCAM,-8,65.34,Norht,David Musa
+46684,  Lola Peters  ,2026-03-14,Webcam,5,66.62,North,Chinwe Eze
+37654,DAVID JOHNSON,2023-09-10,Docking Station,1,144.48,Eastt,Emeka Nwosu
+21208,Dele Bakare,2023-06-17,Monitor,20,232.26,,emeka nwosu
+29897,efe fashola,2023-12-04,Monittor,1,193.06,Cental,David Musa
+28337,Carol Vincent,2023-07-25,Headset,9,83.29,Central,Fatima Yusuf
+96781,Irene Kingsley,2023-08-06,Webecam,4,56.58,Eastt,tunde bello
+57306,Frank Hassan,2023-04-22,Headset,,,North,David Musa
+83704,CAROL BAKARE,2023-10-10,Laptop,9,$392.07,North,David Musa
+63555,Frank Yakubu,14-11-2023,Docking Station,17,120.88,Souht,Tunde Bello
+64240,Lola Salisu,2023-09-01,docking station,14,118.86,North,Amaka Obi
+64703,Victor Xavier,2023-05-02,Headset,5,89.95,north,Emeka Nwosu
+21948,  Bisi Bakare  ,2023-06-14,Headset,1,68.47,North,Chinwe Eze

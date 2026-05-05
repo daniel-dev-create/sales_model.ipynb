@@ -1,0 +1,49 @@
+[build-system]
+requires = ["setuptools>=45", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "election-predictor"
+version = "1.0.0"
+description = "Nigeria 2027 Presidential Election Prediction Model - Machine Learning Package"
+readme = "README.md"
+requires-python = ">=3.8"
+license = {text = "MIT"}
+authors = [
+    {name = "Election Data Science Team", email = "team@electionpredictions.ng"}
+]
+keywords = ["election", "prediction", "nigeria", "2027", "machine-learning", "random-forest"]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+    "Topic :: Scientific/Engineering :: Information Analysis",
+]
+
+dependencies = [
+    "pandas>=1.3.0",
+    "numpy>=1.21.0",
+    "scikit-learn>=0.24.0",
+    "matplotlib>=3.4.0",
+    "seaborn>=0.11.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/daniel-dev-create/election-predictor"
+Repository = "https://github.com/daniel-dev-create/election-predictor.git"
+Issues = "https://github.com/daniel-dev-create/election-predictor/issues"
+Documentation = "https://election-predictor.readthedocs.io"
+
+[tool.setuptools]
+packages = ["election_predictor"]
+
+[tool.setuptools.package-data]
+election_predictor = ["trained_models/*.pkl"]

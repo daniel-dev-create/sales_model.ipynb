@@ -1,0 +1,100 @@
+outage_id,outage_date,region,outage_type,duration_hours,affected_customers_pct,root_cause,resolved
+OUT00001,2023-01-24,North,Degraded Service,0.9,26.6,Cyber Incident,1
+OUT00002,2023-01-29,Central,Degraded Service,6.5,42.5,Planned Maintenance,1
+OUT00003,2023-01-29,East,Total Outage,4.4,79.2,Cyber Incident,1
+OUT00004,2023-01-16,South,Partial Outage,2.7,69.0,Software Bug,1
+OUT00005,2023-01-13,South,Total Outage,6.9,49.3,Natural Disaster,1
+OUT00006,2023-01-11,Central,Degraded Service,1.6,79.7,Natural Disaster,1
+OUT00007,2023-01-07,Central,Partial Outage,4.5,12.3,Hardware Failure,1
+OUT00008,2023-02-10,East,Degraded Service,3.4,17.7,Power Outage,1
+OUT00009,2023-02-03,Central,Degraded Service,5.6,37.2,Planned Maintenance,1
+OUT00010,2023-02-17,Central,Total Outage,2.6,17.1,Software Bug,1
+OUT00011,2023-02-15,East,Total Outage,3.9,55.9,Power Outage,1
+OUT00012,2023-02-05,West,Total Outage,2.3,41.4,Hardware Failure,1
+OUT00013,2023-02-06,South,Partial Outage,15.1,43.0,Planned Maintenance,1
+OUT00014,2023-02-15,West,Degraded Service,5.8,39.7,Natural Disaster,1
+OUT00015,2023-02-04,North,Total Outage,0.5,35.7,Unknown,1
+OUT00016,2023-03-05,East,Partial Outage,0.5,20.0,Cyber Incident,1
+OUT00017,2023-03-22,Central,Total Outage,4.6,11.0,Unknown,1
+OUT00018,2023-03-12,West,Degraded Service,0.8,66.7,Software Bug,1
+OUT00019,2023-03-18,Central,Degraded Service,3.8,20.6,Hardware Failure,1
+OUT00020,2023-03-25,East,Degraded Service,0.5,32.5,Cyber Incident,1
+OUT00021,2023-03-25,West,Partial Outage,5.3,70.7,Natural Disaster,1
+OUT00022,2023-03-19,North,Total Outage,5.2,51.2,Unknown,1
+OUT00023,2023-03-25,North,Total Outage,1.1,37.9,Natural Disaster,1
+OUT00024,2023-04-20,North,Degraded Service,2.2,61.9,Hardware Failure,1
+OUT00025,2023-04-18,Central,Partial Outage,4.3,79.9,Unknown,1
+OUT00026,2023-04-29,West,Total Outage,0.6,47.8,Software Bug,1
+OUT00027,2023-04-01,West,Degraded Service,8.6,32.2,Hardware Failure,1
+OUT00028,2023-04-12,South,Degraded Service,0.5,55.9,Unknown,1
+OUT00029,2023-04-04,Central,Partial Outage,10.0,33.9,Power Outage,1
+OUT00030,2023-05-08,West,Partial Outage,0.5,62.8,Hardware Failure,1
+OUT00031,2023-05-12,East,Total Outage,1.1,9.3,Natural Disaster,1
+OUT00032,2023-05-05,East,Degraded Service,4.9,42.9,Hardware Failure,1
+OUT00033,2023-05-11,North,Partial Outage,0.8,11.4,Cyber Incident,1
+OUT00034,2023-05-28,Central,Partial Outage,0.8,28.8,Planned Maintenance,1
+OUT00035,2023-05-07,West,Degraded Service,3.8,33.6,Cyber Incident,1
+OUT00036,2023-05-05,North,Degraded Service,3.1,26.9,Natural Disaster,1
+OUT00037,2023-06-01,West,Partial Outage,0.9,54.2,Unknown,1
+OUT00038,2023-06-20,East,Degraded Service,1.7,73.2,Software Bug,1
+OUT00039,2023-06-14,Central,Degraded Service,4.3,22.7,Unknown,1
+OUT00040,2023-06-07,Central,Partial Outage,3.2,38.3,Unknown,1
+OUT00041,2023-06-24,Central,Total Outage,0.5,81.8,Software Bug,1
+OUT00042,2023-06-14,West,Partial Outage,9.3,9.9,Hardware Failure,1
+OUT00043,2023-06-18,East,Partial Outage,5.6,81.9,Cyber Incident,1
+OUT00044,2023-07-09,West,Total Outage,0.7,69.6,Power Outage,1
+OUT00045,2023-07-20,West,Partial Outage,2.8,38.0,Natural Disaster,1
+OUT00046,2023-07-14,North,Total Outage,0.5,84.9,Software Bug,1
+OUT00047,2023-07-30,East,Partial Outage,1.9,68.5,Hardware Failure,1
+OUT00048,2023-08-05,Central,Partial Outage,1.0,17.9,Planned Maintenance,1
+OUT00049,2023-09-08,North,Partial Outage,0.5,21.5,Natural Disaster,1
+OUT00050,2023-08-29,North,Partial Outage,1.3,73.8,Software Bug,1
+OUT00051,2023-09-18,East,Degraded Service,0.8,76.2,Natural Disaster,1
+OUT00052,2023-09-22,West,Degraded Service,10.2,6.3,Hardware Failure,1
+OUT00053,2023-09-03,East,Total Outage,1.1,9.4,Hardware Failure,1
+OUT00054,2023-09-22,North,Degraded Service,2.7,6.1,Unknown,1
+OUT00055,2023-10-21,Central,Total Outage,0.5,51.5,Natural Disaster,1
+OUT00056,2023-10-24,East,Degraded Service,0.5,26.7,Software Bug,1
+OUT00057,2023-10-22,West,Total Outage,7.7,36.1,Cyber Incident,1
+OUT00058,2023-10-20,East,Total Outage,2.7,30.6,Unknown,1
+OUT00059,2023-11-12,North,Degraded Service,2.7,37.9,Planned Maintenance,1
+OUT00060,2023-11-09,North,Total Outage,9.5,23.0,Unknown,1
+OUT00061,2023-11-06,North,Partial Outage,0.9,65.1,Unknown,1
+OUT00062,2023-11-10,North,Total Outage,9.4,77.9,Hardware Failure,1
+OUT00063,2023-12-18,South,Partial Outage,1.3,61.3,Power Outage,1
+OUT00064,2023-12-02,East,Degraded Service,0.5,67.6,Cyber Incident,1
+OUT00065,2023-12-18,Central,Degraded Service,9.4,73.4,Natural Disaster,1
+OUT00066,2023-11-30,North,Partial Outage,1.1,14.8,Hardware Failure,1
+OUT00067,2023-12-20,West,Total Outage,1.5,53.8,Natural Disaster,1
+OUT00068,2024-01-18,Central,Partial Outage,0.5,8.8,Power Outage,1
+OUT00069,2024-01-24,South,Degraded Service,0.5,31.2,Power Outage,1
+OUT00070,2024-02-19,East,Total Outage,6.0,75.5,Cyber Incident,1
+OUT00071,2024-02-14,West,Partial Outage,5.4,50.7,Cyber Incident,1
+OUT00072,2024-02-09,South,Degraded Service,0.5,59.8,Unknown,1
+OUT00073,2024-01-27,Central,Degraded Service,1.3,9.2,Natural Disaster,1
+OUT00074,2024-03-11,North,Total Outage,7.6,10.3,Unknown,1
+OUT00075,2024-03-21,North,Total Outage,4.1,56.9,Unknown,1
+OUT00076,2024-03-02,West,Partial Outage,0.8,50.2,Unknown,1
+OUT00077,2024-03-21,East,Total Outage,0.9,37.0,Unknown,1
+OUT00078,2024-04-04,South,Total Outage,1.6,39.2,Hardware Failure,1
+OUT00079,2024-04-17,South,Degraded Service,1.3,44.7,Cyber Incident,1
+OUT00080,2024-04-20,West,Total Outage,2.2,62.4,Software Bug,1
+OUT00081,2024-04-08,West,Degraded Service,5.6,68.2,Unknown,1
+OUT00082,2024-04-18,North,Degraded Service,0.5,35.0,Software Bug,1
+OUT00083,2024-04-14,Central,Total Outage,0.9,81.1,Hardware Failure,1
+OUT00084,2024-04-10,South,Total Outage,2.3,46.0,Hardware Failure,1
+OUT00085,2024-05-21,South,Degraded Service,2.6,11.1,Power Outage,1
+OUT00086,2024-05-18,South,Total Outage,0.5,13.6,Hardware Failure,1
+OUT00087,2024-05-13,North,Degraded Service,11.6,39.1,Planned Maintenance,1
+OUT00088,2024-05-09,North,Partial Outage,3.1,43.1,Power Outage,1
+OUT00089,2024-05-17,North,Partial Outage,5.6,30.5,Power Outage,1
+OUT00090,2024-05-18,East,Total Outage,0.7,53.5,Planned Maintenance,1
+OUT00091,2024-05-23,North,Degraded Service,1.6,12.0,Power Outage,1
+OUT00092,2024-05-12,East,Degraded Service,9.1,76.4,Natural Disaster,1
+OUT00093,2024-06-16,Central,Partial Outage,7.9,57.7,Planned Maintenance,1
+OUT00094,2024-05-31,North,Degraded Service,5.1,79.9,Natural Disaster,1
+OUT00095,2024-06-17,South,Partial Outage,0.5,72.7,Planned Maintenance,1
+OUT00096,2024-06-13,Central,Total Outage,3.6,16.2,Hardware Failure,1
+OUT00097,2024-06-13,South,Total Outage,2.1,24.8,Planned Maintenance,1
+OUT00098,2024-06-19,West,Total Outage,2.2,11.7,Hardware Failure,1
+OUT00099,2024-06-13,East,Total Outage,5.0,41.7,Power Outage,1

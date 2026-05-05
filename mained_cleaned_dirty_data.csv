@@ -1,0 +1,301 @@
+,order_id,customer_name,order_date,product,quantity,unit_price,region,sales_rep
+0,20603,Joke Quadri,2023-10-11,Mouse,2.0,25.66,Central,Chinwe Eze
+1,90285,Frank Udoh,2023-11-09,Keyboard,13.0,51.08,West,David Musa
+2,42426,Ike Mohammed,2023-12-10,Keyboard,16.0,49.15,North,Fatima Yusuf
+3,84715,Victor Okafor,2023-04-17,USB Hub,7.0,33.96,Central,Chinwe Eze
+4,81539,Zara Dike,2023-06-18,Headset,8.0,79.31,North,David Musa
+5,41363,Efe Thomas,2020-01-20,Docking Station,14.0,118.34,North,Chinwe Eze
+6,46455,Bisi Udoh,2020-01-20,Keyboard,18.0,39.86,North,Tunde Bello
+7,78109,Frank Zubair,2023-12-16,Laptop,13.0,490.76,West,David Musa
+8,40447,Quincy Adeyemi,2023-11-20,Monitor,14.0,222.06,North,David Musa
+9,50585,Irene Lawal,2023-05-05,Mouse,18.0,24.96,East,Chinwe Eze
+10,33846,Joke Raji,2023-05-05,Webcam,17.0,62.75,South,Chinwe Eze
+11,52415,Yemi Lawal,2023-02-25,Docking Station,8.0,134.57,West,David Musa
+12,67227,Quincy Raji,2023-07-07,Laptop,2.0,395.99,South,Emeka Nwosu
+13,10899,Quincy Xavier,2023-02-02,Mouse,7.0,23.63,West,David Musa
+14,40911,Bob Thomas,2023-05-13,Keyboard,19.0,41.86,Central,Chinwe Eze
+15,25070,Mike Raji,2023-11-20,Docking Station,12.0,117.47,Central,Chinwe Eze
+16,24195,Chidi Quadri,2023-10-27,Laptop,16.0,446.78,West,Amaka Obi
+17,57297,Sam Salisu,2020-01-20,Keyboard,1.0,38.66,Central,Tunde Bello
+18,28468,Femi Dike,2023-03-09,Mouse,3.0,22.37,South,Fatima Yusuf
+19,89697,Ike Lawal,2023-11-18,Monitor,9.0,247.76,West,Unknown
+20,91135,Yemi Vincent,2020-01-20,Docking Station,17.0,130.89,unknown,Tunde Bello
+21,63136,Mike Chukwu,2023-08-19,Keyboard,18.0,47.04,Central,Amaka Obi
+22,42346,Eve Udoh,2023-10-23,Mouse,16.0,27.58,Central,Tunde Bello
+23,38198,James Udoh,2023-12-10,USB Hub,10.0,39.84,North,Emeka Nwosu
+24,28609,Henry Johnson,2023-02-08,USB Hub,2.0,33.24,Central,Fatima Yusuf
+25,10910,Xena Adeyemi,2023-06-17,Headset,6.0,85.74,North,Fatima Yusuf
+26,20928,James Peters,2020-01-20,Docking Station,10.0,121.03,East,Amaka Obi
+27,48529,Zara Zubair,2023-11-20,Monitor,10.0,246.4,North,Chinwe Eze
+28,15374,Lola Hassan,2020-01-20,Keyboard,3.0,46.84,South,Emeka Nwosu
+29,75157,Grace Okafor,2023-01-08,Laptop,15.0,478.48,East,Fatima Yusuf
+30,47763,Yemi Thomas,2020-01-20,Laptop,0.0,398.41,Central,Unknown
+31,96817,Tina Williams,2020-01-20,Headset,3.0,73.73,East,Emeka Nwosu
+32,46260,Nancy Yakubu,2020-01-20,USB Hub,19.0,34.14,North,Chinwe Eze
+33,92833,Ike Mohammed,2023-12-27,Keyboard,17.0,42.54,West,Chinwe Eze
+34,50375,Joke Lawal,2023-04-27,Mouse,9.0,24.69,North,Unknown
+35,10688,Rita Lawal,2023-06-17,Monitor,0.0,230.45,North,Chinwe Eze
+36,64766,Rita Dike,2023-11-28,Monitor,13.0,199.9,North,David Musa
+37,51627,Joke Salisu,2023-03-07,Monitor,14.0,193.78,Central,Emeka Nwosu
+38,74479,Ugo Fashola,2020-01-20,Monitor,0.0,210.99,South,Fatima Yusuf
+39,94654,Eve Kingsley,2023-03-15,Monitor,18.0,205.68,West,Fatima Yusuf
+40,81687,Chidi Udoh,2023-09-20,Keyboard,16.0,50.3,South,David Musa
+41,68832,Ike Chukwu,2023-05-26,Monitor,12.0,228.46,Central,Chinwe Eze
+42,92330,Bisi Xavier,2020-01-20,USB Hub,11.0,135.88,East,Fatima Yusuf
+43,41591,Gift Ibrahim,2023-08-17,Keyboard,17.0,43.21,Central,Amaka Obi
+44,29862,Alice Zubair,2020-01-20,Headset,4.0,81.58,Central,Amaka Obi
+45,70802,Bisi Mohammed,2023-10-03,USB Hub,10.0,32.03,Central,Chinwe Eze
+46,15076,Sam Okafor,2023-02-23,Webcam,0.0,135.88,South,Fatima Yusuf
+47,66460,Gift Hassan,2020-01-20,USB Hub,0.0,33.9,South,David Musa
+48,52489,Irene Lawal,2026-04-15,Laptop,5.0,422.89,unknown,Tunde Bello
+49,87504,Ugo Quadri,2023-12-14,Keyboard,3.0,38.45,West,Amaka Obi
+50,35505,Quincy Ibrahim,2020-01-20,Webcam,3.0,61.92,East,Fatima Yusuf
+51,34019,Henry Johnson,2023-07-20,Monitor,0.0,233.67,unknown,Emeka Nwosu
+52,78451,Wale Yakubu,2020-01-20,Webcam,17.0,57.15,South,David Musa
+53,80270,Zara Xavier,2023-11-12,Keyboard,3.0,44.43,North,Emeka Nwosu
+54,22944,James Udoh,2023-08-17,USB Hub,0.0,35.39,South,Emeka Nwosu
+55,73589,Femi Chukwu,2023-12-22,Keyboard,18.0,41.7,North,Emeka Nwosu
+56,30703,Gift Yakubu,2023-09-14,Mouse,3.0,28.51,West,Emeka Nwosu
+57,69025,Victor Kingsley,2023-03-07,Laptop,7.0,135.88,Central,Tunde Bello
+58,63309,Bisi Hassan,2023-04-28,USB Hub,5.0,35.9,Central,Fatima Yusuf
+59,24672,Ugo Vincent,2020-01-20,Monitor,0.0,242.62,West,Tunde Bello
+60,23587,Lola Bakare,2023-07-15,USB Hub,19.0,37.91,South,David Musa
+61,68786,Mike Adeyemi,2023-07-03,Mouse,0.0,26.96,Central,Unknown
+62,75340,Dele Xavier,2023-07-07,Webcam,19.0,62.11,South,Amaka Obi
+63,76485,Frank Thomas,2020-01-20,Mouse,10.0,23.82,East,David Musa
+64,82145,Bisi Bakare,2023-05-04,Headset,18.0,84.42,Central,Unknown
+65,88074,Ike Nwosu,2023-12-21,USB Hub,7.0,31.09,North,Fatima Yusuf
+66,10622,Ugo Nwosu,2023-02-03,Docking Station,20.0,122.92,East,Tunde Bello
+67,34029,Bisi Kingsley,2023-06-28,Docking Station,6.0,139.08,unknown,Fatima Yusuf
+68,48582,Henry Quadri,2023-12-23,Laptop,0.0,386.07,unknown,Tunde Bello
+69,24150,Lola Raji,2023-12-11,Laptop,4.0,420.43,South,Amaka Obi
+70,25111,Yemi Yakubu,2023-12-08,Docking Station,10.0,126.13,East,Tunde Bello
+71,72833,James Lawal,2023-10-14,Docking Station,15.0,133.75,North,Tunde Bello
+72,68809,Oscar Raji,2020-01-20,Mouse,9.0,28.03,South,Amaka Obi
+73,41489,Wale Garba,2020-01-20,Keyboard,14.0,46.73,Central,Emeka Nwosu
+74,47016,Mike Nwosu,2023-07-02,Docking Station,1.0,135.88,South,Tunde Bello
+75,57317,Bob Kingsley,2020-01-20,Monitor,15.0,201.96,West,David Musa
+76,64278,Hana Williams,2023-05-11,Headset,15.0,81.4,North,Fatima Yusuf
+77,47232,Irene Williams,2020-01-20,Mouse,0.0,26.64,Central,Amaka Obi
+78,19044,Victor Garba,2023-04-16,Docking Station,20.0,118.55,Central,Emeka Nwosu
+79,88771,Mike Okafor,2020-01-20,Keyboard,12.0,135.88,East,Fatima Yusuf
+80,16795,Kemi Lawal,2020-01-20,Headset,7.0,135.88,West,Amaka Obi
+81,88758,Alice Zubair,2020-01-20,Headset,4.0,81.58,Central,Amaka Obi
+82,11183,Rita Nwosu,2023-08-10,Laptop,11.0,456.48,West,Unknown
+83,70943,Kemi Vincent,2023-12-25,Keyboard,11.0,50.73,Central,Emeka Nwosu
+84,83770,Priya Nwosu,2023-07-18,Mouse,6.0,25.56,West,Amaka Obi
+85,99700,Henry Kingsley,2023-09-27,Monitor,17.0,135.88,Central,Amaka Obi
+86,86576,Victor Zubair,2023-01-27,Headset,2.0,91.17,East,Chinwe Eze
+87,71994,Ugo Ibrahim,2020-01-20,USB Hub,7.0,33.95,West,David Musa
+88,64689,Hana Johnson,2023-09-04,Keyboard,15.0,44.4,North,Chinwe Eze
+89,99410,Bisi Nwosu,2023-09-25,Docking Station,18.0,130.31,South,Chinwe Eze
+90,95671,Oscar Peters,2023-01-21,Docking Station,4.0,117.51,South,Fatima Yusuf
+91,21210,Mike Mohammed,2020-01-20,Laptop,3.0,402.83,East,Fatima Yusuf
+92,32240,Chidi Lawal,2023-12-10,Docking Station,9.0,139.04,South,Tunde Bello
+93,35796,Victor Chukwu,2023-10-18,Headset,7.0,90.82,East,Unknown
+94,22142,Xena Vincent,2023-06-12,Keyboard,14.0,43.32,East,Tunde Bello
+95,15435,Xena Fashola,2023-11-11,USB Hub,16.0,135.88,South,Unknown
+96,16491,David Raji,2023-08-07,Laptop,4.0,405.73,South,Amaka Obi
+97,50785,Oscar Xavier,2023-10-04,Monitor,5.0,219.72,North,Tunde Bello
+98,48585,Tina Okafor,2023-04-05,Mouse,4.0,26.98,South,Tunde Bello
+99,66399,Joke Chukwu,2020-01-20,Mouse,12.0,23.83,East,Amaka Obi
+100,43095,Gift Vincent,2023-12-22,Webcam,10.0,56.03,Central,Emeka Nwosu
+101,75400,Oscar Ekwueme,2020-01-20,Laptop,3.0,443.41,Central,Chinwe Eze
+102,16173,Eve Quadri,2020-01-20,Laptop,19.0,390.55,Central,Emeka Nwosu
+103,19412,Grace Yakubu,2023-06-01,Laptop,7.0,462.27,East,Amaka Obi
+104,79850,Xena Dike,2020-01-20,USB Hub,15.0,34.41,North,Fatima Yusuf
+105,46625,Quincy Lawal,2023-09-04,Headset,5.0,90.27,West,Chinwe Eze
+106,55671,Frank Fashola,2020-01-20,Headset,6.0,77.97,West,Chinwe Eze
+107,38451,Gift Adeyemi,2023-04-10,Laptop,7.0,477.8,East,Emeka Nwosu
+108,20901,Dele Yakubu,2023-05-09,Headset,6.0,75.46,North,Emeka Nwosu
+109,83308,Lola Raji,2023-06-08,Docking Station,4.0,145.11,unknown,Amaka Obi
+110,26210,Alice Yakubu,2020-01-20,Keyboard,18.0,45.49,East,Chinwe Eze
+111,65194,Xena Raji,2023-07-23,Laptop,1.0,478.47,West,Chinwe Eze
+112,34490,Henry Dike,2023-06-01,Monitor,0.0,252.85,South,Fatima Yusuf
+113,61211,Grace Ibrahim,2023-05-09,Docking Station,4.0,126.18,East,David Musa
+114,84433,Dele Bakare,2023-06-17,Monitor,20.0,232.26,unknown,Emeka Nwosu
+115,44837,Gift Okafor,2023-04-21,Mouse,1.0,26.06,North,Emeka Nwosu
+116,49398,David Ibrahim,2023-07-27,Mouse,9.0,24.35,unknown,Emeka Nwosu
+117,32488,Hana Xavier,2023-09-15,Mouse,11.0,23.92,East,Tunde Bello
+118,38062,Ike Salisu,2023-03-19,Docking Station,1.0,121.93,Central,Unknown
+119,54648,Carol Kingsley,2020-01-20,Docking Station,11.0,136.65,West,David Musa
+120,29762,James Kingsley,2020-01-20,Mouse,8.0,24.67,West,Chinwe Eze
+121,34209,Lola Hassan,2023-01-07,Mouse,12.0,23.69,Central,Chinwe Eze
+122,10535,Grace Mohammed,2023-10-23,Laptop,1.0,135.88,West,Unknown
+123,41552,Priya Johnson,2026-10-16,Docking Station,4.0,130.9,West,Tunde Bello
+124,89955,Xena Peters,2023-04-01,Monitor,3.0,193.07,East,Emeka Nwosu
+125,79581,Hana Ekwueme,2020-01-20,Docking Station,17.0,114.97,South,Chinwe Eze
+126,14562,Zara Dike,2023-06-18,Headset,8.0,79.31,North,David Musa
+127,78482,Ugo Fashola,2023-04-26,USB Hub,18.0,135.88,South,David Musa
+128,32938,Wale Zubair,2023-11-23,Laptop,12.0,494.68,North,Fatima Yusuf
+129,33165,Wale Thomas,2023-03-11,Headset,4.0,79.12,East,Emeka Nwosu
+130,51924,Ike Hassan,2023-03-08,Docking Station,1.0,130.37,Central,Chinwe Eze
+131,69036,Frank Quadri,2020-01-20,Laptop,2.0,438.4,South,Emeka Nwosu
+132,52971,Irene Johnson,2020-01-20,Mouse,5.0,23.03,Central,Amaka Obi
+133,80719,Alice Nwosu,2023-01-27,Headset,2.0,84.92,East,David Musa
+134,10981,Femi Xavier,2023-09-12,Laptop,16.0,476.9,West,Tunde Bello
+135,52875,Yemi Kingsley,2023-06-26,Mouse,0.0,24.45,East,Fatima Yusuf
+136,62491,Chidi Xavier,2023-04-14,USB Hub,11.0,33.63,North,Fatima Yusuf
+137,91412,Xena Yakubu,2023-09-28,Mouse,13.0,135.88,East,Tunde Bello
+138,44709,Priya Raji,2023-05-11,Laptop,20.0,385.29,Central,Tunde Bello
+139,39831,Yemi Dike,2023-03-20,Monitor,0.0,240.0,East,David Musa
+140,42085,Kemi Chukwu,2023-09-13,Laptop,10.0,509.71,West,Amaka Obi
+141,33084,Hana Hassan,2023-06-12,Laptop,0.0,135.88,Central,David Musa
+142,28356,Carol Kingsley,2020-01-20,Mouse,0.0,23.36,East,Amaka Obi
+143,22534,Dele Mohammed,2023-11-19,Laptop,8.0,454.55,North,David Musa
+144,41389,Chidi Mohammed,2026-11-06,Docking Station,13.0,127.85,Central,Emeka Nwosu
+145,74906,Quincy Quadri,2020-01-20,Monitor,7.0,242.49,West,Amaka Obi
+146,84439,David Johnson,2023-09-10,Docking Station,1.0,144.48,East,Emeka Nwosu
+147,30004,Henry Xavier,2023-03-12,Monitor,7.0,196.07,East,Unknown
+148,90404,Grace Raji,2020-01-20,Laptop,17.0,415.52,East,Chinwe Eze
+149,93334,Oscar Chukwu,2023-09-23,Headset,4.0,88.37,South,Fatima Yusuf
+150,22026,Irene Bakare,2020-01-20,USB Hub,7.0,35.08,East,Amaka Obi
+151,92447,Bob Garba,2023-10-03,Monitor,10.0,190.38,North,Emeka Nwosu
+152,63332,Victor Xavier,2020-01-20,Laptop,19.0,135.88,Central,Emeka Nwosu
+153,73356,Quincy Mohammed,2023-01-14,Mouse,5.0,22.26,North,David Musa
+154,70534,Eve Nwosu,2023-10-18,Headset,6.0,70.47,North,David Musa
+155,93928,Hana Lawal,2020-01-20,Monitor,3.0,224.03,East,Emeka Nwosu
+156,84749,Sam Hassan,2023-11-23,USB Hub,8.0,31.17,East,David Musa
+157,99547,Priya Peters,2023-06-22,Docking Station,7.0,112.44,North,Chinwe Eze
+158,29567,Priya Williams,2023-01-16,Webcam,19.0,54.31,North,Fatima Yusuf
+159,10987,Efe Lawal,2023-09-23,Monitor,15.0,230.33,East,Chinwe Eze
+160,92396,Femi Yakubu,2020-01-20,Mouse,12.0,26.96,South,Chinwe Eze
+161,72200,Efe Ibrahim,2023-07-24,Headset,3.0,90.33,West,Fatima Yusuf
+162,17598,James Garba,2020-01-20,Monitor,15.0,192.3,North,Tunde Bello
+163,56779,James Kingsley,2023-05-13,Monitor,5.0,249.28,South,Tunde Bello
+164,49615,Gift Adeyemi,2023-04-21,Headset,9.0,84.12,Central,David Musa
+165,18956,Hana Peters,2020-01-20,Keyboard,14.0,48.26,North,Emeka Nwosu
+166,92068,Bisi Kingsley,2023-12-09,Headset,4.0,72.88,West,Amaka Obi
+167,21812,Femi Bakare,2023-12-07,Mouse,17.0,26.27,East,Tunde Bello
+168,93258,David Fashola,2023-02-20,Laptop,6.0,487.92,Central,Chinwe Eze
+169,96249,Lola Xavier,2023-05-26,USB Hub,14.0,38.83,unknown,Emeka Nwosu
+170,53339,Mike Udoh,2023-10-18,Headset,0.0,79.8,South,David Musa
+171,59138,Kemi Okafor,2023-09-16,Laptop,2.0,405.25,South,Emeka Nwosu
+172,65362,Mike Williams,2023-06-28,Laptop,0.0,409.03,North,Fatima Yusuf
+173,37017,Femi Adeyemi,2023-09-11,Docking Station,4.0,146.35,West,Tunde Bello
+174,84261,James Xavier,2023-08-18,USB Hub,0.0,37.9,East,David Musa
+175,23678,Ugo Raji,2023-04-11,USB Hub,0.0,31.13,West,Emeka Nwosu
+176,96906,Eve Quadri,2023-03-02,Laptop,7.0,417.94,Central,Amaka Obi
+177,63182,Chidi Xavier,2020-01-20,Keyboard,14.0,40.86,South,David Musa
+178,73730,Alice Okafor,2023-06-17,Mouse,16.0,135.88,West,Amaka Obi
+179,36456,Efe Salisu,2023-01-07,Laptop,15.0,486.68,Central,Tunde Bello
+180,64605,Bisi Quadri,2023-06-14,Mouse,2.0,23.62,East,Chinwe Eze
+181,28871,Yemi Adeyemi,2020-01-20,Webcam,12.0,62.57,Central,Unknown
+182,72744,Zara Lawal,2023-10-01,Laptop,3.0,453.96,Central,Tunde Bello
+183,19421,Alice Ibrahim,2020-01-20,Monitor,7.0,231.71,East,Amaka Obi
+184,96254,Wale Thomas,2023-05-01,Mouse,0.0,21.69,West,Fatima Yusuf
+185,70874,Eve Lawal,2023-04-14,Headset,5.0,71.7,West,Amaka Obi
+186,19979,Quincy Bakare,2023-11-25,Headset,17.0,72.55,West,Tunde Bello
+187,43232,Dele Okafor,2020-01-20,Webcam,6.0,62.77,Central,Amaka Obi
+188,73234,Ugo Peters,2023-12-27,Laptop,3.0,444.81,West,David Musa
+189,92212,Efe Lawal,2023-09-23,Monitor,15.0,230.33,East,Chinwe Eze
+190,87064,Irene Fashola,2023-06-02,Headset,11.0,89.25,West,Amaka Obi
+191,97127,Efe Nwosu,2023-12-07,Monitor,15.0,216.16,Central,Chinwe Eze
+192,30922,Priya Adeyemi,2020-01-20,Mouse,20.0,22.83,North,Amaka Obi
+193,38824,Kemi Thomas,2023-12-13,Keyboard,17.0,46.33,East,Tunde Bello
+194,48726,Chidi Ekwueme,2023-07-26,Monitor,12.0,193.0,East,Emeka Nwosu
+195,20393,Ike Hassan,2023-11-23,USB Hub,7.0,38.2,South,Unknown
+196,41458,Joke Hassan,2023-03-28,Docking Station,15.0,135.88,West,Unknown
+197,59517,Grace Kingsley,2020-01-20,Docking Station,13.0,134.0,South,Amaka Obi
+198,28357,Joke Zubair,2023-09-09,Webcam,12.0,53.72,East,Amaka Obi
+199,33060,Efe Ibrahim,2023-07-24,Headset,3.0,90.33,West,Fatima Yusuf
+200,94398,Kemi Fashola,2023-02-09,Docking Station,5.0,145.78,Central,Chinwe Eze
+201,97786,Oscar Udoh,2023-01-18,Mouse,2.0,27.22,unknown,Amaka Obi
+202,39740,Victor Vincent,2023-01-25,Mouse,0.0,24.39,North,Tunde Bello
+203,57946,Priya Okafor,2023-07-22,Monitor,15.0,192.87,North,David Musa
+204,71615,Lola Xavier,2023-10-10,Mouse,14.0,26.93,East,Fatima Yusuf
+205,35839,Xena Ekwueme,2020-01-20,Laptop,16.0,438.19,South,Amaka Obi
+206,98795,Lola Yakubu,2023-10-09,Webcam,4.0,63.43,West,David Musa
+207,81362,Bob Dike,2023-12-20,Keyboard,9.0,40.11,West,David Musa
+208,11578,Bob Kingsley,2023-09-04,Docking Station,17.0,118.95,South,Unknown
+209,71684,Joke Dike,2023-02-04,Mouse,11.0,28.26,South,David Musa
+210,34864,Ugo Xavier,2023-02-23,Laptop,13.0,135.88,West,Chinwe Eze
+211,74057,Zara Raji,2023-12-16,USB Hub,7.0,30.22,South,Fatima Yusuf
+212,87866,Gift Xavier,2023-03-25,Keyboard,9.0,41.47,South,Tunde Bello
+213,16149,Eve Ekwueme,2023-02-17,USB Hub,4.0,36.56,North,Chinwe Eze
+214,43512,Kemi Hassan,2023-10-04,Docking Station,3.0,147.83,South,Tunde Bello
+215,53108,Lola Okafor,2020-01-20,Monitor,7.0,202.13,West,Unknown
+216,60768,Yemi Okafor,2023-11-12,Monitor,14.0,201.13,East,Tunde Bello
+217,30858,Femi Udoh,2023-10-01,Monitor,20.0,193.77,North,Chinwe Eze
+218,62550,Yemi Raji,2023-04-25,Headset,0.0,90.4,North,Emeka Nwosu
+219,68137,Frank Xavier,2020-01-20,Webcam,11.0,57.1,South,Amaka Obi
+220,46730,Bob Chukwu,2020-01-20,USB Hub,12.0,33.08,unknown,Tunde Bello
+221,83811,Quincy Yakubu,2020-01-20,Monitor,18.0,225.82,East,David Musa
+222,39226,Sam Bakare,2023-12-19,Docking Station,14.0,129.42,East,David Musa
+223,74325,David Udoh,2023-05-05,USB Hub,5.0,135.88,unknown,Chinwe Eze
+224,81443,Mike Peters,2023-11-10,Mouse,9.0,27.37,Central,Fatima Yusuf
+225,49154,Frank Yakubu,2026-07-03,Docking Station,12.0,147.23,West,Amaka Obi
+226,81097,Yemi Udoh,2023-07-25,USB Hub,6.0,30.42,Central,David Musa
+227,13560,Eve Thomas,2023-01-15,Webcam,8.0,56.07,South,Emeka Nwosu
+228,90602,Frank Quadri,2023-03-08,USB Hub,19.0,38.14,South,Unknown
+229,59350,Joke Lawal,2023-11-22,Webcam,18.0,63.25,West,Fatima Yusuf
+230,16144,Kemi Zubair,2020-01-20,Webcam,3.0,63.9,North,Chinwe Eze
+231,80017,Alice Yakubu,2023-04-28,Mouse,0.0,21.98,Central,Chinwe Eze
+232,86972,Alice Chukwu,2020-01-20,Mouse,18.0,135.88,West,Emeka Nwosu
+233,60246,Bob Nwosu,2020-01-20,Keyboard,20.0,39.66,South,Amaka Obi
+234,71791,Femi Xavier,2020-01-20,Webcam,17.0,61.26,North,Chinwe Eze
+235,53748,Hana Hassan,2020-01-20,USB Hub,8.0,38.74,East,Amaka Obi
+236,31319,Oscar Hassan,2023-09-09,Monitor,5.0,250.71,North,Chinwe Eze
+237,74697,Henry Salisu,2023-04-05,Keyboard,15.0,39.67,Central,David Musa
+238,93567,Ugo Udoh,2023-09-21,Headset,16.0,75.04,North,Emeka Nwosu
+239,68416,Lola Udoh,2023-04-18,Headset,9.0,82.19,West,Emeka Nwosu
+240,10217,Mike Lawal,2023-03-04,Monitor,20.0,209.61,North,David Musa
+241,87232,Grace Hassan,2023-10-08,Keyboard,10.0,47.02,South,Emeka Nwosu
+242,96087,Ugo Chukwu,2020-01-20,Webcam,4.0,53.1,East,David Musa
+243,67187,Oscar Hassan,2023-01-04,Headset,7.0,80.48,Central,Chinwe Eze
+244,91422,Rita Hassan,2023-12-18,USB Hub,11.0,36.62,East,Fatima Yusuf
+245,24164,Nancy Chukwu,2023-07-16,Monitor,6.0,214.0,North,Fatima Yusuf
+246,88716,Efe Thomas,2026-06-16,Webcam,3.0,51.82,South,Tunde Bello
+247,32344,Efe Lawal,2023-10-04,USB Hub,14.0,31.86,South,Amaka Obi
+248,53285,Ike Chukwu,2023-12-25,Mouse,15.0,28.19,South,Fatima Yusuf
+249,34003,Priya Zubair,2023-01-20,Docking Station,0.0,126.88,East,Fatima Yusuf
+250,91428,Alice Ekwueme,2023-12-04,Docking Station,2.0,121.49,North,Emeka Nwosu
+251,60944,Kemi Hassan,2023-10-14,USB Hub,8.0,38.79,North,Emeka Nwosu
+252,27963,Yemi Salisu,2023-02-19,Headset,18.0,88.01,North,Emeka Nwosu
+253,97242,Hana Raji,2020-01-20,USB Hub,9.0,37.77,North,David Musa
+254,29889,Chidi Adeyemi,2023-11-02,Keyboard,11.0,50.76,Central,Chinwe Eze
+255,79878,Carol Mohammed,2023-01-15,Headset,0.0,77.67,unknown,Fatima Yusuf
+256,61223,Yemi Thomas,2023-10-19,Mouse,9.0,26.19,Central,Unknown
+257,17126,Mike Quadri,2023-04-20,Mouse,0.0,24.8,Central,Fatima Yusuf
+258,74682,Mike Williams,2023-02-09,Docking Station,16.0,149.35,Central,Unknown
+259,59980,Alice Xavier,2023-02-15,Laptop,13.0,390.28,East,David Musa
+260,72137,Mike Lawal,2023-02-28,Laptop,16.0,431.27,South,Fatima Yusuf
+261,85593,Hana Yakubu,2023-09-14,USB Hub,20.0,37.65,North,Emeka Nwosu
+262,62952,Quincy Yakubu,2023-02-13,USB Hub,6.0,135.88,West,Tunde Bello
+263,43060,James Williams,2023-04-03,USB Hub,18.0,36.49,Central,David Musa
+264,45760,Wale Okafor,2023-12-15,USB Hub,4.0,33.89,West,Emeka Nwosu
+265,25630,Victor Vincent,2023-01-25,Mouse,0.0,24.39,North,Tunde Bello
+266,67133,Carol Ekwueme,2023-09-20,Monitor,19.0,231.05,East,Emeka Nwosu
+267,12489,Joke Peters,2023-12-23,Keyboard,14.0,46.61,unknown,Fatima Yusuf
+268,11905,Wale Kingsley,2020-01-20,Mouse,9.0,21.89,East,Amaka Obi
+269,94733,Carol Vincent,2020-01-20,Docking Station,16.0,135.37,Central,David Musa
+270,41676,Victor Garba,2023-03-12,Laptop,17.0,417.72,West,David Musa
+271,35694,Lola Yakubu,2023-02-26,Keyboard,6.0,42.62,Central,Amaka Obi
+272,40963,Grace Udoh,2023-01-08,Headset,10.0,75.73,South,Fatima Yusuf
+273,71756,Victor Williams,2023-05-09,USB Hub,18.0,32.15,West,Emeka Nwosu
+274,31901,Bob Thomas,2023-08-03,Laptop,8.0,394.17,North,Chinwe Eze
+275,10147,Victor Johnson,2023-06-28,Headset,10.0,91.65,North,David Musa
+276,36371,Xena Udoh,2023-10-23,Headset,19.0,79.15,North,Fatima Yusuf
+277,75393,Frank Bakare,2023-01-25,Docking Station,20.0,135.88,Central,David Musa
+278,45982,Ugo Kingsley,2020-01-20,USB Hub,0.0,38.3,South,Unknown
+279,80905,David Ibrahim,2023-07-27,Mouse,9.0,24.35,unknown,Emeka Nwosu
+280,51841,Bisi Thomas,2023-02-11,Mouse,8.0,28.71,East,Tunde Bello
+281,45937,Bisi Xavier,2023-07-17,Headset,4.0,68.44,Central,Emeka Nwosu
+282,55523,Henry Thomas,2023-01-01,USB Hub,4.0,29.95,West,Unknown
+283,70907,Chidi Okafor,2023-05-18,Laptop,20.0,403.06,West,Unknown
+284,96796,Nancy Garba,2020-01-20,Webcam,4.0,56.0,Central,Chinwe Eze
+285,86276,Quincy Chukwu,2020-01-20,Webcam,7.0,135.88,East,Fatima Yusuf
+286,40211,Wale Lawal,2023-03-21,Laptop,15.0,411.13,North,Chinwe Eze
+287,95939,Efe Mohammed,2023-05-01,Webcam,8.0,65.34,North,David Musa
+288,46684,Lola Peters,2026-03-14,Webcam,5.0,66.62,North,Chinwe Eze
+289,37654,David Johnson,2023-09-10,Docking Station,1.0,144.48,East,Emeka Nwosu
+290,21208,Dele Bakare,2023-06-17,Monitor,20.0,232.26,unknown,Emeka Nwosu
+291,29897,Efe Fashola,2023-12-04,Monitor,1.0,193.06,Central,David Musa
+292,28337,Carol Vincent,2023-07-25,Headset,9.0,83.29,Central,Fatima Yusuf
+293,96781,Irene Kingsley,2023-08-06,Webcam,4.0,56.58,East,Tunde Bello
+294,57306,Frank Hassan,2023-04-22,Headset,0.0,135.88,North,David Musa
+295,83704,Carol Bakare,2023-10-10,Laptop,9.0,392.07,North,David Musa
+296,63555,Frank Yakubu,2020-01-20,Docking Station,17.0,120.88,South,Tunde Bello
+297,64240,Lola Salisu,2023-09-01,Docking Station,14.0,118.86,North,Amaka Obi
+298,64703,Victor Xavier,2023-05-02,Headset,5.0,89.95,North,Emeka Nwosu
+299,21948,Bisi Bakare,2023-06-14,Headset,1.0,68.47,North,Chinwe Eze

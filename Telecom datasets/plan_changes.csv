@@ -1,0 +1,1656 @@
+change_id,customer_id,change_date,previous_plan,new_plan,change_direction,change_reason,initiated_by
+CHG000001,CUST00001,2024-04-23,Premium,Basic,Downgrade,,Customer
+CHG000002,CUST00004,2022-03-26,Standard,Premium,Upgrade,Agent Recommendation,Agent
+CHG000003,CUST00004,2022-11-17,Premium,Enterprise,Upgrade,Online Browse,Agent
+CHG000004,CUST00005,2022-07-03,Premium,Enterprise,Upgrade,Promotion Offer,Customer
+CHG000005,CUST00007,2020-12-15,Basic,Standard,Upgrade,Too Expensive,System
+CHG000006,CUST00007,2021-02-26,Standard,Basic,Downgrade,Usage Needs,System
+CHG000007,CUST00007,2021-10-22,Basic,Premium,Upgrade,Agent Recommendation,Customer
+CHG000008,CUST00008,2021-11-18,Premium,Standard,Downgrade,Better Value,Agent
+CHG000009,CUST00014,2020-05-12,Standard,Basic,Downgrade,Better Value,Agent
+CHG000010,CUST00014,2020-10-13,Basic,Premium,Upgrade,Too Expensive,Customer
+CHG000011,CUST00016,2020-11-09,Standard,Enterprise,Upgrade,Agent Recommendation,Customer
+CHG000012,CUST00016,2021-02-10,Enterprise,Premium,Downgrade,Online Browse,Agent
+CHG000013,CUST00017,2021-10-11,Enterprise,Premium,Downgrade,,System
+CHG000014,CUST00020,2023-06-20,Basic,Enterprise,Upgrade,Agent Recommendation,System
+CHG000015,CUST00020,2024-03-09,Enterprise,Premium,Downgrade,Too Expensive,Customer
+CHG000016,CUST00023,2022-03-17,Enterprise,Premium,Downgrade,Promotion Offer,System
+CHG000017,CUST00023,2022-02-18,Premium,Basic,Downgrade,Agent Recommendation,Agent
+CHG000018,CUST00027,2023-04-09,Standard,Enterprise,Upgrade,Promotion Offer,Customer
+CHG000019,CUST00027,2023-06-03,Enterprise,Premium,Downgrade,Usage Needs,Agent
+CHG000020,CUST00032,2020-09-11,Enterprise,Standard,Downgrade,Promotion Offer,System
+CHG000021,CUST00032,2020-08-19,Standard,Basic,Downgrade,Too Expensive,Customer
+CHG000022,CUST00032,2021-02-12,Basic,Standard,Upgrade,Too Expensive,Customer
+CHG000023,CUST00034,2024-05-12,Basic,Enterprise,Upgrade,Promotion Offer,System
+CHG000024,CUST00037,2022-07-17,Premium,Basic,Downgrade,Too Expensive,Agent
+CHG000025,CUST00040,2022-09-11,Standard,Enterprise,Upgrade,Promotion Offer,Customer
+CHG000026,CUST00040,2022-04-04,Enterprise,Basic,Downgrade,Agent Recommendation,System
+CHG000027,CUST00047,2023-12-09,Premium,Standard,Downgrade,Usage Needs,System
+CHG000028,CUST00047,2023-08-19,Standard,Premium,Upgrade,Too Expensive,Customer
+CHG000029,CUST00048,2021-08-04,Premium,Enterprise,Upgrade,Promotion Offer,Customer
+CHG000030,CUST00048,2022-04-06,Enterprise,Premium,Downgrade,Too Expensive,Customer
+CHG000031,CUST00050,2023-01-19,Premium,Enterprise,Upgrade,,System
+CHG000032,CUST00051,2023-06-13,Premium,Basic,Downgrade,Agent Recommendation,Customer
+CHG000033,CUST00052,2021-06-19,Standard,Basic,Downgrade,Usage Needs,Agent
+CHG000034,CUST00052,2021-09-25,Basic,Premium,Upgrade,Too Expensive,Customer
+CHG000035,CUST00054,2020-07-28,Premium,Standard,Downgrade,Too Expensive,Customer
+CHG000036,CUST00054,2021-09-14,Standard,Basic,Downgrade,Promotion Offer,Customer
+CHG000037,CUST00055,2023-06-07,Premium,Standard,Downgrade,Online Browse,Customer
+CHG000038,CUST00055,2023-12-19,Standard,Basic,Downgrade,Too Expensive,System
+CHG000039,CUST00064,2021-06-17,Premium,Standard,Downgrade,Better Value,Agent
+CHG000040,CUST00066,2022-08-24,Premium,Enterprise,Upgrade,Online Browse,Customer
+CHG000041,CUST00067,2022-09-25,Standard,Enterprise,Upgrade,Promotion Offer,Agent
+CHG000042,CUST00067,2022-08-04,Enterprise,Standard,Downgrade,Too Expensive,Agent
+CHG000043,CUST00068,2020-09-26,Standard,Enterprise,Upgrade,Agent Recommendation,System
+CHG000044,CUST00074,2023-11-20,Premium,Basic,Downgrade,,Customer
+CHG000045,CUST00075,2022-10-04,Standard,Enterprise,Upgrade,Online Browse,Customer
+CHG000046,CUST00082,2024-02-02,Premium,Basic,Downgrade,Better Value,Customer
+CHG000047,CUST00082,2024-02-27,Basic,Standard,Upgrade,Better Value,System
+CHG000048,CUST00083,2024-02-11,Premium,Standard,Downgrade,Too Expensive,Customer
+CHG000049,CUST00084,2024-02-03,Basic,Standard,Upgrade,Agent Recommendation,Customer
+CHG000050,CUST00085,2021-09-09,Basic,Standard,Upgrade,Usage Needs,System
+CHG000051,CUST00085,2021-09-30,Standard,Premium,Upgrade,Promotion Offer,Agent
+CHG000052,CUST00086,2023-09-22,Basic,Enterprise,Upgrade,Agent Recommendation,System
+CHG000053,CUST00087,2024-01-21,Standard,Premium,Upgrade,Promotion Offer,System
+CHG000054,CUST00089,2023-12-25,Premium,Enterprise,Upgrade,Usage Needs,System
+CHG000055,CUST00089,2023-02-02,Enterprise,Basic,Downgrade,Promotion Offer,Customer
+CHG000056,CUST00089,2023-10-12,Basic,Premium,Upgrade,Agent Recommendation,System
+CHG000057,CUST00090,2022-05-10,Basic,Standard,Upgrade,Too Expensive,Agent
+CHG000058,CUST00093,2022-09-08,Premium,Enterprise,Upgrade,Promotion Offer,Agent
+CHG000059,CUST00094,2021-12-21,Premium,Standard,Downgrade,,System
+CHG000060,CUST00095,2024-02-14,Standard,Enterprise,Upgrade,Better Value,Customer
+CHG000061,CUST00099,2023-12-03,Basic,Premium,Upgrade,Online Browse,Agent
+CHG000062,CUST00100,2023-02-18,Basic,Enterprise,Upgrade,Too Expensive,Customer
+CHG000063,CUST00105,2022-12-03,Basic,Standard,Upgrade,Online Browse,Customer
+CHG000064,CUST00106,2022-08-23,Enterprise,Basic,Downgrade,Better Value,Customer
+CHG000065,CUST00108,2022-06-23,Premium,Standard,Downgrade,Too Expensive,System
+CHG000066,CUST00108,2022-04-01,Standard,Premium,Upgrade,Promotion Offer,Agent
+CHG000067,CUST00109,2023-06-19,Premium,Enterprise,Upgrade,,Agent
+CHG000068,CUST00111,2021-11-24,Enterprise,Premium,Downgrade,,System
+CHG000069,CUST00113,2023-08-18,Premium,Standard,Downgrade,Better Value,System
+CHG000070,CUST00113,2024-03-09,Standard,Enterprise,Upgrade,,System
+CHG000071,CUST00113,2023-11-14,Enterprise,Basic,Downgrade,Agent Recommendation,Agent
+CHG000072,CUST00114,2023-02-22,Standard,Basic,Downgrade,Usage Needs,Agent
+CHG000073,CUST00114,2022-07-14,Basic,Premium,Upgrade,Promotion Offer,Customer
+CHG000074,CUST00123,2022-01-26,Premium,Basic,Downgrade,Too Expensive,System
+CHG000075,CUST00127,2022-12-21,Enterprise,Premium,Downgrade,Better Value,System
+CHG000076,CUST00129,2022-02-03,Standard,Basic,Downgrade,,Customer
+CHG000077,CUST00129,2021-10-26,Basic,Enterprise,Upgrade,Online Browse,System
+CHG000078,CUST00132,2023-01-08,Standard,Premium,Upgrade,Usage Needs,System
+CHG000079,CUST00132,2023-08-29,Premium,Standard,Downgrade,Promotion Offer,System
+CHG000080,CUST00133,2021-01-08,Standard,Enterprise,Upgrade,Online Browse,System
+CHG000081,CUST00133,2021-05-24,Enterprise,Basic,Downgrade,Better Value,System
+CHG000082,CUST00133,2021-06-03,Basic,Premium,Upgrade,Usage Needs,System
+CHG000083,CUST00134,2021-08-11,Premium,Standard,Downgrade,,Agent
+CHG000084,CUST00135,2021-12-12,Enterprise,Basic,Downgrade,Too Expensive,System
+CHG000085,CUST00136,2021-08-09,Enterprise,Basic,Downgrade,Usage Needs,System
+CHG000086,CUST00136,2021-04-03,Basic,Premium,Upgrade,Usage Needs,Agent
+CHG000087,CUST00137,2023-12-02,Standard,Basic,Downgrade,Too Expensive,Agent
+CHG000088,CUST00137,2024-03-04,Basic,Standard,Upgrade,,Customer
+CHG000089,CUST00137,2024-02-21,Standard,Premium,Upgrade,Promotion Offer,System
+CHG000090,CUST00138,2022-03-05,Premium,Basic,Downgrade,Better Value,System
+CHG000091,CUST00140,2023-04-02,Premium,Basic,Downgrade,Agent Recommendation,Agent
+CHG000092,CUST00140,2022-12-03,Basic,Enterprise,Upgrade,Too Expensive,Agent
+CHG000093,CUST00141,2024-01-28,Premium,Basic,Downgrade,Agent Recommendation,System
+CHG000094,CUST00141,2023-10-27,Basic,Standard,Upgrade,Usage Needs,System
+CHG000095,CUST00141,2023-10-20,Standard,Enterprise,Upgrade,Online Browse,Customer
+CHG000096,CUST00152,2021-11-04,Standard,Basic,Downgrade,Usage Needs,Customer
+CHG000097,CUST00152,2021-09-17,Basic,Premium,Upgrade,Usage Needs,Agent
+CHG000098,CUST00153,2024-04-27,Basic,Premium,Upgrade,Agent Recommendation,Agent
+CHG000099,CUST00154,2023-04-17,Standard,Basic,Downgrade,Online Browse,System
+CHG000100,CUST00155,2021-11-13,Standard,Premium,Upgrade,Usage Needs,System
+CHG000101,CUST00155,2022-10-30,Premium,Basic,Downgrade,Usage Needs,Agent
+CHG000102,CUST00158,2020-11-10,Enterprise,Premium,Downgrade,Agent Recommendation,Customer
+CHG000103,CUST00164,2021-12-19,Premium,Enterprise,Upgrade,Online Browse,Customer
+CHG000104,CUST00164,2021-12-28,Enterprise,Standard,Downgrade,Promotion Offer,System
+CHG000105,CUST00164,2022-11-04,Standard,Basic,Downgrade,Usage Needs,System
+CHG000106,CUST00165,2023-06-16,Premium,Basic,Downgrade,Too Expensive,Agent
+CHG000107,CUST00165,2023-05-06,Basic,Enterprise,Upgrade,Usage Needs,Customer
+CHG000108,CUST00170,2023-01-26,Basic,Enterprise,Upgrade,Usage Needs,System
+CHG000109,CUST00171,2023-11-05,Standard,Enterprise,Upgrade,Usage Needs,Customer
+CHG000110,CUST00174,2022-05-24,Basic,Standard,Upgrade,Online Browse,Agent
+CHG000111,CUST00180,2020-11-10,Basic,Standard,Upgrade,Usage Needs,System
+CHG000112,CUST00182,2022-07-12,Basic,Standard,Upgrade,Usage Needs,Agent
+CHG000113,CUST00184,2020-11-20,Basic,Premium,Upgrade,,Agent
+CHG000114,CUST00184,2021-02-07,Premium,Standard,Downgrade,Too Expensive,System
+CHG000115,CUST00186,2022-03-02,Standard,Basic,Downgrade,Usage Needs,System
+CHG000116,CUST00191,2024-02-27,Basic,Premium,Upgrade,Too Expensive,System
+CHG000117,CUST00192,2021-01-11,Standard,Basic,Downgrade,Better Value,Customer
+CHG000118,CUST00193,2021-01-03,Basic,Enterprise,Upgrade,Promotion Offer,System
+CHG000119,CUST00196,2023-07-18,Standard,Basic,Downgrade,Better Value,Agent
+CHG000120,CUST00196,2023-07-05,Basic,Enterprise,Upgrade,,Agent
+CHG000121,CUST00196,2023-09-12,Enterprise,Premium,Downgrade,Usage Needs,Customer
+CHG000122,CUST00197,2021-10-09,Standard,Premium,Upgrade,Usage Needs,System
+CHG000123,CUST00198,2022-01-07,Premium,Basic,Downgrade,Promotion Offer,Customer
+CHG000124,CUST00199,2024-02-22,Premium,Enterprise,Upgrade,Online Browse,Agent
+CHG000125,CUST00201,2024-01-27,Standard,Enterprise,Upgrade,Online Browse,Agent
+CHG000126,CUST00201,2024-02-08,Enterprise,Premium,Downgrade,Agent Recommendation,Agent
+CHG000127,CUST00201,2023-04-27,Premium,Basic,Downgrade,Too Expensive,Customer
+CHG000128,CUST00203,2022-10-31,Basic,Standard,Upgrade,Better Value,Customer
+CHG000129,CUST00204,2023-08-20,Standard,Premium,Upgrade,Too Expensive,Agent
+CHG000130,CUST00205,2023-08-03,Enterprise,Standard,Downgrade,,Customer
+CHG000131,CUST00205,2023-11-08,Standard,Basic,Downgrade,Agent Recommendation,Customer
+CHG000132,CUST00206,2022-09-06,Standard,Premium,Upgrade,Better Value,Customer
+CHG000133,CUST00207,2021-04-19,Enterprise,Premium,Downgrade,Online Browse,Customer
+CHG000134,CUST00207,2022-01-15,Premium,Standard,Downgrade,Online Browse,Customer
+CHG000135,CUST00209,2024-04-20,Premium,Standard,Downgrade,Better Value,Agent
+CHG000136,CUST00214,2024-03-16,Basic,Standard,Upgrade,Agent Recommendation,Customer
+CHG000137,CUST00216,2023-02-25,Standard,Basic,Downgrade,Agent Recommendation,Agent
+CHG000138,CUST00218,2023-04-30,Enterprise,Basic,Downgrade,Usage Needs,Customer
+CHG000139,CUST00222,2021-11-10,Premium,Standard,Downgrade,Agent Recommendation,Agent
+CHG000140,CUST00222,2021-05-05,Standard,Enterprise,Upgrade,Usage Needs,System
+CHG000141,CUST00223,2020-07-09,Enterprise,Basic,Downgrade,Usage Needs,System
+CHG000142,CUST00227,2024-01-10,Premium,Standard,Downgrade,Agent Recommendation,Agent
+CHG000143,CUST00227,2023-10-13,Standard,Enterprise,Upgrade,Promotion Offer,Customer
+CHG000144,CUST00231,2020-11-16,Basic,Premium,Upgrade,,Customer
+CHG000145,CUST00231,2021-05-16,Premium,Enterprise,Upgrade,,Agent
+CHG000146,CUST00235,2020-11-29,Enterprise,Premium,Downgrade,Too Expensive,System
+CHG000147,CUST00237,2021-03-01,Basic,Standard,Upgrade,Promotion Offer,Agent
+CHG000148,CUST00239,2021-12-15,Basic,Premium,Upgrade,Promotion Offer,System
+CHG000149,CUST00239,2022-07-06,Premium,Basic,Downgrade,Too Expensive,System
+CHG000150,CUST00239,2022-02-21,Basic,Standard,Upgrade,Online Browse,System
+CHG000151,CUST00240,2020-12-12,Enterprise,Premium,Downgrade,Too Expensive,Agent
+CHG000152,CUST00240,2021-05-08,Premium,Enterprise,Upgrade,Better Value,System
+CHG000153,CUST00240,2021-03-23,Enterprise,Basic,Downgrade,Promotion Offer,Customer
+CHG000154,CUST00242,2022-04-20,Standard,Premium,Upgrade,Promotion Offer,Customer
+CHG000155,CUST00243,2022-09-29,Standard,Premium,Upgrade,Online Browse,Customer
+CHG000156,CUST00247,2023-04-27,Premium,Enterprise,Upgrade,Online Browse,Customer
+CHG000157,CUST00247,2023-04-08,Enterprise,Basic,Downgrade,Promotion Offer,System
+CHG000158,CUST00249,2023-08-22,Premium,Enterprise,Upgrade,Better Value,Customer
+CHG000159,CUST00252,2022-05-12,Premium,Enterprise,Upgrade,Agent Recommendation,Agent
+CHG000160,CUST00255,2021-06-27,Standard,Premium,Upgrade,Usage Needs,Agent
+CHG000161,CUST00255,2021-10-08,Premium,Standard,Downgrade,Promotion Offer,System
+CHG000162,CUST00255,2021-08-11,Standard,Enterprise,Upgrade,Agent Recommendation,Agent
+CHG000163,CUST00258,2024-02-04,Basic,Standard,Upgrade,Better Value,Customer
+CHG000164,CUST00258,2023-10-21,Standard,Premium,Upgrade,,Customer
+CHG000165,CUST00262,2023-02-23,Premium,Basic,Downgrade,Online Browse,Customer
+CHG000166,CUST00263,2022-09-13,Standard,Basic,Downgrade,Promotion Offer,Agent
+CHG000167,CUST00266,2024-05-03,Enterprise,Standard,Downgrade,Online Browse,Agent
+CHG000168,CUST00266,2023-11-14,Standard,Enterprise,Upgrade,Online Browse,Agent
+CHG000169,CUST00266,2023-11-22,Enterprise,Standard,Downgrade,Agent Recommendation,Customer
+CHG000170,CUST00268,2020-09-19,Enterprise,Basic,Downgrade,Promotion Offer,Customer
+CHG000171,CUST00268,2021-06-03,Basic,Enterprise,Upgrade,Agent Recommendation,System
+CHG000172,CUST00272,2021-05-25,Standard,Enterprise,Upgrade,Promotion Offer,Agent
+CHG000173,CUST00283,2022-02-03,Basic,Enterprise,Upgrade,Better Value,System
+CHG000174,CUST00285,2023-05-28,Basic,Standard,Upgrade,Online Browse,Customer
+CHG000175,CUST00288,2020-12-26,Basic,Standard,Upgrade,Agent Recommendation,Agent
+CHG000176,CUST00288,2021-06-12,Standard,Premium,Upgrade,Better Value,System
+CHG000177,CUST00290,2023-10-26,Premium,Standard,Downgrade,Better Value,Agent
+CHG000178,CUST00290,2024-01-25,Standard,Basic,Downgrade,Online Browse,Customer
+CHG000179,CUST00292,2020-10-26,Enterprise,Standard,Downgrade,Agent Recommendation,Agent
+CHG000180,CUST00293,2022-06-16,Premium,Basic,Downgrade,Too Expensive,System
+CHG000181,CUST00302,2022-05-09,Enterprise,Standard,Downgrade,Usage Needs,System
+CHG000182,CUST00302,2022-05-02,Standard,Premium,Upgrade,Agent Recommendation,System
+CHG000183,CUST00303,2020-02-11,Premium,Standard,Downgrade,Agent Recommendation,Agent
+CHG000184,CUST00305,2022-07-04,Premium,Enterprise,Upgrade,,Agent
+CHG000185,CUST00312,2023-03-20,Basic,Standard,Upgrade,Better Value,Customer
+CHG000186,CUST00312,2023-05-01,Standard,Premium,Upgrade,Online Browse,Customer
+CHG000187,CUST00312,2023-11-14,Premium,Basic,Downgrade,Too Expensive,Customer
+CHG000188,CUST00318,2023-08-11,Premium,Basic,Downgrade,Online Browse,Agent
+CHG000189,CUST00321,2023-01-09,Basic,Standard,Upgrade,,Customer
+CHG000190,CUST00321,2022-02-27,Standard,Enterprise,Upgrade,Online Browse,Agent
+CHG000191,CUST00328,2021-12-17,Enterprise,Basic,Downgrade,Usage Needs,System
+CHG000192,CUST00329,2021-08-16,Enterprise,Premium,Downgrade,Promotion Offer,System
+CHG000193,CUST00333,2021-04-04,Premium,Standard,Downgrade,Too Expensive,System
+CHG000194,CUST00334,2024-01-27,Enterprise,Standard,Downgrade,Too Expensive,Agent
+CHG000195,CUST00337,2022-03-24,Basic,Premium,Upgrade,Better Value,System
+CHG000196,CUST00339,2021-10-22,Premium,Enterprise,Upgrade,,Customer
+CHG000197,CUST00340,2023-12-29,Enterprise,Premium,Downgrade,Better Value,Customer
+CHG000198,CUST00344,2021-08-12,Enterprise,Standard,Downgrade,,Agent
+CHG000199,CUST00344,2020-11-25,Standard,Enterprise,Upgrade,Better Value,System
+CHG000200,CUST00345,2023-12-12,Enterprise,Premium,Downgrade,Too Expensive,System
+CHG000201,CUST00345,2024-03-04,Premium,Basic,Downgrade,Agent Recommendation,Agent
+CHG000202,CUST00345,2024-02-16,Basic,Standard,Upgrade,Promotion Offer,System
+CHG000203,CUST00346,2020-10-18,Basic,Enterprise,Upgrade,Usage Needs,Customer
+CHG000204,CUST00349,2023-12-15,Basic,Premium,Upgrade,Better Value,System
+CHG000205,CUST00352,2022-02-16,Standard,Basic,Downgrade,Too Expensive,Customer
+CHG000206,CUST00352,2022-09-02,Basic,Premium,Upgrade,Agent Recommendation,Agent
+CHG000207,CUST00358,2022-10-03,Standard,Basic,Downgrade,,System
+CHG000208,CUST00358,2022-01-26,Basic,Standard,Upgrade,Better Value,System
+CHG000209,CUST00361,2024-03-19,Standard,Premium,Upgrade,,Customer
+CHG000210,CUST00364,2022-12-12,Basic,Premium,Upgrade,Better Value,Customer
+CHG000211,CUST00367,2020-08-27,Premium,Standard,Downgrade,Too Expensive,Customer
+CHG000212,CUST00370,2023-10-06,Enterprise,Standard,Downgrade,Too Expensive,System
+CHG000213,CUST00373,2023-04-13,Premium,Standard,Downgrade,Online Browse,Agent
+CHG000214,CUST00373,2024-05-26,Standard,Enterprise,Upgrade,,System
+CHG000215,CUST00375,2024-02-06,Premium,Enterprise,Upgrade,Agent Recommendation,Agent
+CHG000216,CUST00379,2021-05-06,Premium,Standard,Downgrade,Promotion Offer,Agent
+CHG000217,CUST00384,2022-11-07,Standard,Enterprise,Upgrade,Agent Recommendation,Agent
+CHG000218,CUST00386,2024-02-11,Basic,Enterprise,Upgrade,Agent Recommendation,System
+CHG000219,CUST00389,2024-04-03,Standard,Basic,Downgrade,,Agent
+CHG000220,CUST00389,2024-04-19,Basic,Standard,Upgrade,Agent Recommendation,Customer
+CHG000221,CUST00391,2020-08-06,Enterprise,Basic,Downgrade,,System
+CHG000222,CUST00393,2024-01-22,Basic,Standard,Upgrade,Online Browse,System
+CHG000223,CUST00394,2022-03-08,Standard,Basic,Downgrade,Promotion Offer,Agent
+CHG000224,CUST00394,2021-10-06,Basic,Standard,Upgrade,Usage Needs,Customer
+CHG000225,CUST00394,2021-11-14,Standard,Basic,Downgrade,Usage Needs,System
+CHG000226,CUST00395,2024-05-10,Basic,Enterprise,Upgrade,Too Expensive,Customer
+CHG000227,CUST00398,2022-08-17,Premium,Enterprise,Upgrade,Online Browse,Agent
+CHG000228,CUST00398,2022-04-04,Enterprise,Premium,Downgrade,,Agent
+CHG000229,CUST00398,2022-05-13,Premium,Enterprise,Upgrade,Too Expensive,System
+CHG000230,CUST00399,2021-09-15,Standard,Enterprise,Upgrade,Better Value,System
+CHG000231,CUST00399,2021-01-15,Enterprise,Standard,Downgrade,Agent Recommendation,Agent
+CHG000232,CUST00403,2022-06-25,Standard,Basic,Downgrade,Promotion Offer,System
+CHG000233,CUST00405,2023-08-27,Enterprise,Basic,Downgrade,Usage Needs,Agent
+CHG000234,CUST00405,2023-12-04,Basic,Standard,Upgrade,Better Value,System
+CHG000235,CUST00405,2023-12-29,Standard,Enterprise,Upgrade,Usage Needs,Customer
+CHG000236,CUST00406,2021-11-24,Basic,Standard,Upgrade,Online Browse,System
+CHG000237,CUST00406,2022-03-18,Standard,Premium,Upgrade,Too Expensive,Customer
+CHG000238,CUST00408,2021-11-01,Premium,Standard,Downgrade,Agent Recommendation,Agent
+CHG000239,CUST00415,2020-07-04,Basic,Enterprise,Upgrade,Promotion Offer,Customer
+CHG000240,CUST00415,2021-08-26,Enterprise,Premium,Downgrade,Promotion Offer,Agent
+CHG000241,CUST00416,2020-12-06,Premium,Standard,Downgrade,,Customer
+CHG000242,CUST00419,2021-10-27,Standard,Basic,Downgrade,Promotion Offer,System
+CHG000243,CUST00421,2021-06-01,Basic,Standard,Upgrade,,System
+CHG000244,CUST00423,2020-12-02,Enterprise,Standard,Downgrade,Too Expensive,Customer
+CHG000245,CUST00423,2021-02-17,Standard,Enterprise,Upgrade,Online Browse,Customer
+CHG000246,CUST00433,2020-11-17,Standard,Premium,Upgrade,Too Expensive,System
+CHG000247,CUST00437,2023-03-28,Enterprise,Premium,Downgrade,,System
+CHG000248,CUST00437,2024-04-29,Premium,Enterprise,Upgrade,Too Expensive,System
+CHG000249,CUST00439,2022-10-19,Basic,Premium,Upgrade,Better Value,Agent
+CHG000250,CUST00439,2022-03-14,Premium,Standard,Downgrade,,Customer
+CHG000251,CUST00439,2022-12-23,Standard,Enterprise,Upgrade,Online Browse,Customer
+CHG000252,CUST00440,2024-04-24,Standard,Premium,Upgrade,Too Expensive,Customer
+CHG000253,CUST00440,2023-09-18,Premium,Basic,Downgrade,Agent Recommendation,Agent
+CHG000254,CUST00442,2021-01-23,Standard,Basic,Downgrade,Promotion Offer,System
+CHG000255,CUST00443,2023-09-28,Basic,Standard,Upgrade,Agent Recommendation,Customer
+CHG000256,CUST00443,2023-07-26,Standard,Premium,Upgrade,Agent Recommendation,Agent
+CHG000257,CUST00446,2023-02-06,Premium,Enterprise,Upgrade,Promotion Offer,Agent
+CHG000258,CUST00446,2022-05-30,Enterprise,Basic,Downgrade,Too Expensive,Customer
+CHG000259,CUST00452,2022-06-17,Enterprise,Premium,Downgrade,Promotion Offer,Customer
+CHG000260,CUST00456,2024-03-14,Premium,Enterprise,Upgrade,Promotion Offer,Agent
+CHG000261,CUST00462,2021-10-17,Enterprise,Basic,Downgrade,Too Expensive,Customer
+CHG000262,CUST00462,2021-06-10,Basic,Standard,Upgrade,Better Value,Agent
+CHG000263,CUST00463,2023-05-07,Standard,Basic,Downgrade,Too Expensive,System
+CHG000264,CUST00471,2022-04-10,Standard,Enterprise,Upgrade,Usage Needs,Customer
+CHG000265,CUST00471,2021-04-27,Enterprise,Basic,Downgrade,Usage Needs,Agent
+CHG000266,CUST00473,2021-10-23,Premium,Basic,Downgrade,Too Expensive,Agent
+CHG000267,CUST00475,2020-12-29,Standard,Premium,Upgrade,Online Browse,System
+CHG000268,CUST00475,2021-06-29,Premium,Enterprise,Upgrade,,Agent
+CHG000269,CUST00475,2021-06-02,Enterprise,Standard,Downgrade,Agent Recommendation,Customer
+CHG000270,CUST00476,2023-03-02,Standard,Premium,Upgrade,Agent Recommendation,System
+CHG000271,CUST00480,2022-08-04,Enterprise,Standard,Downgrade,Better Value,Customer
+CHG000272,CUST00482,2022-05-23,Enterprise,Premium,Downgrade,,Customer
+CHG000273,CUST00490,2021-04-12,Premium,Basic,Downgrade,Online Browse,Agent
+CHG000274,CUST00491,2022-08-17,Basic,Enterprise,Upgrade,Promotion Offer,System
+CHG000275,CUST00491,2022-04-08,Enterprise,Premium,Downgrade,Online Browse,Customer
+CHG000276,CUST00492,2022-12-16,Enterprise,Standard,Downgrade,,Customer
+CHG000277,CUST00496,2024-03-31,Enterprise,Premium,Downgrade,Agent Recommendation,System
+CHG000278,CUST00497,2023-05-03,Standard,Basic,Downgrade,Promotion Offer,System
+CHG000279,CUST00498,2022-12-14,Basic,Enterprise,Upgrade,Promotion Offer,Agent
+CHG000280,CUST00498,2022-11-27,Enterprise,Basic,Downgrade,Agent Recommendation,System
+CHG000281,CUST00501,2022-10-03,Premium,Standard,Downgrade,,Agent
+CHG000282,CUST00503,2023-08-30,Premium,Standard,Downgrade,Promotion Offer,Customer
+CHG000283,CUST00503,2024-03-05,Standard,Enterprise,Upgrade,Usage Needs,Customer
+CHG000284,CUST00503,2024-01-12,Enterprise,Basic,Downgrade,Promotion Offer,System
+CHG000285,CUST00504,2022-07-01,Premium,Enterprise,Upgrade,,System
+CHG000286,CUST00504,2021-09-06,Enterprise,Standard,Downgrade,Too Expensive,Customer
+CHG000287,CUST00505,2021-01-22,Premium,Standard,Downgrade,Agent Recommendation,Customer
+CHG000288,CUST00509,2022-09-22,Basic,Enterprise,Upgrade,Better Value,Agent
+CHG000289,CUST00513,2023-06-26,Premium,Enterprise,Upgrade,,Customer
+CHG000290,CUST00514,2021-01-21,Enterprise,Standard,Downgrade,Better Value,Agent
+CHG000291,CUST00515,2023-02-17,Basic,Enterprise,Upgrade,Usage Needs,Customer
+CHG000292,CUST00517,2022-04-14,Enterprise,Premium,Downgrade,Usage Needs,Agent
+CHG000293,CUST00517,2022-03-22,Premium,Standard,Downgrade,Promotion Offer,Agent
+CHG000294,CUST00521,2022-12-13,Enterprise,Basic,Downgrade,Agent Recommendation,Customer
+CHG000295,CUST00521,2023-03-02,Basic,Premium,Upgrade,Online Browse,System
+CHG000296,CUST00521,2022-12-08,Premium,Standard,Downgrade,,Customer
+CHG000297,CUST00524,2023-10-17,Standard,Enterprise,Upgrade,Too Expensive,Agent
+CHG000298,CUST00524,2023-06-04,Enterprise,Standard,Downgrade,Promotion Offer,System
+CHG000299,CUST00524,2023-07-16,Standard,Enterprise,Upgrade,Too Expensive,Customer
+CHG000300,CUST00527,2021-10-21,Premium,Standard,Downgrade,Promotion Offer,Customer
+CHG000301,CUST00527,2022-07-01,Standard,Premium,Upgrade,Agent Recommendation,System
+CHG000302,CUST00527,2022-04-14,Premium,Basic,Downgrade,Too Expensive,Customer
+CHG000303,CUST00528,2022-11-14,Premium,Enterprise,Upgrade,Online Browse,Customer
+CHG000304,CUST00528,2023-04-29,Enterprise,Standard,Downgrade,Usage Needs,Agent
+CHG000305,CUST00535,2024-03-04,Enterprise,Standard,Downgrade,,System
+CHG000306,CUST00536,2021-05-15,Premium,Enterprise,Upgrade,,System
+CHG000307,CUST00538,2023-04-17,Premium,Enterprise,Upgrade,Usage Needs,Customer
+CHG000308,CUST00538,2023-11-08,Enterprise,Premium,Downgrade,Promotion Offer,System
+CHG000309,CUST00539,2023-02-03,Premium,Standard,Downgrade,,Agent
+CHG000310,CUST00540,2023-12-16,Basic,Premium,Upgrade,Online Browse,System
+CHG000311,CUST00541,2023-06-11,Enterprise,Basic,Downgrade,Usage Needs,System
+CHG000312,CUST00542,2022-01-27,Standard,Basic,Downgrade,Promotion Offer,Agent
+CHG000313,CUST00543,2022-11-18,Enterprise,Basic,Downgrade,Too Expensive,System
+CHG000314,CUST00545,2022-11-08,Premium,Enterprise,Upgrade,Promotion Offer,Agent
+CHG000315,CUST00546,2023-03-13,Basic,Premium,Upgrade,Too Expensive,Agent
+CHG000316,CUST00549,2022-11-22,Standard,Basic,Downgrade,Better Value,Customer
+CHG000317,CUST00563,2022-10-19,Premium,Basic,Downgrade,Online Browse,Customer
+CHG000318,CUST00565,2023-11-24,Enterprise,Basic,Downgrade,Online Browse,System
+CHG000319,CUST00566,2024-01-03,Premium,Basic,Downgrade,Agent Recommendation,Customer
+CHG000320,CUST00566,2023-12-23,Basic,Standard,Upgrade,,Agent
+CHG000321,CUST00567,2022-06-27,Standard,Premium,Upgrade,,System
+CHG000322,CUST00567,2022-08-02,Premium,Enterprise,Upgrade,Agent Recommendation,Agent
+CHG000323,CUST00569,2023-09-20,Basic,Premium,Upgrade,Usage Needs,Customer
+CHG000324,CUST00569,2022-11-26,Premium,Basic,Downgrade,Promotion Offer,Customer
+CHG000325,CUST00569,2023-01-25,Basic,Standard,Upgrade,Promotion Offer,System
+CHG000326,CUST00575,2021-12-23,Premium,Standard,Downgrade,Better Value,Customer
+CHG000327,CUST00576,2024-04-08,Premium,Enterprise,Upgrade,Too Expensive,System
+CHG000328,CUST00578,2022-06-15,Enterprise,Premium,Downgrade,Online Browse,System
+CHG000329,CUST00580,2023-11-24,Standard,Basic,Downgrade,Promotion Offer,Customer
+CHG000330,CUST00583,2022-05-30,Basic,Standard,Upgrade,Agent Recommendation,System
+CHG000331,CUST00589,2022-04-18,Enterprise,Basic,Downgrade,Online Browse,Agent
+CHG000332,CUST00592,2021-05-13,Basic,Standard,Upgrade,,Customer
+CHG000333,CUST00592,2021-03-02,Standard,Enterprise,Upgrade,Promotion Offer,Customer
+CHG000334,CUST00592,2020-09-06,Enterprise,Premium,Downgrade,Promotion Offer,System
+CHG000335,CUST00594,2023-09-01,Standard,Basic,Downgrade,Online Browse,Agent
+CHG000336,CUST00598,2022-10-28,Standard,Basic,Downgrade,Too Expensive,Agent
+CHG000337,CUST00598,2022-06-15,Basic,Premium,Upgrade,Better Value,System
+CHG000338,CUST00598,2022-07-29,Premium,Enterprise,Upgrade,Usage Needs,Agent
+CHG000339,CUST00600,2023-12-06,Premium,Standard,Downgrade,Too Expensive,Customer
+CHG000340,CUST00600,2023-06-12,Standard,Premium,Upgrade,Promotion Offer,Agent
+CHG000341,CUST00601,2022-01-05,Basic,Standard,Upgrade,,Agent
+CHG000342,CUST00602,2024-03-27,Enterprise,Basic,Downgrade,Agent Recommendation,System
+CHG000343,CUST00603,2023-07-17,Premium,Enterprise,Upgrade,Agent Recommendation,System
+CHG000344,CUST00607,2021-10-04,Enterprise,Standard,Downgrade,Online Browse,System
+CHG000345,CUST00610,2020-08-23,Premium,Enterprise,Upgrade,Too Expensive,Customer
+CHG000346,CUST00617,2023-01-02,Premium,Standard,Downgrade,,Customer
+CHG000347,CUST00617,2023-08-28,Standard,Basic,Downgrade,Agent Recommendation,Agent
+CHG000348,CUST00618,2021-05-14,Enterprise,Standard,Downgrade,Better Value,System
+CHG000349,CUST00621,2021-03-06,Premium,Basic,Downgrade,Online Browse,System
+CHG000350,CUST00623,2021-11-07,Basic,Standard,Upgrade,Better Value,Agent
+CHG000351,CUST00626,2024-02-07,Standard,Basic,Downgrade,Promotion Offer,System
+CHG000352,CUST00626,2023-06-28,Basic,Standard,Upgrade,Online Browse,Agent
+CHG000353,CUST00628,2024-05-06,Enterprise,Premium,Downgrade,Online Browse,System
+CHG000354,CUST00629,2022-02-14,Standard,Premium,Upgrade,Online Browse,Customer
+CHG000355,CUST00629,2022-08-19,Premium,Basic,Downgrade,Usage Needs,Customer
+CHG000356,CUST00631,2023-12-06,Standard,Premium,Upgrade,,Agent
+CHG000357,CUST00634,2024-01-14,Basic,Enterprise,Upgrade,Online Browse,System
+CHG000358,CUST00636,2022-02-10,Premium,Basic,Downgrade,Online Browse,Customer
+CHG000359,CUST00644,2024-01-17,Premium,Basic,Downgrade,Agent Recommendation,System
+CHG000360,CUST00646,2022-03-31,Premium,Enterprise,Upgrade,Online Browse,Customer
+CHG000361,CUST00650,2024-03-06,Enterprise,Standard,Downgrade,Online Browse,Agent
+CHG000362,CUST00653,2022-01-23,Standard,Premium,Upgrade,Too Expensive,System
+CHG000363,CUST00653,2022-08-09,Premium,Basic,Downgrade,,Agent
+CHG000364,CUST00655,2022-12-14,Basic,Standard,Upgrade,,Customer
+CHG000365,CUST00655,2022-11-03,Standard,Enterprise,Upgrade,Agent Recommendation,Agent
+CHG000366,CUST00655,2022-08-24,Enterprise,Standard,Downgrade,Usage Needs,Customer
+CHG000367,CUST00658,2021-07-22,Enterprise,Premium,Downgrade,Agent Recommendation,Agent
+CHG000368,CUST00659,2022-02-15,Basic,Premium,Upgrade,Too Expensive,Customer
+CHG000369,CUST00659,2021-05-07,Premium,Basic,Downgrade,Usage Needs,Customer
+CHG000370,CUST00662,2024-01-06,Premium,Basic,Downgrade,Agent Recommendation,System
+CHG000371,CUST00663,2021-04-23,Basic,Standard,Upgrade,,System
+CHG000372,CUST00663,2021-10-06,Standard,Premium,Upgrade,,Agent
+CHG000373,CUST00666,2021-06-04,Premium,Enterprise,Upgrade,Agent Recommendation,System
+CHG000374,CUST00668,2022-06-10,Standard,Enterprise,Upgrade,Better Value,Agent
+CHG000375,CUST00672,2022-08-22,Enterprise,Standard,Downgrade,Online Browse,System
+CHG000376,CUST00674,2021-06-10,Premium,Standard,Downgrade,,Customer
+CHG000377,CUST00674,2022-02-10,Standard,Premium,Upgrade,Better Value,System
+CHG000378,CUST00676,2022-08-02,Enterprise,Basic,Downgrade,Usage Needs,System
+CHG000379,CUST00676,2022-11-06,Basic,Enterprise,Upgrade,Better Value,System
+CHG000380,CUST00676,2023-03-19,Enterprise,Basic,Downgrade,Online Browse,Agent
+CHG000381,CUST00678,2024-04-17,Enterprise,Standard,Downgrade,Too Expensive,Customer
+CHG000382,CUST00678,2024-02-13,Standard,Premium,Upgrade,Online Browse,Customer
+CHG000383,CUST00678,2024-04-05,Premium,Enterprise,Upgrade,Better Value,Customer
+CHG000384,CUST00680,2023-09-25,Basic,Standard,Upgrade,,Agent
+CHG000385,CUST00680,2023-11-28,Standard,Basic,Downgrade,Too Expensive,Customer
+CHG000386,CUST00681,2022-12-24,Basic,Premium,Upgrade,Usage Needs,Customer
+CHG000387,CUST00683,2020-09-14,Standard,Basic,Downgrade,Promotion Offer,System
+CHG000388,CUST00684,2022-11-20,Enterprise,Premium,Downgrade,Too Expensive,System
+CHG000389,CUST00685,2022-03-02,Enterprise,Basic,Downgrade,Promotion Offer,Agent
+CHG000390,CUST00685,2022-10-20,Basic,Premium,Upgrade,Agent Recommendation,Agent
+CHG000391,CUST00687,2023-05-03,Enterprise,Basic,Downgrade,Promotion Offer,Agent
+CHG000392,CUST00688,2024-02-08,Standard,Premium,Upgrade,Usage Needs,System
+CHG000393,CUST00689,2023-03-28,Standard,Enterprise,Upgrade,Promotion Offer,Agent
+CHG000394,CUST00691,2021-10-05,Enterprise,Basic,Downgrade,Too Expensive,System
+CHG000395,CUST00694,2021-09-03,Premium,Enterprise,Upgrade,Usage Needs,Customer
+CHG000396,CUST00694,2022-03-01,Enterprise,Standard,Downgrade,Online Browse,System
+CHG000397,CUST00695,2023-04-06,Premium,Enterprise,Upgrade,,System
+CHG000398,CUST00695,2022-12-24,Enterprise,Standard,Downgrade,Agent Recommendation,Customer
+CHG000399,CUST00707,2024-03-13,Enterprise,Standard,Downgrade,Agent Recommendation,System
+CHG000400,CUST00708,2020-11-10,Standard,Basic,Downgrade,Usage Needs,System
+CHG000401,CUST00708,2021-01-11,Basic,Standard,Upgrade,Usage Needs,Agent
+CHG000402,CUST00712,2023-12-21,Premium,Standard,Downgrade,Online Browse,Customer
+CHG000403,CUST00712,2023-11-25,Standard,Enterprise,Upgrade,Too Expensive,System
+CHG000404,CUST00717,2020-11-24,Basic,Enterprise,Upgrade,Agent Recommendation,System
+CHG000405,CUST00718,2023-02-05,Basic,Premium,Upgrade,Online Browse,Customer
+CHG000406,CUST00719,2021-03-24,Basic,Premium,Upgrade,Usage Needs,Customer
+CHG000407,CUST00724,2021-10-27,Basic,Standard,Upgrade,Online Browse,System
+CHG000408,CUST00725,2022-12-16,Standard,Basic,Downgrade,,System
+CHG000409,CUST00728,2022-05-23,Basic,Standard,Upgrade,Online Browse,System
+CHG000410,CUST00730,2023-07-18,Standard,Enterprise,Upgrade,Too Expensive,Customer
+CHG000411,CUST00730,2022-09-17,Enterprise,Standard,Downgrade,Promotion Offer,System
+CHG000412,CUST00730,2023-02-16,Standard,Basic,Downgrade,Promotion Offer,Agent
+CHG000413,CUST00732,2021-05-01,Standard,Premium,Upgrade,,Customer
+CHG000414,CUST00732,2021-04-25,Premium,Basic,Downgrade,Usage Needs,Customer
+CHG000415,CUST00732,2021-07-27,Basic,Premium,Upgrade,Better Value,Agent
+CHG000416,CUST00733,2022-11-17,Premium,Standard,Downgrade,Agent Recommendation,Customer
+CHG000417,CUST00736,2021-03-11,Basic,Standard,Upgrade,,System
+CHG000418,CUST00737,2022-12-31,Enterprise,Premium,Downgrade,Online Browse,Customer
+CHG000419,CUST00737,2022-09-19,Premium,Basic,Downgrade,Agent Recommendation,Agent
+CHG000420,CUST00738,2021-12-26,Basic,Enterprise,Upgrade,Agent Recommendation,Customer
+CHG000421,CUST00742,2021-05-15,Premium,Standard,Downgrade,Online Browse,Customer
+CHG000422,CUST00748,2021-09-28,Basic,Enterprise,Upgrade,,Customer
+CHG000423,CUST00750,2021-05-30,Enterprise,Standard,Downgrade,Better Value,Agent
+CHG000424,CUST00752,2023-11-17,Basic,Enterprise,Upgrade,Usage Needs,System
+CHG000425,CUST00752,2023-12-14,Enterprise,Premium,Downgrade,Better Value,Agent
+CHG000426,CUST00754,2023-12-25,Basic,Premium,Upgrade,Too Expensive,Agent
+CHG000427,CUST00757,2024-03-03,Standard,Premium,Upgrade,Usage Needs,System
+CHG000428,CUST00758,2022-06-15,Enterprise,Standard,Downgrade,Too Expensive,System
+CHG000429,CUST00758,2021-08-20,Standard,Premium,Upgrade,Better Value,Agent
+CHG000430,CUST00761,2023-11-16,Basic,Enterprise,Upgrade,Better Value,Agent
+CHG000431,CUST00762,2023-11-18,Premium,Enterprise,Upgrade,Online Browse,Customer
+CHG000432,CUST00763,2020-11-15,Standard,Enterprise,Upgrade,,System
+CHG000433,CUST00763,2020-10-14,Enterprise,Premium,Downgrade,,System
+CHG000434,CUST00763,2021-09-07,Premium,Standard,Downgrade,,Agent
+CHG000435,CUST00764,2021-04-12,Standard,Basic,Downgrade,Usage Needs,Agent
+CHG000436,CUST00765,2022-09-21,Enterprise,Standard,Downgrade,Usage Needs,Customer
+CHG000437,CUST00765,2021-11-04,Standard,Basic,Downgrade,Promotion Offer,Agent
+CHG000438,CUST00768,2021-07-08,Basic,Enterprise,Upgrade,Online Browse,Agent
+CHG000439,CUST00768,2021-07-12,Enterprise,Standard,Downgrade,Promotion Offer,Agent
+CHG000440,CUST00768,2021-01-11,Standard,Basic,Downgrade,Usage Needs,Customer
+CHG000441,CUST00772,2023-01-14,Enterprise,Basic,Downgrade,Promotion Offer,Customer
+CHG000442,CUST00772,2023-04-16,Basic,Enterprise,Upgrade,Better Value,Customer
+CHG000443,CUST00772,2023-05-24,Enterprise,Basic,Downgrade,Better Value,Agent
+CHG000444,CUST00775,2021-09-14,Premium,Standard,Downgrade,Online Browse,Agent
+CHG000445,CUST00775,2021-01-03,Standard,Enterprise,Upgrade,Agent Recommendation,System
+CHG000446,CUST00782,2022-05-15,Enterprise,Standard,Downgrade,Usage Needs,Agent
+CHG000447,CUST00782,2022-05-04,Standard,Enterprise,Upgrade,Usage Needs,Agent
+CHG000448,CUST00782,2021-11-07,Enterprise,Premium,Downgrade,Too Expensive,Customer
+CHG000449,CUST00785,2021-07-13,Standard,Enterprise,Upgrade,,System
+CHG000450,CUST00785,2021-02-15,Enterprise,Basic,Downgrade,Too Expensive,Agent
+CHG000451,CUST00787,2020-08-24,Standard,Enterprise,Upgrade,Agent Recommendation,System
+CHG000452,CUST00790,2022-11-12,Enterprise,Premium,Downgrade,,System
+CHG000453,CUST00790,2023-10-08,Premium,Enterprise,Upgrade,,System
+CHG000454,CUST00790,2022-07-18,Enterprise,Standard,Downgrade,Better Value,Customer
+CHG000455,CUST00797,2021-02-16,Standard,Premium,Upgrade,Promotion Offer,Customer
+CHG000456,CUST00797,2021-05-29,Premium,Standard,Downgrade,Online Browse,Agent
+CHG000457,CUST00799,2023-10-25,Enterprise,Basic,Downgrade,Online Browse,Customer
+CHG000458,CUST00799,2023-03-03,Basic,Enterprise,Upgrade,,Agent
+CHG000459,CUST00802,2022-06-24,Standard,Premium,Upgrade,Too Expensive,Customer
+CHG000460,CUST00802,2023-01-21,Premium,Standard,Downgrade,,Agent
+CHG000461,CUST00806,2021-04-24,Standard,Enterprise,Upgrade,Online Browse,Agent
+CHG000462,CUST00806,2021-06-24,Enterprise,Basic,Downgrade,Too Expensive,Agent
+CHG000463,CUST00806,2021-02-07,Basic,Premium,Upgrade,Too Expensive,Customer
+CHG000464,CUST00811,2022-11-06,Basic,Standard,Upgrade,Agent Recommendation,Agent
+CHG000465,CUST00814,2023-01-25,Standard,Premium,Upgrade,Promotion Offer,System
+CHG000466,CUST00814,2024-01-11,Premium,Standard,Downgrade,Better Value,Agent
+CHG000467,CUST00814,2022-11-16,Standard,Basic,Downgrade,Online Browse,System
+CHG000468,CUST00817,2023-10-30,Basic,Standard,Upgrade,Agent Recommendation,Customer
+CHG000469,CUST00817,2023-12-21,Standard,Premium,Upgrade,Online Browse,System
+CHG000470,CUST00818,2022-08-31,Basic,Premium,Upgrade,Usage Needs,Agent
+CHG000471,CUST00818,2022-09-06,Premium,Basic,Downgrade,Online Browse,Customer
+CHG000472,CUST00820,2022-01-04,Basic,Enterprise,Upgrade,Online Browse,Customer
+CHG000473,CUST00820,2022-02-25,Enterprise,Standard,Downgrade,Agent Recommendation,Agent
+CHG000474,CUST00822,2022-08-17,Standard,Premium,Upgrade,Agent Recommendation,Customer
+CHG000475,CUST00826,2024-01-15,Premium,Standard,Downgrade,Agent Recommendation,Customer
+CHG000476,CUST00827,2023-09-21,Basic,Premium,Upgrade,Agent Recommendation,System
+CHG000477,CUST00828,2024-02-03,Standard,Basic,Downgrade,Promotion Offer,System
+CHG000478,CUST00829,2022-12-28,Enterprise,Premium,Downgrade,Online Browse,System
+CHG000479,CUST00829,2022-07-05,Premium,Standard,Downgrade,,Agent
+CHG000480,CUST00829,2022-09-21,Standard,Premium,Upgrade,Better Value,Agent
+CHG000481,CUST00832,2023-11-28,Premium,Basic,Downgrade,Agent Recommendation,Customer
+CHG000482,CUST00846,2023-05-17,Premium,Standard,Downgrade,Too Expensive,Agent
+CHG000483,CUST00849,2022-03-30,Standard,Premium,Upgrade,Promotion Offer,Agent
+CHG000484,CUST00850,2023-01-30,Standard,Enterprise,Upgrade,,System
+CHG000485,CUST00851,2022-12-02,Premium,Enterprise,Upgrade,Too Expensive,Agent
+CHG000486,CUST00851,2023-10-14,Enterprise,Basic,Downgrade,Agent Recommendation,Customer
+CHG000487,CUST00856,2024-01-27,Enterprise,Basic,Downgrade,Usage Needs,Agent
+CHG000488,CUST00856,2024-01-22,Basic,Premium,Upgrade,Promotion Offer,Customer
+CHG000489,CUST00859,2022-08-18,Premium,Enterprise,Upgrade,Too Expensive,System
+CHG000490,CUST00866,2022-01-24,Standard,Basic,Downgrade,Promotion Offer,System
+CHG000491,CUST00866,2021-12-20,Basic,Standard,Upgrade,Agent Recommendation,System
+CHG000492,CUST00878,2022-01-22,Standard,Premium,Upgrade,Promotion Offer,Agent
+CHG000493,CUST00878,2022-11-04,Premium,Enterprise,Upgrade,Online Browse,Customer
+CHG000494,CUST00880,2023-04-02,Premium,Enterprise,Upgrade,Better Value,Customer
+CHG000495,CUST00881,2021-09-09,Basic,Standard,Upgrade,,Agent
+CHG000496,CUST00887,2022-03-27,Premium,Standard,Downgrade,,System
+CHG000497,CUST00888,2021-04-19,Basic,Premium,Upgrade,Too Expensive,System
+CHG000498,CUST00891,2021-08-28,Enterprise,Standard,Downgrade,Online Browse,Customer
+CHG000499,CUST00894,2023-12-30,Basic,Premium,Upgrade,Too Expensive,Agent
+CHG000500,CUST00894,2023-06-21,Premium,Standard,Downgrade,Usage Needs,System
+CHG000501,CUST00894,2023-11-12,Standard,Enterprise,Upgrade,Agent Recommendation,Customer
+CHG000502,CUST00895,2022-05-12,Enterprise,Basic,Downgrade,Online Browse,Agent
+CHG000503,CUST00895,2022-11-17,Basic,Premium,Upgrade,Too Expensive,Customer
+CHG000504,CUST00898,2023-08-26,Basic,Enterprise,Upgrade,Agent Recommendation,Agent
+CHG000505,CUST00902,2022-07-17,Enterprise,Premium,Downgrade,,Customer
+CHG000506,CUST00902,2022-08-23,Premium,Standard,Downgrade,Online Browse,Customer
+CHG000507,CUST00902,2022-03-05,Standard,Basic,Downgrade,Too Expensive,Customer
+CHG000508,CUST00904,2022-02-08,Basic,Enterprise,Upgrade,Usage Needs,Agent
+CHG000509,CUST00904,2022-08-15,Enterprise,Standard,Downgrade,Usage Needs,Customer
+CHG000510,CUST00907,2020-06-19,Standard,Premium,Upgrade,Agent Recommendation,Agent
+CHG000511,CUST00909,2023-09-15,Premium,Standard,Downgrade,Usage Needs,Agent
+CHG000512,CUST00909,2024-04-03,Standard,Premium,Upgrade,Promotion Offer,Agent
+CHG000513,CUST00913,2021-02-08,Enterprise,Standard,Downgrade,Online Browse,System
+CHG000514,CUST00913,2020-10-29,Standard,Enterprise,Upgrade,Online Browse,Customer
+CHG000515,CUST00914,2023-10-09,Standard,Enterprise,Upgrade,Too Expensive,System
+CHG000516,CUST00916,2024-01-01,Basic,Enterprise,Upgrade,Better Value,System
+CHG000517,CUST00920,2021-09-02,Basic,Standard,Upgrade,Too Expensive,System
+CHG000518,CUST00921,2020-07-22,Premium,Standard,Downgrade,Usage Needs,Agent
+CHG000519,CUST00921,2021-04-01,Standard,Enterprise,Upgrade,Better Value,Customer
+CHG000520,CUST00921,2021-05-23,Enterprise,Basic,Downgrade,Promotion Offer,Customer
+CHG000521,CUST00922,2023-09-26,Standard,Premium,Upgrade,Better Value,Agent
+CHG000522,CUST00924,2023-06-01,Basic,Premium,Upgrade,Agent Recommendation,Customer
+CHG000523,CUST00926,2022-11-16,Basic,Enterprise,Upgrade,Promotion Offer,System
+CHG000524,CUST00927,2023-03-30,Standard,Premium,Upgrade,,System
+CHG000525,CUST00928,2021-10-13,Premium,Basic,Downgrade,,System
+CHG000526,CUST00932,2021-11-24,Basic,Premium,Upgrade,Online Browse,System
+CHG000527,CUST00935,2023-12-05,Premium,Standard,Downgrade,Too Expensive,Agent
+CHG000528,CUST00935,2022-11-29,Standard,Basic,Downgrade,Better Value,System
+CHG000529,CUST00936,2021-01-07,Premium,Standard,Downgrade,Agent Recommendation,Agent
+CHG000530,CUST00939,2023-12-13,Basic,Standard,Upgrade,Usage Needs,System
+CHG000531,CUST00939,2023-12-12,Standard,Basic,Downgrade,Too Expensive,Agent
+CHG000532,CUST00940,2020-10-28,Enterprise,Standard,Downgrade,Better Value,Customer
+CHG000533,CUST00943,2024-01-25,Premium,Standard,Downgrade,Better Value,System
+CHG000534,CUST00944,2022-04-14,Standard,Premium,Upgrade,Too Expensive,Agent
+CHG000535,CUST00944,2021-12-31,Premium,Standard,Downgrade,Agent Recommendation,System
+CHG000536,CUST00944,2021-11-24,Standard,Basic,Downgrade,Online Browse,Customer
+CHG000537,CUST00947,2021-06-22,Premium,Basic,Downgrade,Better Value,Customer
+CHG000538,CUST00953,2021-08-11,Basic,Standard,Upgrade,Better Value,Agent
+CHG000539,CUST00953,2022-04-03,Standard,Enterprise,Upgrade,Too Expensive,Agent
+CHG000540,CUST00956,2022-12-17,Enterprise,Basic,Downgrade,Too Expensive,Customer
+CHG000541,CUST00956,2022-11-03,Basic,Enterprise,Upgrade,Too Expensive,System
+CHG000542,CUST00956,2023-05-09,Enterprise,Standard,Downgrade,,Agent
+CHG000543,CUST00958,2021-12-15,Premium,Standard,Downgrade,Agent Recommendation,Agent
+CHG000544,CUST00967,2022-03-10,Basic,Standard,Upgrade,Better Value,Agent
+CHG000545,CUST00967,2022-05-15,Standard,Enterprise,Upgrade,Better Value,Agent
+CHG000546,CUST00974,2021-06-28,Basic,Premium,Upgrade,Promotion Offer,Customer
+CHG000547,CUST00974,2022-05-16,Premium,Enterprise,Upgrade,,System
+CHG000548,CUST00976,2023-09-07,Premium,Enterprise,Upgrade,Online Browse,Agent
+CHG000549,CUST00976,2023-05-09,Enterprise,Basic,Downgrade,,Customer
+CHG000550,CUST00976,2024-05-22,Basic,Premium,Upgrade,Online Browse,Agent
+CHG000551,CUST00982,2024-04-29,Basic,Premium,Upgrade,Promotion Offer,Agent
+CHG000552,CUST00982,2024-05-05,Premium,Standard,Downgrade,Too Expensive,Agent
+CHG000553,CUST00982,2024-04-15,Standard,Premium,Upgrade,Better Value,Customer
+CHG000554,CUST00983,2023-09-20,Basic,Premium,Upgrade,Promotion Offer,Customer
+CHG000555,CUST00983,2023-12-28,Premium,Basic,Downgrade,Usage Needs,System
+CHG000556,CUST00983,2023-10-05,Basic,Premium,Upgrade,Online Browse,Agent
+CHG000557,CUST00985,2021-12-01,Basic,Premium,Upgrade,Usage Needs,System
+CHG000558,CUST00985,2022-02-15,Premium,Standard,Downgrade,Usage Needs,Agent
+CHG000559,CUST00987,2022-03-31,Premium,Standard,Downgrade,Agent Recommendation,Customer
+CHG000560,CUST00987,2021-12-13,Standard,Enterprise,Upgrade,Agent Recommendation,System
+CHG000561,CUST00991,2024-04-06,Premium,Enterprise,Upgrade,,System
+CHG000562,CUST00991,2024-03-09,Enterprise,Standard,Downgrade,,System
+CHG000563,CUST00991,2024-02-20,Standard,Premium,Upgrade,Better Value,System
+CHG000564,CUST00992,2023-10-07,Premium,Standard,Downgrade,Usage Needs,Customer
+CHG000565,CUST00992,2022-08-25,Standard,Premium,Upgrade,Usage Needs,Agent
+CHG000566,CUST00999,2023-11-18,Enterprise,Basic,Downgrade,Online Browse,Customer
+CHG000567,CUST01000,2022-01-16,Basic,Standard,Upgrade,Promotion Offer,System
+CHG000568,CUST01000,2022-01-20,Standard,Premium,Upgrade,Promotion Offer,System
+CHG000569,CUST01000,2021-08-28,Premium,Basic,Downgrade,Promotion Offer,Customer
+CHG000570,CUST01005,2023-12-18,Premium,Standard,Downgrade,Usage Needs,Customer
+CHG000571,CUST01007,2022-04-28,Enterprise,Basic,Downgrade,Better Value,Customer
+CHG000572,CUST01007,2022-05-28,Basic,Standard,Upgrade,Promotion Offer,Agent
+CHG000573,CUST01007,2022-01-26,Standard,Enterprise,Upgrade,Usage Needs,Agent
+CHG000574,CUST01011,2021-11-12,Enterprise,Premium,Downgrade,Usage Needs,System
+CHG000575,CUST01020,2021-11-30,Standard,Enterprise,Upgrade,,Customer
+CHG000576,CUST01021,2024-04-22,Basic,Premium,Upgrade,Agent Recommendation,Customer
+CHG000577,CUST01023,2022-07-11,Enterprise,Basic,Downgrade,Online Browse,System
+CHG000578,CUST01023,2022-11-23,Basic,Enterprise,Upgrade,,Customer
+CHG000579,CUST01023,2021-10-03,Enterprise,Standard,Downgrade,Promotion Offer,System
+CHG000580,CUST01025,2024-04-14,Basic,Premium,Upgrade,Usage Needs,Customer
+CHG000581,CUST01031,2022-10-03,Standard,Basic,Downgrade,Promotion Offer,Agent
+CHG000582,CUST01032,2021-12-15,Standard,Premium,Upgrade,Too Expensive,System
+CHG000583,CUST01036,2020-12-03,Standard,Basic,Downgrade,Usage Needs,System
+CHG000584,CUST01036,2021-03-17,Basic,Enterprise,Upgrade,,System
+CHG000585,CUST01040,2024-04-02,Standard,Enterprise,Upgrade,Promotion Offer,System
+CHG000586,CUST01040,2023-09-05,Enterprise,Premium,Downgrade,Agent Recommendation,System
+CHG000587,CUST01041,2021-06-27,Basic,Standard,Upgrade,,Customer
+CHG000588,CUST01043,2021-09-07,Premium,Standard,Downgrade,Usage Needs,Customer
+CHG000589,CUST01043,2021-09-01,Standard,Enterprise,Upgrade,Promotion Offer,Agent
+CHG000590,CUST01045,2020-06-21,Standard,Enterprise,Upgrade,Usage Needs,System
+CHG000591,CUST01049,2024-04-18,Standard,Enterprise,Upgrade,,System
+CHG000592,CUST01052,2021-09-28,Enterprise,Premium,Downgrade,Better Value,Customer
+CHG000593,CUST01053,2023-12-23,Standard,Basic,Downgrade,Usage Needs,Customer
+CHG000594,CUST01059,2023-03-15,Enterprise,Premium,Downgrade,Usage Needs,Customer
+CHG000595,CUST01061,2022-09-05,Enterprise,Standard,Downgrade,Agent Recommendation,System
+CHG000596,CUST01069,2023-11-15,Enterprise,Standard,Downgrade,Agent Recommendation,System
+CHG000597,CUST01070,2022-12-14,Premium,Standard,Downgrade,Too Expensive,Customer
+CHG000598,CUST01072,2023-07-23,Basic,Standard,Upgrade,Promotion Offer,Customer
+CHG000599,CUST01072,2022-10-09,Standard,Premium,Upgrade,Online Browse,Customer
+CHG000600,CUST01076,2020-12-14,Standard,Premium,Upgrade,Online Browse,Agent
+CHG000601,CUST01076,2021-05-31,Premium,Standard,Downgrade,Too Expensive,System
+CHG000602,CUST01078,2022-09-13,Premium,Enterprise,Upgrade,,System
+CHG000603,CUST01078,2021-09-06,Enterprise,Standard,Downgrade,Promotion Offer,Agent
+CHG000604,CUST01079,2021-12-05,Enterprise,Premium,Downgrade,Better Value,Agent
+CHG000605,CUST01079,2022-06-23,Premium,Standard,Downgrade,Online Browse,Customer
+CHG000606,CUST01079,2022-02-09,Standard,Basic,Downgrade,Too Expensive,System
+CHG000607,CUST01085,2024-05-03,Enterprise,Basic,Downgrade,,System
+CHG000608,CUST01089,2021-03-19,Enterprise,Standard,Downgrade,Too Expensive,System
+CHG000609,CUST01091,2023-02-08,Standard,Basic,Downgrade,Online Browse,Customer
+CHG000610,CUST01093,2023-12-06,Standard,Basic,Downgrade,,System
+CHG000611,CUST01093,2023-02-15,Basic,Standard,Upgrade,Better Value,System
+CHG000612,CUST01094,2023-09-24,Standard,Basic,Downgrade,Online Browse,Agent
+CHG000613,CUST01095,2023-04-15,Basic,Standard,Upgrade,Better Value,System
+CHG000614,CUST01097,2021-06-02,Standard,Enterprise,Upgrade,Too Expensive,Customer
+CHG000615,CUST01097,2021-12-10,Enterprise,Premium,Downgrade,Online Browse,Agent
+CHG000616,CUST01097,2021-11-15,Premium,Standard,Downgrade,,System
+CHG000617,CUST01100,2021-08-19,Enterprise,Standard,Downgrade,,Customer
+CHG000618,CUST01100,2021-07-18,Standard,Enterprise,Upgrade,Better Value,Customer
+CHG000619,CUST01100,2022-01-29,Enterprise,Basic,Downgrade,Better Value,Customer
+CHG000620,CUST01102,2022-07-21,Basic,Premium,Upgrade,Usage Needs,System
+CHG000621,CUST01102,2022-10-10,Premium,Standard,Downgrade,Better Value,Customer
+CHG000622,CUST01102,2023-05-02,Standard,Enterprise,Upgrade,,Customer
+CHG000623,CUST01105,2021-07-14,Standard,Premium,Upgrade,Usage Needs,Customer
+CHG000624,CUST01106,2020-10-09,Premium,Standard,Downgrade,Better Value,Agent
+CHG000625,CUST01107,2023-08-15,Enterprise,Standard,Downgrade,Usage Needs,Customer
+CHG000626,CUST01112,2022-11-19,Standard,Enterprise,Upgrade,Usage Needs,System
+CHG000627,CUST01113,2023-12-17,Basic,Standard,Upgrade,Online Browse,System
+CHG000628,CUST01114,2020-04-01,Basic,Premium,Upgrade,,Agent
+CHG000629,CUST01114,2020-11-28,Premium,Basic,Downgrade,Online Browse,Agent
+CHG000630,CUST01117,2020-09-03,Basic,Premium,Upgrade,Too Expensive,Customer
+CHG000631,CUST01118,2022-08-11,Standard,Basic,Downgrade,Usage Needs,Agent
+CHG000632,CUST01121,2021-02-16,Enterprise,Premium,Downgrade,Promotion Offer,Customer
+CHG000633,CUST01126,2023-06-08,Enterprise,Basic,Downgrade,Better Value,Customer
+CHG000634,CUST01128,2022-07-14,Enterprise,Premium,Downgrade,Agent Recommendation,Agent
+CHG000635,CUST01132,2022-05-06,Enterprise,Standard,Downgrade,Online Browse,Agent
+CHG000636,CUST01137,2021-03-26,Standard,Basic,Downgrade,Better Value,Customer
+CHG000637,CUST01137,2022-01-09,Basic,Enterprise,Upgrade,Better Value,Agent
+CHG000638,CUST01139,2024-01-30,Standard,Premium,Upgrade,Promotion Offer,Customer
+CHG000639,CUST01147,2021-01-01,Premium,Standard,Downgrade,Too Expensive,Agent
+CHG000640,CUST01147,2020-08-09,Standard,Enterprise,Upgrade,Online Browse,Agent
+CHG000641,CUST01150,2024-05-09,Basic,Standard,Upgrade,Online Browse,Customer
+CHG000642,CUST01150,2023-06-24,Standard,Basic,Downgrade,Online Browse,System
+CHG000643,CUST01150,2024-04-24,Basic,Standard,Upgrade,Online Browse,Agent
+CHG000644,CUST01155,2023-02-12,Standard,Basic,Downgrade,Better Value,Agent
+CHG000645,CUST01155,2022-11-23,Basic,Enterprise,Upgrade,Too Expensive,Customer
+CHG000646,CUST01156,2023-03-02,Basic,Premium,Upgrade,Agent Recommendation,Customer
+CHG000647,CUST01157,2023-10-12,Basic,Premium,Upgrade,,Agent
+CHG000648,CUST01159,2022-09-24,Standard,Enterprise,Upgrade,Online Browse,Customer
+CHG000649,CUST01159,2023-02-16,Enterprise,Premium,Downgrade,Online Browse,System
+CHG000650,CUST01160,2024-01-29,Basic,Standard,Upgrade,Agent Recommendation,System
+CHG000651,CUST01163,2023-08-24,Enterprise,Premium,Downgrade,Online Browse,Customer
+CHG000652,CUST01163,2023-08-18,Premium,Enterprise,Upgrade,,Customer
+CHG000653,CUST01166,2024-03-18,Premium,Basic,Downgrade,Agent Recommendation,System
+CHG000654,CUST01167,2022-04-16,Standard,Enterprise,Upgrade,Usage Needs,Agent
+CHG000655,CUST01171,2023-05-04,Standard,Basic,Downgrade,Better Value,System
+CHG000656,CUST01173,2021-12-27,Basic,Enterprise,Upgrade,,Agent
+CHG000657,CUST01178,2024-02-17,Standard,Basic,Downgrade,Better Value,System
+CHG000658,CUST01179,2023-10-04,Premium,Enterprise,Upgrade,Promotion Offer,Agent
+CHG000659,CUST01188,2023-02-18,Basic,Enterprise,Upgrade,Agent Recommendation,System
+CHG000660,CUST01188,2022-08-06,Enterprise,Standard,Downgrade,Usage Needs,Customer
+CHG000661,CUST01188,2023-01-06,Standard,Enterprise,Upgrade,Agent Recommendation,Customer
+CHG000662,CUST01190,2024-04-04,Enterprise,Basic,Downgrade,Promotion Offer,Customer
+CHG000663,CUST01190,2023-01-20,Basic,Premium,Upgrade,Better Value,Customer
+CHG000664,CUST01191,2023-10-04,Basic,Enterprise,Upgrade,Agent Recommendation,System
+CHG000665,CUST01193,2021-02-02,Premium,Basic,Downgrade,Better Value,System
+CHG000666,CUST01194,2022-10-23,Standard,Premium,Upgrade,Too Expensive,Customer
+CHG000667,CUST01195,2024-03-29,Premium,Enterprise,Upgrade,Promotion Offer,Agent
+CHG000668,CUST01196,2021-12-20,Premium,Basic,Downgrade,Agent Recommendation,Agent
+CHG000669,CUST01196,2022-01-11,Basic,Enterprise,Upgrade,Agent Recommendation,Agent
+CHG000670,CUST01197,2021-07-24,Standard,Basic,Downgrade,,Agent
+CHG000671,CUST01199,2022-07-19,Premium,Basic,Downgrade,Online Browse,System
+CHG000672,CUST01204,2024-02-14,Premium,Basic,Downgrade,Promotion Offer,Customer
+CHG000673,CUST01208,2023-11-20,Basic,Enterprise,Upgrade,Better Value,Agent
+CHG000674,CUST01210,2022-04-11,Basic,Premium,Upgrade,Too Expensive,System
+CHG000675,CUST01216,2021-04-24,Premium,Enterprise,Upgrade,Better Value,System
+CHG000676,CUST01217,2022-01-16,Basic,Premium,Upgrade,Promotion Offer,System
+CHG000677,CUST01217,2021-12-02,Premium,Enterprise,Upgrade,Usage Needs,Customer
+CHG000678,CUST01220,2021-10-07,Basic,Standard,Upgrade,Usage Needs,Agent
+CHG000679,CUST01221,2022-07-21,Standard,Basic,Downgrade,,Customer
+CHG000680,CUST01221,2022-08-27,Basic,Standard,Upgrade,Better Value,System
+CHG000681,CUST01221,2022-02-12,Standard,Enterprise,Upgrade,,Agent
+CHG000682,CUST01224,2021-07-06,Basic,Standard,Upgrade,Too Expensive,Customer
+CHG000683,CUST01226,2024-04-25,Standard,Enterprise,Upgrade,Usage Needs,Agent
+CHG000684,CUST01227,2021-02-03,Enterprise,Premium,Downgrade,Agent Recommendation,System
+CHG000685,CUST01233,2020-10-24,Basic,Standard,Upgrade,Too Expensive,Customer
+CHG000686,CUST01236,2021-11-27,Enterprise,Standard,Downgrade,,System
+CHG000687,CUST01237,2022-04-13,Enterprise,Standard,Downgrade,,Agent
+CHG000688,CUST01238,2022-09-25,Standard,Enterprise,Upgrade,,System
+CHG000689,CUST01239,2023-01-03,Standard,Enterprise,Upgrade,Usage Needs,Customer
+CHG000690,CUST01240,2022-01-08,Standard,Premium,Upgrade,,System
+CHG000691,CUST01240,2021-04-21,Premium,Standard,Downgrade,Promotion Offer,Customer
+CHG000692,CUST01241,2022-04-16,Standard,Basic,Downgrade,Better Value,Agent
+CHG000693,CUST01241,2022-03-28,Basic,Premium,Upgrade,Too Expensive,Customer
+CHG000694,CUST01241,2022-08-31,Premium,Basic,Downgrade,Better Value,Agent
+CHG000695,CUST01242,2023-04-10,Premium,Standard,Downgrade,,Customer
+CHG000696,CUST01243,2022-07-18,Standard,Basic,Downgrade,Agent Recommendation,System
+CHG000697,CUST01243,2023-04-15,Basic,Standard,Upgrade,Usage Needs,Customer
+CHG000698,CUST01243,2023-08-15,Standard,Basic,Downgrade,Promotion Offer,Agent
+CHG000699,CUST01244,2023-07-12,Standard,Basic,Downgrade,Too Expensive,Customer
+CHG000700,CUST01248,2022-01-19,Enterprise,Premium,Downgrade,Online Browse,Customer
+CHG000701,CUST01252,2024-02-12,Premium,Enterprise,Upgrade,Agent Recommendation,System
+CHG000702,CUST01252,2024-05-04,Enterprise,Standard,Downgrade,Usage Needs,System
+CHG000703,CUST01254,2021-09-30,Standard,Basic,Downgrade,Usage Needs,Agent
+CHG000704,CUST01254,2022-05-21,Basic,Premium,Upgrade,Too Expensive,System
+CHG000705,CUST01257,2021-03-04,Premium,Basic,Downgrade,Online Browse,System
+CHG000706,CUST01257,2021-01-10,Basic,Premium,Upgrade,Better Value,System
+CHG000707,CUST01257,2022-01-06,Premium,Standard,Downgrade,Too Expensive,System
+CHG000708,CUST01258,2022-09-11,Basic,Premium,Upgrade,Too Expensive,Customer
+CHG000709,CUST01265,2021-01-18,Standard,Premium,Upgrade,Too Expensive,Agent
+CHG000710,CUST01267,2021-11-28,Basic,Standard,Upgrade,Promotion Offer,Agent
+CHG000711,CUST01268,2023-12-24,Basic,Standard,Upgrade,,Agent
+CHG000712,CUST01268,2024-02-18,Standard,Premium,Upgrade,Promotion Offer,Agent
+CHG000713,CUST01273,2023-03-17,Basic,Premium,Upgrade,Online Browse,Agent
+CHG000714,CUST01273,2023-04-11,Premium,Enterprise,Upgrade,Online Browse,Customer
+CHG000715,CUST01275,2021-10-15,Standard,Enterprise,Upgrade,Agent Recommendation,System
+CHG000716,CUST01278,2024-02-14,Enterprise,Standard,Downgrade,Too Expensive,System
+CHG000717,CUST01281,2022-01-24,Premium,Enterprise,Upgrade,Agent Recommendation,Agent
+CHG000718,CUST01281,2022-12-26,Enterprise,Premium,Downgrade,Usage Needs,Customer
+CHG000719,CUST01283,2023-02-13,Standard,Basic,Downgrade,,Agent
+CHG000720,CUST01284,2023-06-20,Premium,Standard,Downgrade,Too Expensive,Agent
+CHG000721,CUST01284,2023-12-14,Standard,Basic,Downgrade,Better Value,Customer
+CHG000722,CUST01285,2021-06-21,Standard,Enterprise,Upgrade,Better Value,Customer
+CHG000723,CUST01288,2023-11-25,Basic,Premium,Upgrade,Agent Recommendation,Agent
+CHG000724,CUST01288,2023-06-16,Premium,Standard,Downgrade,,System
+CHG000725,CUST01295,2024-02-10,Premium,Enterprise,Upgrade,Agent Recommendation,Customer
+CHG000726,CUST01296,2022-09-10,Basic,Enterprise,Upgrade,Promotion Offer,System
+CHG000727,CUST01297,2022-03-22,Standard,Basic,Downgrade,Promotion Offer,Customer
+CHG000728,CUST01298,2020-04-08,Standard,Premium,Upgrade,,Customer
+CHG000729,CUST01301,2021-03-25,Basic,Standard,Upgrade,Promotion Offer,Customer
+CHG000730,CUST01304,2022-06-27,Enterprise,Basic,Downgrade,,Agent
+CHG000731,CUST01304,2022-09-29,Basic,Enterprise,Upgrade,Promotion Offer,System
+CHG000732,CUST01306,2023-08-29,Standard,Basic,Downgrade,,System
+CHG000733,CUST01310,2022-04-17,Enterprise,Premium,Downgrade,,Customer
+CHG000734,CUST01311,2024-02-22,Premium,Standard,Downgrade,Usage Needs,System
+CHG000735,CUST01311,2023-08-28,Standard,Premium,Upgrade,Agent Recommendation,System
+CHG000736,CUST01312,2022-06-17,Standard,Premium,Upgrade,Promotion Offer,Agent
+CHG000737,CUST01312,2021-07-22,Premium,Basic,Downgrade,Promotion Offer,System
+CHG000738,CUST01312,2022-07-19,Basic,Premium,Upgrade,Promotion Offer,Customer
+CHG000739,CUST01313,2024-05-09,Basic,Standard,Upgrade,Better Value,Agent
+CHG000740,CUST01314,2023-11-16,Basic,Standard,Upgrade,,Customer
+CHG000741,CUST01314,2023-11-18,Standard,Enterprise,Upgrade,Agent Recommendation,System
+CHG000742,CUST01317,2023-10-05,Standard,Enterprise,Upgrade,,Agent
+CHG000743,CUST01317,2023-09-18,Enterprise,Premium,Downgrade,Too Expensive,Agent
+CHG000744,CUST01318,2020-10-31,Premium,Enterprise,Upgrade,Promotion Offer,Customer
+CHG000745,CUST01320,2024-02-27,Enterprise,Basic,Downgrade,Promotion Offer,System
+CHG000746,CUST01320,2023-09-23,Basic,Enterprise,Upgrade,Usage Needs,Agent
+CHG000747,CUST01326,2023-02-23,Basic,Premium,Upgrade,Usage Needs,Customer
+CHG000748,CUST01330,2022-03-04,Enterprise,Basic,Downgrade,Promotion Offer,Agent
+CHG000749,CUST01332,2022-04-02,Enterprise,Basic,Downgrade,Agent Recommendation,Agent
+CHG000750,CUST01332,2022-02-11,Basic,Standard,Upgrade,Usage Needs,Customer
+CHG000751,CUST01336,2023-05-29,Basic,Premium,Upgrade,Better Value,System
+CHG000752,CUST01336,2022-10-12,Premium,Standard,Downgrade,,Customer
+CHG000753,CUST01337,2024-01-13,Standard,Enterprise,Upgrade,Agent Recommendation,Agent
+CHG000754,CUST01340,2021-12-20,Premium,Standard,Downgrade,,Customer
+CHG000755,CUST01340,2022-01-14,Standard,Enterprise,Upgrade,,Agent
+CHG000756,CUST01347,2020-08-27,Enterprise,Basic,Downgrade,Online Browse,Agent
+CHG000757,CUST01348,2021-09-21,Premium,Standard,Downgrade,Usage Needs,Customer
+CHG000758,CUST01349,2021-10-30,Basic,Premium,Upgrade,Usage Needs,System
+CHG000759,CUST01350,2024-02-29,Enterprise,Standard,Downgrade,Promotion Offer,Customer
+CHG000760,CUST01350,2024-03-09,Standard,Premium,Upgrade,Promotion Offer,System
+CHG000761,CUST01351,2023-12-19,Premium,Basic,Downgrade,Too Expensive,System
+CHG000762,CUST01351,2024-04-19,Basic,Enterprise,Upgrade,Usage Needs,System
+CHG000763,CUST01353,2023-09-04,Enterprise,Basic,Downgrade,,System
+CHG000764,CUST01354,2022-10-25,Enterprise,Standard,Downgrade,Agent Recommendation,Agent
+CHG000765,CUST01357,2020-07-19,Enterprise,Basic,Downgrade,Agent Recommendation,System
+CHG000766,CUST01357,2021-05-17,Basic,Enterprise,Upgrade,Too Expensive,Customer
+CHG000767,CUST01357,2020-12-23,Enterprise,Basic,Downgrade,,System
+CHG000768,CUST01359,2024-02-08,Basic,Standard,Upgrade,Online Browse,Agent
+CHG000769,CUST01364,2023-11-10,Premium,Standard,Downgrade,,Agent
+CHG000770,CUST01364,2024-02-14,Standard,Basic,Downgrade,Better Value,System
+CHG000771,CUST01366,2023-12-11,Enterprise,Premium,Downgrade,Online Browse,System
+CHG000772,CUST01370,2021-01-04,Standard,Basic,Downgrade,Too Expensive,Customer
+CHG000773,CUST01371,2023-11-13,Standard,Basic,Downgrade,Promotion Offer,System
+CHG000774,CUST01371,2024-03-03,Basic,Enterprise,Upgrade,,System
+CHG000775,CUST01373,2023-12-23,Premium,Standard,Downgrade,Too Expensive,Agent
+CHG000776,CUST01373,2023-02-11,Standard,Enterprise,Upgrade,Agent Recommendation,System
+CHG000777,CUST01375,2024-04-08,Standard,Premium,Upgrade,Agent Recommendation,Customer
+CHG000778,CUST01379,2021-05-29,Basic,Standard,Upgrade,,System
+CHG000779,CUST01380,2024-02-24,Standard,Basic,Downgrade,Too Expensive,Agent
+CHG000780,CUST01380,2023-11-08,Basic,Enterprise,Upgrade,Agent Recommendation,Customer
+CHG000781,CUST01380,2024-03-06,Enterprise,Premium,Downgrade,Too Expensive,Agent
+CHG000782,CUST01382,2024-02-11,Basic,Premium,Upgrade,Better Value,Customer
+CHG000783,CUST01383,2023-08-07,Premium,Basic,Downgrade,Agent Recommendation,Agent
+CHG000784,CUST01383,2023-10-05,Basic,Premium,Upgrade,Promotion Offer,Agent
+CHG000785,CUST01387,2023-03-11,Basic,Premium,Upgrade,Too Expensive,Agent
+CHG000786,CUST01388,2021-04-10,Standard,Enterprise,Upgrade,Agent Recommendation,System
+CHG000787,CUST01388,2021-08-27,Enterprise,Standard,Downgrade,Agent Recommendation,System
+CHG000788,CUST01389,2021-06-02,Basic,Premium,Upgrade,Usage Needs,System
+CHG000789,CUST01389,2021-05-10,Premium,Standard,Downgrade,Online Browse,System
+CHG000790,CUST01389,2021-07-21,Standard,Enterprise,Upgrade,Promotion Offer,System
+CHG000791,CUST01390,2020-10-12,Enterprise,Basic,Downgrade,Usage Needs,Customer
+CHG000792,CUST01390,2020-08-31,Basic,Enterprise,Upgrade,Promotion Offer,System
+CHG000793,CUST01392,2021-11-04,Basic,Standard,Upgrade,,Agent
+CHG000794,CUST01394,2021-08-06,Premium,Basic,Downgrade,Promotion Offer,System
+CHG000795,CUST01396,2021-07-20,Basic,Premium,Upgrade,Better Value,System
+CHG000796,CUST01396,2022-08-14,Premium,Enterprise,Upgrade,Online Browse,System
+CHG000797,CUST01400,2023-04-19,Basic,Premium,Upgrade,,Customer
+CHG000798,CUST01406,2023-07-14,Enterprise,Standard,Downgrade,,Agent
+CHG000799,CUST01406,2024-01-09,Standard,Premium,Upgrade,Promotion Offer,System
+CHG000800,CUST01406,2023-12-27,Premium,Enterprise,Upgrade,Agent Recommendation,Customer
+CHG000801,CUST01410,2021-06-12,Basic,Premium,Upgrade,Promotion Offer,Customer
+CHG000802,CUST01410,2021-05-01,Premium,Basic,Downgrade,Too Expensive,Agent
+CHG000803,CUST01410,2021-08-15,Basic,Enterprise,Upgrade,Online Browse,Agent
+CHG000804,CUST01411,2023-05-30,Premium,Standard,Downgrade,Better Value,System
+CHG000805,CUST01411,2023-05-26,Standard,Basic,Downgrade,Too Expensive,Customer
+CHG000806,CUST01411,2023-04-11,Basic,Standard,Upgrade,Too Expensive,Agent
+CHG000807,CUST01412,2024-03-27,Standard,Basic,Downgrade,,System
+CHG000808,CUST01412,2023-11-29,Basic,Enterprise,Upgrade,Usage Needs,System
+CHG000809,CUST01413,2023-05-05,Basic,Premium,Upgrade,Too Expensive,Customer
+CHG000810,CUST01413,2022-07-07,Premium,Basic,Downgrade,Online Browse,Agent
+CHG000811,CUST01418,2022-05-04,Enterprise,Standard,Downgrade,,Customer
+CHG000812,CUST01418,2021-09-05,Standard,Enterprise,Upgrade,Agent Recommendation,Agent
+CHG000813,CUST01419,2023-09-30,Premium,Enterprise,Upgrade,,Agent
+CHG000814,CUST01420,2023-11-16,Enterprise,Standard,Downgrade,Better Value,Customer
+CHG000815,CUST01422,2023-01-20,Standard,Basic,Downgrade,Better Value,Customer
+CHG000816,CUST01423,2021-07-24,Basic,Enterprise,Upgrade,Online Browse,System
+CHG000817,CUST01425,2023-04-16,Standard,Basic,Downgrade,Better Value,Customer
+CHG000818,CUST01425,2022-04-20,Basic,Enterprise,Upgrade,Usage Needs,Customer
+CHG000819,CUST01425,2022-11-18,Enterprise,Premium,Downgrade,Better Value,Customer
+CHG000820,CUST01426,2023-12-09,Standard,Basic,Downgrade,Agent Recommendation,System
+CHG000821,CUST01429,2021-04-13,Standard,Enterprise,Upgrade,Better Value,System
+CHG000822,CUST01430,2022-05-01,Basic,Premium,Upgrade,,Agent
+CHG000823,CUST01430,2023-06-12,Premium,Basic,Downgrade,Better Value,Agent
+CHG000824,CUST01432,2021-09-14,Premium,Basic,Downgrade,,Agent
+CHG000825,CUST01438,2024-02-05,Basic,Standard,Upgrade,Promotion Offer,System
+CHG000826,CUST01439,2023-10-15,Enterprise,Premium,Downgrade,Agent Recommendation,Customer
+CHG000827,CUST01439,2024-04-01,Premium,Enterprise,Upgrade,Usage Needs,Customer
+CHG000828,CUST01440,2024-01-07,Standard,Enterprise,Upgrade,,Customer
+CHG000829,CUST01441,2020-04-26,Basic,Premium,Upgrade,,System
+CHG000830,CUST01441,2020-10-02,Premium,Enterprise,Upgrade,,System
+CHG000831,CUST01441,2021-05-14,Enterprise,Standard,Downgrade,,Customer
+CHG000832,CUST01443,2022-12-26,Basic,Standard,Upgrade,Online Browse,Customer
+CHG000833,CUST01443,2022-12-08,Standard,Enterprise,Upgrade,Promotion Offer,System
+CHG000834,CUST01449,2023-05-04,Enterprise,Premium,Downgrade,,System
+CHG000835,CUST01449,2024-01-02,Premium,Basic,Downgrade,Better Value,Customer
+CHG000836,CUST01450,2022-01-03,Enterprise,Premium,Downgrade,Usage Needs,Customer
+CHG000837,CUST01452,2022-02-10,Basic,Standard,Upgrade,Promotion Offer,Customer
+CHG000838,CUST01452,2021-08-03,Standard,Enterprise,Upgrade,,Customer
+CHG000839,CUST01452,2022-06-18,Enterprise,Premium,Downgrade,Too Expensive,Agent
+CHG000840,CUST01453,2022-03-05,Standard,Premium,Upgrade,Better Value,Agent
+CHG000841,CUST01462,2022-06-04,Basic,Standard,Upgrade,,System
+CHG000842,CUST01464,2021-01-19,Enterprise,Standard,Downgrade,Too Expensive,Agent
+CHG000843,CUST01465,2024-04-29,Premium,Standard,Downgrade,Usage Needs,Agent
+CHG000844,CUST01476,2021-08-17,Basic,Standard,Upgrade,Too Expensive,Agent
+CHG000845,CUST01477,2022-01-12,Premium,Standard,Downgrade,,Customer
+CHG000846,CUST01478,2023-07-02,Basic,Standard,Upgrade,Promotion Offer,Agent
+CHG000847,CUST01479,2023-04-05,Standard,Enterprise,Upgrade,Too Expensive,Agent
+CHG000848,CUST01480,2021-03-03,Basic,Premium,Upgrade,Too Expensive,Customer
+CHG000849,CUST01483,2022-10-29,Basic,Enterprise,Upgrade,,Agent
+CHG000850,CUST01483,2022-10-14,Enterprise,Premium,Downgrade,Too Expensive,Customer
+CHG000851,CUST01483,2023-01-30,Premium,Standard,Downgrade,Promotion Offer,System
+CHG000852,CUST01486,2024-02-14,Basic,Premium,Upgrade,Online Browse,System
+CHG000853,CUST01488,2023-07-22,Enterprise,Standard,Downgrade,Better Value,Customer
+CHG000854,CUST01488,2023-08-13,Standard,Enterprise,Upgrade,,Agent
+CHG000855,CUST01494,2023-04-01,Enterprise,Premium,Downgrade,Online Browse,Agent
+CHG000856,CUST01496,2023-02-09,Basic,Premium,Upgrade,Online Browse,Customer
+CHG000857,CUST01496,2023-01-30,Premium,Basic,Downgrade,Too Expensive,Agent
+CHG000858,CUST01507,2023-02-08,Standard,Premium,Upgrade,Promotion Offer,Customer
+CHG000859,CUST01507,2023-02-23,Premium,Standard,Downgrade,Promotion Offer,Customer
+CHG000860,CUST01507,2023-09-03,Standard,Premium,Upgrade,Usage Needs,Agent
+CHG000861,CUST01509,2020-12-07,Enterprise,Premium,Downgrade,Better Value,Customer
+CHG000862,CUST01509,2021-03-23,Premium,Basic,Downgrade,Usage Needs,Customer
+CHG000863,CUST01510,2022-10-20,Enterprise,Premium,Downgrade,,Customer
+CHG000864,CUST01511,2023-10-05,Standard,Basic,Downgrade,Promotion Offer,Agent
+CHG000865,CUST01511,2024-03-13,Basic,Standard,Upgrade,Promotion Offer,Customer
+CHG000866,CUST01511,2024-04-04,Standard,Enterprise,Upgrade,Promotion Offer,Agent
+CHG000867,CUST01512,2021-03-24,Basic,Enterprise,Upgrade,Usage Needs,System
+CHG000868,CUST01512,2022-01-18,Enterprise,Basic,Downgrade,Online Browse,Agent
+CHG000869,CUST01512,2021-06-22,Basic,Standard,Upgrade,Better Value,Agent
+CHG000870,CUST01513,2020-08-30,Standard,Premium,Upgrade,Better Value,System
+CHG000871,CUST01513,2020-12-17,Premium,Standard,Downgrade,Too Expensive,Customer
+CHG000872,CUST01514,2021-12-19,Basic,Enterprise,Upgrade,Online Browse,System
+CHG000873,CUST01516,2024-03-15,Enterprise,Premium,Downgrade,Usage Needs,Customer
+CHG000874,CUST01516,2024-04-19,Premium,Basic,Downgrade,Online Browse,System
+CHG000875,CUST01519,2023-04-09,Standard,Basic,Downgrade,Agent Recommendation,Customer
+CHG000876,CUST01521,2022-06-28,Enterprise,Premium,Downgrade,,System
+CHG000877,CUST01522,2022-05-28,Premium,Basic,Downgrade,Too Expensive,Agent
+CHG000878,CUST01522,2022-09-07,Basic,Enterprise,Upgrade,Agent Recommendation,Agent
+CHG000879,CUST01523,2023-08-09,Premium,Enterprise,Upgrade,Usage Needs,System
+CHG000880,CUST01526,2022-12-10,Standard,Basic,Downgrade,Usage Needs,Agent
+CHG000881,CUST01527,2023-03-20,Premium,Basic,Downgrade,Promotion Offer,System
+CHG000882,CUST01529,2022-08-07,Standard,Premium,Upgrade,Too Expensive,Customer
+CHG000883,CUST01529,2023-08-15,Premium,Enterprise,Upgrade,Agent Recommendation,Agent
+CHG000884,CUST01529,2022-11-17,Enterprise,Standard,Downgrade,,Customer
+CHG000885,CUST01530,2020-09-13,Basic,Enterprise,Upgrade,Agent Recommendation,System
+CHG000886,CUST01531,2024-04-22,Enterprise,Basic,Downgrade,Promotion Offer,Agent
+CHG000887,CUST01533,2023-11-27,Premium,Enterprise,Upgrade,,Customer
+CHG000888,CUST01535,2024-02-27,Basic,Premium,Upgrade,Promotion Offer,Customer
+CHG000889,CUST01536,2022-06-22,Premium,Basic,Downgrade,Usage Needs,Customer
+CHG000890,CUST01538,2023-01-02,Enterprise,Premium,Downgrade,Agent Recommendation,Customer
+CHG000891,CUST01538,2022-08-18,Premium,Enterprise,Upgrade,Too Expensive,System
+CHG000892,CUST01538,2023-09-19,Enterprise,Premium,Downgrade,Too Expensive,System
+CHG000893,CUST01542,2023-10-05,Enterprise,Standard,Downgrade,Too Expensive,System
+CHG000894,CUST01546,2022-10-13,Enterprise,Premium,Downgrade,Better Value,Agent
+CHG000895,CUST01546,2022-11-26,Premium,Standard,Downgrade,,System
+CHG000896,CUST01546,2021-11-15,Standard,Basic,Downgrade,Promotion Offer,Customer
+CHG000897,CUST01547,2023-06-19,Enterprise,Basic,Downgrade,Too Expensive,System
+CHG000898,CUST01548,2022-02-05,Premium,Enterprise,Upgrade,Better Value,Customer
+CHG000899,CUST01553,2024-02-13,Enterprise,Basic,Downgrade,,Customer
+CHG000900,CUST01553,2024-03-02,Basic,Enterprise,Upgrade,,Agent
+CHG000901,CUST01554,2022-12-08,Premium,Basic,Downgrade,Online Browse,Customer
+CHG000902,CUST01559,2023-01-07,Premium,Standard,Downgrade,Too Expensive,System
+CHG000903,CUST01559,2023-02-15,Standard,Basic,Downgrade,Usage Needs,System
+CHG000904,CUST01560,2020-11-06,Standard,Basic,Downgrade,Online Browse,Customer
+CHG000905,CUST01560,2021-12-08,Basic,Enterprise,Upgrade,Better Value,Agent
+CHG000906,CUST01564,2021-04-30,Standard,Premium,Upgrade,Agent Recommendation,Customer
+CHG000907,CUST01570,2021-02-02,Premium,Enterprise,Upgrade,,Agent
+CHG000908,CUST01571,2023-07-03,Standard,Premium,Upgrade,Usage Needs,System
+CHG000909,CUST01576,2022-07-10,Enterprise,Premium,Downgrade,Usage Needs,Customer
+CHG000910,CUST01576,2022-08-28,Premium,Basic,Downgrade,Better Value,System
+CHG000911,CUST01580,2020-10-31,Enterprise,Basic,Downgrade,,Agent
+CHG000912,CUST01584,2021-09-11,Premium,Enterprise,Upgrade,Promotion Offer,System
+CHG000913,CUST01587,2022-03-21,Enterprise,Premium,Downgrade,Agent Recommendation,Customer
+CHG000914,CUST01588,2020-12-15,Enterprise,Premium,Downgrade,,System
+CHG000915,CUST01590,2023-05-13,Basic,Enterprise,Upgrade,,Customer
+CHG000916,CUST01596,2023-08-04,Premium,Basic,Downgrade,Better Value,Customer
+CHG000917,CUST01598,2023-10-13,Standard,Premium,Upgrade,Promotion Offer,System
+CHG000918,CUST01601,2024-03-03,Standard,Enterprise,Upgrade,Usage Needs,System
+CHG000919,CUST01603,2021-01-24,Enterprise,Basic,Downgrade,Agent Recommendation,Customer
+CHG000920,CUST01608,2020-12-09,Standard,Enterprise,Upgrade,Better Value,System
+CHG000921,CUST01614,2023-01-28,Enterprise,Premium,Downgrade,Too Expensive,Customer
+CHG000922,CUST01617,2021-04-03,Enterprise,Premium,Downgrade,Agent Recommendation,Agent
+CHG000923,CUST01617,2021-11-25,Premium,Basic,Downgrade,Promotion Offer,Agent
+CHG000924,CUST01618,2023-06-18,Enterprise,Premium,Downgrade,Usage Needs,Agent
+CHG000925,CUST01618,2023-11-24,Premium,Enterprise,Upgrade,Promotion Offer,Customer
+CHG000926,CUST01618,2024-02-28,Enterprise,Standard,Downgrade,Agent Recommendation,Agent
+CHG000927,CUST01620,2023-05-22,Premium,Standard,Downgrade,Agent Recommendation,System
+CHG000928,CUST01626,2023-08-02,Enterprise,Premium,Downgrade,Better Value,System
+CHG000929,CUST01626,2023-03-03,Premium,Standard,Downgrade,Too Expensive,Agent
+CHG000930,CUST01627,2022-05-24,Standard,Premium,Upgrade,Promotion Offer,Customer
+CHG000931,CUST01633,2022-10-21,Standard,Premium,Upgrade,Too Expensive,Agent
+CHG000932,CUST01635,2022-09-29,Standard,Enterprise,Upgrade,Promotion Offer,System
+CHG000933,CUST01636,2024-03-07,Standard,Enterprise,Upgrade,Usage Needs,Agent
+CHG000934,CUST01641,2021-08-21,Basic,Enterprise,Upgrade,Promotion Offer,Customer
+CHG000935,CUST01644,2024-03-05,Basic,Standard,Upgrade,Usage Needs,Customer
+CHG000936,CUST01644,2024-01-20,Standard,Premium,Upgrade,Too Expensive,System
+CHG000937,CUST01645,2020-11-30,Enterprise,Premium,Downgrade,Too Expensive,Agent
+CHG000938,CUST01645,2020-10-20,Premium,Standard,Downgrade,Online Browse,Agent
+CHG000939,CUST01645,2021-05-12,Standard,Enterprise,Upgrade,,Agent
+CHG000940,CUST01650,2024-01-11,Basic,Premium,Upgrade,,Agent
+CHG000941,CUST01650,2024-01-25,Premium,Enterprise,Upgrade,Online Browse,Agent
+CHG000942,CUST01652,2023-04-17,Enterprise,Basic,Downgrade,Agent Recommendation,Agent
+CHG000943,CUST01652,2023-07-25,Basic,Standard,Upgrade,Promotion Offer,System
+CHG000944,CUST01652,2023-02-17,Standard,Basic,Downgrade,Too Expensive,Customer
+CHG000945,CUST01657,2021-02-12,Enterprise,Premium,Downgrade,Promotion Offer,Customer
+CHG000946,CUST01659,2022-09-25,Enterprise,Premium,Downgrade,Agent Recommendation,Customer
+CHG000947,CUST01661,2021-09-20,Premium,Basic,Downgrade,Online Browse,System
+CHG000948,CUST01661,2022-08-26,Basic,Standard,Upgrade,Usage Needs,Customer
+CHG000949,CUST01671,2023-01-11,Premium,Basic,Downgrade,Promotion Offer,Customer
+CHG000950,CUST01672,2024-04-06,Enterprise,Premium,Downgrade,Usage Needs,Customer
+CHG000951,CUST01674,2020-03-15,Premium,Basic,Downgrade,Promotion Offer,Customer
+CHG000952,CUST01676,2022-12-07,Basic,Enterprise,Upgrade,Better Value,Customer
+CHG000953,CUST01677,2021-11-29,Enterprise,Basic,Downgrade,Online Browse,Customer
+CHG000954,CUST01680,2021-10-25,Enterprise,Basic,Downgrade,Too Expensive,Customer
+CHG000955,CUST01696,2021-08-21,Standard,Premium,Upgrade,Usage Needs,Agent
+CHG000956,CUST01700,2020-11-15,Standard,Basic,Downgrade,Too Expensive,Agent
+CHG000957,CUST01700,2020-12-23,Basic,Premium,Upgrade,Usage Needs,System
+CHG000958,CUST01701,2023-08-22,Standard,Premium,Upgrade,Too Expensive,Customer
+CHG000959,CUST01703,2023-01-16,Premium,Enterprise,Upgrade,Usage Needs,Customer
+CHG000960,CUST01704,2024-02-11,Premium,Enterprise,Upgrade,Better Value,Agent
+CHG000961,CUST01705,2022-10-19,Enterprise,Standard,Downgrade,Too Expensive,Customer
+CHG000962,CUST01706,2023-05-10,Enterprise,Premium,Downgrade,Usage Needs,Customer
+CHG000963,CUST01706,2024-02-12,Premium,Enterprise,Upgrade,Promotion Offer,Customer
+CHG000964,CUST01707,2023-03-29,Basic,Enterprise,Upgrade,Online Browse,System
+CHG000965,CUST01710,2023-02-19,Enterprise,Premium,Downgrade,Usage Needs,System
+CHG000966,CUST01713,2023-01-13,Basic,Premium,Upgrade,Better Value,Customer
+CHG000967,CUST01716,2021-02-05,Premium,Basic,Downgrade,Usage Needs,Customer
+CHG000968,CUST01716,2021-03-19,Basic,Enterprise,Upgrade,Too Expensive,Customer
+CHG000969,CUST01716,2021-11-17,Enterprise,Basic,Downgrade,Online Browse,Customer
+CHG000970,CUST01721,2021-07-17,Premium,Enterprise,Upgrade,Promotion Offer,Customer
+CHG000971,CUST01725,2023-05-15,Enterprise,Standard,Downgrade,Agent Recommendation,Agent
+CHG000972,CUST01725,2023-05-19,Standard,Enterprise,Upgrade,,Agent
+CHG000973,CUST01729,2020-12-16,Enterprise,Standard,Downgrade,Promotion Offer,System
+CHG000974,CUST01731,2022-08-05,Basic,Premium,Upgrade,Usage Needs,System
+CHG000975,CUST01734,2022-11-20,Premium,Enterprise,Upgrade,Agent Recommendation,System
+CHG000976,CUST01734,2022-03-04,Enterprise,Standard,Downgrade,Agent Recommendation,System
+CHG000977,CUST01734,2022-02-19,Standard,Basic,Downgrade,Too Expensive,Customer
+CHG000978,CUST01735,2021-12-26,Premium,Standard,Downgrade,Agent Recommendation,Agent
+CHG000979,CUST01739,2021-08-12,Premium,Enterprise,Upgrade,Usage Needs,Agent
+CHG000980,CUST01739,2021-11-14,Enterprise,Basic,Downgrade,Too Expensive,Agent
+CHG000981,CUST01741,2023-08-05,Standard,Enterprise,Upgrade,Promotion Offer,System
+CHG000982,CUST01749,2021-11-26,Enterprise,Basic,Downgrade,Too Expensive,Customer
+CHG000983,CUST01749,2021-12-20,Basic,Premium,Upgrade,Usage Needs,System
+CHG000984,CUST01750,2022-09-20,Basic,Enterprise,Upgrade,Too Expensive,System
+CHG000985,CUST01753,2024-02-03,Standard,Enterprise,Upgrade,Online Browse,Customer
+CHG000986,CUST01754,2021-02-06,Premium,Standard,Downgrade,Promotion Offer,Customer
+CHG000987,CUST01755,2024-04-19,Basic,Premium,Upgrade,Promotion Offer,Agent
+CHG000988,CUST01755,2023-10-09,Premium,Enterprise,Upgrade,Better Value,System
+CHG000989,CUST01757,2021-10-24,Enterprise,Premium,Downgrade,Too Expensive,System
+CHG000990,CUST01764,2023-12-09,Standard,Premium,Upgrade,Agent Recommendation,System
+CHG000991,CUST01765,2023-10-31,Premium,Enterprise,Upgrade,Agent Recommendation,Agent
+CHG000992,CUST01765,2023-09-24,Enterprise,Basic,Downgrade,Online Browse,Customer
+CHG000993,CUST01771,2022-08-21,Premium,Basic,Downgrade,Agent Recommendation,System
+CHG000994,CUST01774,2020-07-16,Enterprise,Basic,Downgrade,Better Value,Agent
+CHG000995,CUST01780,2023-06-05,Standard,Enterprise,Upgrade,Agent Recommendation,System
+CHG000996,CUST01783,2023-09-05,Basic,Enterprise,Upgrade,,System
+CHG000997,CUST01783,2023-09-14,Enterprise,Premium,Downgrade,Better Value,Customer
+CHG000998,CUST01789,2020-09-02,Standard,Enterprise,Upgrade,,System
+CHG000999,CUST01791,2022-06-02,Standard,Basic,Downgrade,Better Value,Agent
+CHG001000,CUST01795,2024-03-11,Premium,Basic,Downgrade,Promotion Offer,Customer
+CHG001001,CUST01795,2024-02-29,Basic,Enterprise,Upgrade,,Agent
+CHG001002,CUST01796,2024-02-23,Standard,Premium,Upgrade,Promotion Offer,Customer
+CHG001003,CUST01796,2023-11-06,Premium,Basic,Downgrade,Too Expensive,Customer
+CHG001004,CUST01799,2022-09-12,Enterprise,Basic,Downgrade,Too Expensive,System
+CHG001005,CUST01800,2023-05-05,Premium,Enterprise,Upgrade,Usage Needs,System
+CHG001006,CUST01800,2024-01-21,Enterprise,Premium,Downgrade,Promotion Offer,Customer
+CHG001007,CUST01800,2023-07-12,Premium,Enterprise,Upgrade,Online Browse,Customer
+CHG001008,CUST01801,2023-12-13,Standard,Enterprise,Upgrade,Online Browse,Customer
+CHG001009,CUST01801,2023-12-16,Enterprise,Basic,Downgrade,Better Value,Agent
+CHG001010,CUST01810,2022-12-24,Premium,Basic,Downgrade,Too Expensive,System
+CHG001011,CUST01810,2023-09-27,Basic,Premium,Upgrade,Promotion Offer,System
+CHG001012,CUST01810,2023-08-27,Premium,Basic,Downgrade,Agent Recommendation,Customer
+CHG001013,CUST01814,2021-07-04,Premium,Standard,Downgrade,Promotion Offer,Agent
+CHG001014,CUST01821,2022-07-23,Enterprise,Premium,Downgrade,Promotion Offer,System
+CHG001015,CUST01821,2022-06-27,Premium,Standard,Downgrade,Usage Needs,Customer
+CHG001016,CUST01822,2024-02-01,Premium,Standard,Downgrade,,Agent
+CHG001017,CUST01825,2023-08-14,Premium,Enterprise,Upgrade,Too Expensive,Agent
+CHG001018,CUST01829,2022-05-07,Basic,Standard,Upgrade,Too Expensive,Agent
+CHG001019,CUST01830,2022-04-07,Standard,Basic,Downgrade,Agent Recommendation,System
+CHG001020,CUST01830,2022-10-17,Basic,Enterprise,Upgrade,,Agent
+CHG001021,CUST01830,2022-08-16,Enterprise,Standard,Downgrade,,Customer
+CHG001022,CUST01834,2022-03-21,Premium,Basic,Downgrade,Too Expensive,System
+CHG001023,CUST01834,2022-09-05,Basic,Enterprise,Upgrade,Better Value,System
+CHG001024,CUST01834,2023-02-23,Enterprise,Premium,Downgrade,Promotion Offer,Customer
+CHG001025,CUST01842,2022-09-10,Standard,Premium,Upgrade,Too Expensive,Agent
+CHG001026,CUST01843,2020-11-13,Standard,Enterprise,Upgrade,Online Browse,System
+CHG001027,CUST01844,2024-04-10,Premium,Basic,Downgrade,Better Value,System
+CHG001028,CUST01847,2022-10-19,Premium,Basic,Downgrade,Better Value,System
+CHG001029,CUST01848,2022-03-22,Basic,Premium,Upgrade,Online Browse,Customer
+CHG001030,CUST01852,2022-12-23,Basic,Standard,Upgrade,,Agent
+CHG001031,CUST01856,2021-01-29,Standard,Premium,Upgrade,Online Browse,System
+CHG001032,CUST01856,2021-07-01,Premium,Enterprise,Upgrade,,System
+CHG001033,CUST01858,2022-09-16,Enterprise,Basic,Downgrade,,Customer
+CHG001034,CUST01859,2024-01-08,Enterprise,Basic,Downgrade,,Customer
+CHG001035,CUST01860,2024-05-03,Basic,Premium,Upgrade,Online Browse,Agent
+CHG001036,CUST01860,2024-03-01,Premium,Basic,Downgrade,Usage Needs,Customer
+CHG001037,CUST01865,2024-02-26,Basic,Enterprise,Upgrade,Better Value,System
+CHG001038,CUST01867,2022-11-04,Enterprise,Standard,Downgrade,Better Value,Customer
+CHG001039,CUST01867,2022-04-21,Standard,Premium,Upgrade,Too Expensive,Agent
+CHG001040,CUST01867,2022-04-25,Premium,Standard,Downgrade,Agent Recommendation,System
+CHG001041,CUST01868,2023-03-30,Premium,Standard,Downgrade,Agent Recommendation,System
+CHG001042,CUST01868,2023-08-24,Standard,Basic,Downgrade,Agent Recommendation,Customer
+CHG001043,CUST01868,2024-03-22,Basic,Standard,Upgrade,Too Expensive,Customer
+CHG001044,CUST01871,2022-04-24,Standard,Premium,Upgrade,Better Value,Customer
+CHG001045,CUST01871,2022-01-13,Premium,Enterprise,Upgrade,Better Value,Customer
+CHG001046,CUST01874,2024-01-20,Enterprise,Standard,Downgrade,Too Expensive,System
+CHG001047,CUST01875,2024-04-05,Premium,Basic,Downgrade,Usage Needs,System
+CHG001048,CUST01875,2024-03-04,Basic,Standard,Upgrade,Agent Recommendation,System
+CHG001049,CUST01878,2023-12-13,Premium,Enterprise,Upgrade,Better Value,System
+CHG001050,CUST01882,2022-03-05,Premium,Basic,Downgrade,Too Expensive,Customer
+CHG001051,CUST01902,2022-06-06,Standard,Basic,Downgrade,Promotion Offer,Agent
+CHG001052,CUST01903,2024-01-29,Basic,Premium,Upgrade,Promotion Offer,System
+CHG001053,CUST01905,2023-09-26,Premium,Enterprise,Upgrade,Usage Needs,System
+CHG001054,CUST01905,2024-01-20,Enterprise,Standard,Downgrade,,System
+CHG001055,CUST01905,2023-07-12,Standard,Premium,Upgrade,Too Expensive,Customer
+CHG001056,CUST01907,2021-12-26,Standard,Enterprise,Upgrade,Better Value,Customer
+CHG001057,CUST01909,2021-03-14,Standard,Enterprise,Upgrade,Better Value,System
+CHG001058,CUST01914,2020-07-08,Standard,Enterprise,Upgrade,Online Browse,Customer
+CHG001059,CUST01923,2022-06-18,Enterprise,Standard,Downgrade,,Agent
+CHG001060,CUST01929,2022-10-09,Enterprise,Standard,Downgrade,Better Value,Customer
+CHG001061,CUST01929,2022-03-04,Standard,Premium,Upgrade,Better Value,Agent
+CHG001062,CUST01936,2023-07-11,Enterprise,Premium,Downgrade,Usage Needs,Customer
+CHG001063,CUST01937,2023-12-18,Basic,Premium,Upgrade,Usage Needs,Agent
+CHG001064,CUST01940,2022-07-03,Premium,Enterprise,Upgrade,Better Value,System
+CHG001065,CUST01941,2023-07-30,Basic,Premium,Upgrade,Better Value,System
+CHG001066,CUST01944,2020-12-19,Enterprise,Standard,Downgrade,Online Browse,System
+CHG001067,CUST01945,2023-12-17,Enterprise,Basic,Downgrade,Too Expensive,Customer
+CHG001068,CUST01945,2024-02-08,Basic,Standard,Upgrade,Better Value,Agent
+CHG001069,CUST01948,2023-07-07,Standard,Premium,Upgrade,Better Value,Customer
+CHG001070,CUST01948,2023-11-21,Premium,Enterprise,Upgrade,Usage Needs,System
+CHG001071,CUST01950,2024-04-22,Standard,Basic,Downgrade,Promotion Offer,Agent
+CHG001072,CUST01952,2021-04-16,Premium,Standard,Downgrade,Promotion Offer,Customer
+CHG001073,CUST01955,2021-07-11,Basic,Standard,Upgrade,,Agent
+CHG001074,CUST01959,2021-10-20,Basic,Enterprise,Upgrade,Promotion Offer,Agent
+CHG001075,CUST01961,2021-10-17,Enterprise,Premium,Downgrade,,Customer
+CHG001076,CUST01961,2020-12-04,Premium,Enterprise,Upgrade,,Customer
+CHG001077,CUST01964,2023-03-31,Standard,Premium,Upgrade,Too Expensive,Agent
+CHG001078,CUST01964,2023-02-19,Premium,Basic,Downgrade,Online Browse,Customer
+CHG001079,CUST01964,2023-05-06,Basic,Premium,Upgrade,Promotion Offer,Customer
+CHG001080,CUST01965,2021-06-05,Enterprise,Premium,Downgrade,Promotion Offer,Customer
+CHG001081,CUST01965,2020-03-28,Premium,Standard,Downgrade,Online Browse,Agent
+CHG001082,CUST01965,2021-01-14,Standard,Enterprise,Upgrade,Agent Recommendation,Customer
+CHG001083,CUST01966,2023-04-16,Premium,Standard,Downgrade,Promotion Offer,Customer
+CHG001084,CUST01968,2023-07-12,Enterprise,Premium,Downgrade,Agent Recommendation,Customer
+CHG001085,CUST01968,2023-08-04,Premium,Basic,Downgrade,Promotion Offer,Agent
+CHG001086,CUST01968,2023-06-28,Basic,Enterprise,Upgrade,,System
+CHG001087,CUST01971,2022-08-14,Premium,Enterprise,Upgrade,Too Expensive,Agent
+CHG001088,CUST01971,2022-04-14,Enterprise,Basic,Downgrade,Too Expensive,Customer
+CHG001089,CUST01972,2022-11-20,Basic,Standard,Upgrade,Promotion Offer,System
+CHG001090,CUST01976,2020-07-02,Enterprise,Premium,Downgrade,,Customer
+CHG001091,CUST01978,2021-09-11,Standard,Premium,Upgrade,Better Value,Customer
+CHG001092,CUST01978,2021-10-12,Premium,Basic,Downgrade,Online Browse,System
+CHG001093,CUST01978,2021-03-05,Basic,Premium,Upgrade,,System
+CHG001094,CUST01981,2021-10-07,Premium,Enterprise,Upgrade,Online Browse,Agent
+CHG001095,CUST01981,2021-09-01,Enterprise,Standard,Downgrade,Online Browse,System
+CHG001096,CUST01988,2024-04-17,Premium,Basic,Downgrade,Promotion Offer,System
+CHG001097,CUST01988,2024-03-20,Basic,Premium,Upgrade,Better Value,Agent
+CHG001098,CUST01992,2021-03-14,Basic,Premium,Upgrade,Promotion Offer,System
+CHG001099,CUST01993,2021-06-09,Premium,Basic,Downgrade,Too Expensive,Agent
+CHG001100,CUST01994,2020-12-01,Standard,Basic,Downgrade,Better Value,Agent
+CHG001101,CUST01994,2021-01-20,Basic,Standard,Upgrade,Better Value,Agent
+CHG001102,CUST01996,2021-05-08,Standard,Enterprise,Upgrade,Usage Needs,Agent
+CHG001103,CUST01996,2021-10-30,Enterprise,Basic,Downgrade,Agent Recommendation,Agent
+CHG001104,CUST01999,2023-11-13,Standard,Enterprise,Upgrade,,Customer
+CHG001105,CUST01999,2024-02-21,Enterprise,Standard,Downgrade,,System
+CHG001106,CUST02002,2021-08-01,Enterprise,Standard,Downgrade,Agent Recommendation,System
+CHG001107,CUST02004,2022-05-30,Basic,Enterprise,Upgrade,Better Value,System
+CHG001108,CUST02004,2021-08-13,Enterprise,Basic,Downgrade,Too Expensive,System
+CHG001109,CUST02006,2021-04-29,Basic,Premium,Upgrade,Agent Recommendation,Customer
+CHG001110,CUST02008,2022-03-21,Enterprise,Basic,Downgrade,Online Browse,Agent
+CHG001111,CUST02009,2023-04-28,Premium,Enterprise,Upgrade,Better Value,Agent
+CHG001112,CUST02012,2023-04-23,Enterprise,Basic,Downgrade,Agent Recommendation,System
+CHG001113,CUST02012,2023-02-21,Basic,Standard,Upgrade,Online Browse,Agent
+CHG001114,CUST02016,2023-08-04,Premium,Standard,Downgrade,Better Value,Customer
+CHG001115,CUST02018,2021-02-20,Basic,Enterprise,Upgrade,Better Value,System
+CHG001116,CUST02018,2021-06-22,Enterprise,Standard,Downgrade,,Customer
+CHG001117,CUST02018,2020-03-11,Standard,Enterprise,Upgrade,,Customer
+CHG001118,CUST02019,2023-11-04,Enterprise,Premium,Downgrade,Online Browse,System
+CHG001119,CUST02024,2021-11-07,Premium,Standard,Downgrade,Online Browse,Customer
+CHG001120,CUST02025,2023-06-29,Premium,Standard,Downgrade,Agent Recommendation,Agent
+CHG001121,CUST02025,2022-09-18,Standard,Basic,Downgrade,,Customer
+CHG001122,CUST02029,2021-11-14,Standard,Basic,Downgrade,Usage Needs,Customer
+CHG001123,CUST02029,2022-04-23,Basic,Standard,Upgrade,Better Value,Customer
+CHG001124,CUST02032,2021-05-09,Enterprise,Premium,Downgrade,Online Browse,Customer
+CHG001125,CUST02033,2024-05-02,Premium,Basic,Downgrade,Agent Recommendation,System
+CHG001126,CUST02038,2021-09-04,Enterprise,Premium,Downgrade,Better Value,Agent
+CHG001127,CUST02038,2020-07-30,Premium,Standard,Downgrade,Usage Needs,Customer
+CHG001128,CUST02040,2023-04-18,Basic,Premium,Upgrade,Too Expensive,Agent
+CHG001129,CUST02042,2023-02-13,Basic,Premium,Upgrade,,Agent
+CHG001130,CUST02042,2024-02-05,Premium,Basic,Downgrade,Online Browse,Agent
+CHG001131,CUST02042,2023-07-27,Basic,Standard,Upgrade,Too Expensive,Agent
+CHG001132,CUST02043,2023-04-02,Premium,Enterprise,Upgrade,,System
+CHG001133,CUST02044,2021-05-07,Premium,Standard,Downgrade,Usage Needs,System
+CHG001134,CUST02045,2022-08-01,Premium,Standard,Downgrade,,System
+CHG001135,CUST02045,2023-06-15,Standard,Basic,Downgrade,Too Expensive,Agent
+CHG001136,CUST02047,2021-01-04,Standard,Premium,Upgrade,Agent Recommendation,Agent
+CHG001137,CUST02047,2020-12-19,Premium,Basic,Downgrade,,Customer
+CHG001138,CUST02047,2021-06-07,Basic,Standard,Upgrade,Promotion Offer,Agent
+CHG001139,CUST02049,2022-09-11,Standard,Enterprise,Upgrade,Online Browse,Agent
+CHG001140,CUST02049,2023-02-26,Enterprise,Standard,Downgrade,Online Browse,Customer
+CHG001141,CUST02049,2022-09-15,Standard,Enterprise,Upgrade,Usage Needs,Agent
+CHG001142,CUST02050,2023-04-19,Standard,Basic,Downgrade,Usage Needs,Agent
+CHG001143,CUST02051,2022-07-25,Standard,Premium,Upgrade,Better Value,Customer
+CHG001144,CUST02051,2021-09-15,Premium,Basic,Downgrade,Usage Needs,Customer
+CHG001145,CUST02056,2022-04-15,Premium,Standard,Downgrade,Online Browse,System
+CHG001146,CUST02060,2024-02-16,Premium,Basic,Downgrade,Agent Recommendation,Agent
+CHG001147,CUST02060,2023-09-02,Basic,Premium,Upgrade,Online Browse,System
+CHG001148,CUST02060,2023-11-26,Premium,Basic,Downgrade,Online Browse,System
+CHG001149,CUST02062,2021-03-31,Basic,Enterprise,Upgrade,Usage Needs,Agent
+CHG001150,CUST02066,2022-09-30,Enterprise,Premium,Downgrade,Too Expensive,System
+CHG001151,CUST02068,2022-05-06,Standard,Premium,Upgrade,Promotion Offer,Customer
+CHG001152,CUST02068,2021-10-22,Premium,Standard,Downgrade,Usage Needs,System
+CHG001153,CUST02074,2021-09-22,Standard,Enterprise,Upgrade,Online Browse,Agent
+CHG001154,CUST02076,2020-09-19,Enterprise,Standard,Downgrade,Too Expensive,Agent
+CHG001155,CUST02077,2022-09-18,Standard,Basic,Downgrade,Agent Recommendation,Customer
+CHG001156,CUST02077,2023-11-04,Basic,Standard,Upgrade,Agent Recommendation,System
+CHG001157,CUST02078,2020-12-23,Standard,Enterprise,Upgrade,Too Expensive,Customer
+CHG001158,CUST02080,2021-04-08,Standard,Basic,Downgrade,Usage Needs,Agent
+CHG001159,CUST02080,2022-06-27,Basic,Premium,Upgrade,Too Expensive,System
+CHG001160,CUST02082,2021-10-12,Premium,Enterprise,Upgrade,Agent Recommendation,Agent
+CHG001161,CUST02084,2022-09-02,Standard,Enterprise,Upgrade,,Agent
+CHG001162,CUST02088,2024-03-30,Standard,Basic,Downgrade,Better Value,System
+CHG001163,CUST02088,2023-08-04,Basic,Premium,Upgrade,Agent Recommendation,Agent
+CHG001164,CUST02089,2022-11-28,Enterprise,Standard,Downgrade,Usage Needs,System
+CHG001165,CUST02091,2020-07-13,Premium,Standard,Downgrade,Promotion Offer,Customer
+CHG001166,CUST02093,2021-05-23,Premium,Enterprise,Upgrade,,Agent
+CHG001167,CUST02099,2022-01-29,Basic,Premium,Upgrade,Too Expensive,Customer
+CHG001168,CUST02101,2022-05-15,Basic,Standard,Upgrade,Usage Needs,Agent
+CHG001169,CUST02103,2022-11-05,Enterprise,Basic,Downgrade,Better Value,Customer
+CHG001170,CUST02106,2022-11-20,Premium,Enterprise,Upgrade,Better Value,Customer
+CHG001171,CUST02110,2023-09-21,Standard,Enterprise,Upgrade,Better Value,Customer
+CHG001172,CUST02110,2022-12-26,Enterprise,Standard,Downgrade,Promotion Offer,Agent
+CHG001173,CUST02110,2023-11-18,Standard,Enterprise,Upgrade,Too Expensive,Customer
+CHG001174,CUST02111,2022-03-07,Standard,Basic,Downgrade,,Customer
+CHG001175,CUST02113,2022-03-26,Basic,Standard,Upgrade,Too Expensive,Customer
+CHG001176,CUST02116,2020-11-02,Standard,Enterprise,Upgrade,Promotion Offer,Customer
+CHG001177,CUST02116,2021-02-02,Enterprise,Standard,Downgrade,Agent Recommendation,Agent
+CHG001178,CUST02117,2023-08-10,Premium,Enterprise,Upgrade,,Agent
+CHG001179,CUST02117,2022-08-11,Enterprise,Basic,Downgrade,Promotion Offer,Customer
+CHG001180,CUST02118,2024-04-03,Enterprise,Premium,Downgrade,Online Browse,System
+CHG001181,CUST02119,2021-07-20,Premium,Standard,Downgrade,Agent Recommendation,System
+CHG001182,CUST02119,2021-11-29,Standard,Basic,Downgrade,Usage Needs,System
+CHG001183,CUST02120,2023-09-11,Enterprise,Premium,Downgrade,Online Browse,Agent
+CHG001184,CUST02121,2021-12-29,Standard,Basic,Downgrade,Promotion Offer,Customer
+CHG001185,CUST02122,2021-12-31,Standard,Basic,Downgrade,,System
+CHG001186,CUST02129,2022-11-09,Standard,Premium,Upgrade,Online Browse,Customer
+CHG001187,CUST02131,2022-12-31,Standard,Enterprise,Upgrade,Better Value,Customer
+CHG001188,CUST02134,2023-07-24,Premium,Enterprise,Upgrade,,System
+CHG001189,CUST02134,2023-08-27,Enterprise,Basic,Downgrade,Usage Needs,Agent
+CHG001190,CUST02135,2022-11-28,Standard,Basic,Downgrade,Promotion Offer,Agent
+CHG001191,CUST02135,2022-03-12,Basic,Premium,Upgrade,Usage Needs,Customer
+CHG001192,CUST02136,2023-08-07,Enterprise,Basic,Downgrade,,Agent
+CHG001193,CUST02137,2020-12-31,Basic,Enterprise,Upgrade,Usage Needs,System
+CHG001194,CUST02139,2024-03-28,Premium,Enterprise,Upgrade,Too Expensive,Customer
+CHG001195,CUST02143,2020-07-23,Standard,Basic,Downgrade,Too Expensive,Customer
+CHG001196,CUST02143,2020-12-06,Basic,Standard,Upgrade,Promotion Offer,Customer
+CHG001197,CUST02143,2020-05-27,Standard,Enterprise,Upgrade,Usage Needs,System
+CHG001198,CUST02144,2021-09-10,Standard,Premium,Upgrade,Promotion Offer,Agent
+CHG001199,CUST02145,2024-04-30,Enterprise,Basic,Downgrade,Online Browse,Customer
+CHG001200,CUST02145,2023-11-05,Basic,Enterprise,Upgrade,Usage Needs,System
+CHG001201,CUST02146,2023-11-11,Enterprise,Standard,Downgrade,Too Expensive,System
+CHG001202,CUST02148,2023-04-07,Standard,Enterprise,Upgrade,Too Expensive,System
+CHG001203,CUST02154,2023-07-08,Basic,Enterprise,Upgrade,Agent Recommendation,Agent
+CHG001204,CUST02156,2023-05-30,Premium,Basic,Downgrade,Too Expensive,Agent
+CHG001205,CUST02157,2021-05-11,Standard,Enterprise,Upgrade,Too Expensive,System
+CHG001206,CUST02159,2020-07-18,Enterprise,Premium,Downgrade,Online Browse,System
+CHG001207,CUST02160,2021-12-22,Standard,Enterprise,Upgrade,Usage Needs,System
+CHG001208,CUST02160,2022-04-07,Enterprise,Basic,Downgrade,Better Value,Agent
+CHG001209,CUST02161,2024-04-15,Standard,Basic,Downgrade,Promotion Offer,Customer
+CHG001210,CUST02164,2022-08-10,Basic,Premium,Upgrade,Too Expensive,Agent
+CHG001211,CUST02168,2021-01-23,Basic,Premium,Upgrade,Too Expensive,Agent
+CHG001212,CUST02172,2022-05-17,Standard,Enterprise,Upgrade,Promotion Offer,System
+CHG001213,CUST02172,2023-02-18,Enterprise,Standard,Downgrade,Online Browse,Agent
+CHG001214,CUST02172,2022-10-18,Standard,Enterprise,Upgrade,Better Value,Customer
+CHG001215,CUST02178,2022-11-03,Enterprise,Standard,Downgrade,Agent Recommendation,Customer
+CHG001216,CUST02185,2020-12-04,Basic,Enterprise,Upgrade,Better Value,System
+CHG001217,CUST02188,2023-05-04,Premium,Standard,Downgrade,Agent Recommendation,System
+CHG001218,CUST02188,2023-10-28,Standard,Premium,Upgrade,,Agent
+CHG001219,CUST02193,2022-03-31,Standard,Enterprise,Upgrade,Better Value,Agent
+CHG001220,CUST02199,2024-03-04,Premium,Basic,Downgrade,,Customer
+CHG001221,CUST02199,2024-02-20,Basic,Standard,Upgrade,Agent Recommendation,Agent
+CHG001222,CUST02200,2023-02-23,Premium,Basic,Downgrade,Usage Needs,System
+CHG001223,CUST02201,2022-04-02,Premium,Enterprise,Upgrade,,System
+CHG001224,CUST02204,2021-01-29,Enterprise,Basic,Downgrade,Promotion Offer,Customer
+CHG001225,CUST02206,2021-08-18,Basic,Premium,Upgrade,Online Browse,Agent
+CHG001226,CUST02210,2024-01-01,Premium,Enterprise,Upgrade,,Customer
+CHG001227,CUST02211,2022-07-15,Enterprise,Standard,Downgrade,Usage Needs,Agent
+CHG001228,CUST02215,2020-06-30,Enterprise,Basic,Downgrade,Online Browse,Agent
+CHG001229,CUST02216,2024-02-20,Enterprise,Basic,Downgrade,Agent Recommendation,System
+CHG001230,CUST02217,2023-08-29,Enterprise,Basic,Downgrade,Online Browse,System
+CHG001231,CUST02222,2024-04-24,Premium,Standard,Downgrade,,Agent
+CHG001232,CUST02222,2024-02-10,Standard,Enterprise,Upgrade,Better Value,Customer
+CHG001233,CUST02223,2024-03-27,Basic,Standard,Upgrade,Agent Recommendation,System
+CHG001234,CUST02223,2024-01-17,Standard,Basic,Downgrade,Agent Recommendation,System
+CHG001235,CUST02224,2024-05-22,Standard,Enterprise,Upgrade,Too Expensive,System
+CHG001236,CUST02226,2023-03-30,Basic,Premium,Upgrade,,System
+CHG001237,CUST02226,2022-02-22,Premium,Enterprise,Upgrade,Usage Needs,Customer
+CHG001238,CUST02232,2022-01-09,Enterprise,Premium,Downgrade,,Customer
+CHG001239,CUST02232,2022-06-21,Premium,Standard,Downgrade,Online Browse,System
+CHG001240,CUST02232,2022-02-28,Standard,Premium,Upgrade,Agent Recommendation,System
+CHG001241,CUST02235,2022-08-18,Basic,Enterprise,Upgrade,Promotion Offer,Customer
+CHG001242,CUST02235,2022-07-04,Enterprise,Basic,Downgrade,,System
+CHG001243,CUST02235,2023-03-03,Basic,Enterprise,Upgrade,Better Value,Agent
+CHG001244,CUST02240,2024-01-11,Standard,Enterprise,Upgrade,Too Expensive,Customer
+CHG001245,CUST02242,2024-04-04,Enterprise,Basic,Downgrade,Agent Recommendation,System
+CHG001246,CUST02243,2021-01-15,Basic,Premium,Upgrade,Too Expensive,Agent
+CHG001247,CUST02245,2022-06-28,Premium,Standard,Downgrade,Usage Needs,Customer
+CHG001248,CUST02246,2022-11-15,Enterprise,Standard,Downgrade,Usage Needs,Customer
+CHG001249,CUST02254,2022-08-19,Premium,Enterprise,Upgrade,Too Expensive,Agent
+CHG001250,CUST02257,2023-07-04,Premium,Basic,Downgrade,Online Browse,Customer
+CHG001251,CUST02257,2023-04-13,Basic,Standard,Upgrade,Promotion Offer,System
+CHG001252,CUST02258,2023-03-11,Basic,Premium,Upgrade,Usage Needs,Customer
+CHG001253,CUST02258,2023-09-19,Premium,Standard,Downgrade,Too Expensive,System
+CHG001254,CUST02258,2023-09-15,Standard,Premium,Upgrade,Promotion Offer,Customer
+CHG001255,CUST02260,2023-10-16,Enterprise,Premium,Downgrade,,Customer
+CHG001256,CUST02263,2023-11-28,Enterprise,Standard,Downgrade,Promotion Offer,Agent
+CHG001257,CUST02269,2023-10-11,Standard,Enterprise,Upgrade,Agent Recommendation,System
+CHG001258,CUST02272,2024-04-16,Standard,Premium,Upgrade,Better Value,Agent
+CHG001259,CUST02277,2023-02-03,Standard,Premium,Upgrade,Usage Needs,Customer
+CHG001260,CUST02281,2023-03-17,Premium,Basic,Downgrade,Promotion Offer,Agent
+CHG001261,CUST02285,2021-11-21,Premium,Standard,Downgrade,Agent Recommendation,Agent
+CHG001262,CUST02289,2021-02-18,Basic,Standard,Upgrade,Too Expensive,System
+CHG001263,CUST02289,2021-05-01,Standard,Basic,Downgrade,Too Expensive,Customer
+CHG001264,CUST02289,2021-04-25,Basic,Premium,Upgrade,Better Value,Agent
+CHG001265,CUST02291,2021-11-20,Standard,Premium,Upgrade,Usage Needs,Customer
+CHG001266,CUST02293,2023-04-03,Premium,Basic,Downgrade,Too Expensive,Agent
+CHG001267,CUST02297,2021-10-27,Premium,Standard,Downgrade,Online Browse,Customer
+CHG001268,CUST02297,2021-12-20,Standard,Premium,Upgrade,Online Browse,Agent
+CHG001269,CUST02301,2021-09-09,Standard,Premium,Upgrade,Agent Recommendation,Customer
+CHG001270,CUST02302,2024-05-08,Enterprise,Standard,Downgrade,Agent Recommendation,Customer
+CHG001271,CUST02304,2023-07-23,Basic,Enterprise,Upgrade,Too Expensive,System
+CHG001272,CUST02305,2022-10-06,Premium,Enterprise,Upgrade,Usage Needs,Agent
+CHG001273,CUST02306,2024-02-03,Premium,Enterprise,Upgrade,Usage Needs,Agent
+CHG001274,CUST02307,2021-02-22,Enterprise,Premium,Downgrade,Online Browse,Customer
+CHG001275,CUST02308,2020-06-29,Enterprise,Basic,Downgrade,Usage Needs,Customer
+CHG001276,CUST02311,2024-02-08,Basic,Standard,Upgrade,Usage Needs,Agent
+CHG001277,CUST02311,2023-12-08,Standard,Premium,Upgrade,Usage Needs,Customer
+CHG001278,CUST02312,2024-01-07,Premium,Basic,Downgrade,Better Value,Agent
+CHG001279,CUST02314,2024-02-16,Enterprise,Basic,Downgrade,Promotion Offer,Agent
+CHG001280,CUST02317,2023-08-25,Premium,Enterprise,Upgrade,,Customer
+CHG001281,CUST02321,2023-10-11,Basic,Enterprise,Upgrade,Online Browse,Agent
+CHG001282,CUST02321,2023-09-11,Enterprise,Premium,Downgrade,Usage Needs,Customer
+CHG001283,CUST02324,2022-09-03,Basic,Standard,Upgrade,,System
+CHG001284,CUST02326,2022-11-06,Enterprise,Premium,Downgrade,Usage Needs,Customer
+CHG001285,CUST02326,2022-12-27,Premium,Basic,Downgrade,Agent Recommendation,System
+CHG001286,CUST02326,2022-05-06,Basic,Enterprise,Upgrade,Online Browse,Customer
+CHG001287,CUST02327,2023-04-12,Enterprise,Premium,Downgrade,Online Browse,System
+CHG001288,CUST02329,2024-01-04,Standard,Premium,Upgrade,Usage Needs,Customer
+CHG001289,CUST02334,2023-12-28,Basic,Enterprise,Upgrade,,Customer
+CHG001290,CUST02336,2021-04-25,Standard,Basic,Downgrade,Online Browse,Agent
+CHG001291,CUST02337,2022-12-31,Standard,Basic,Downgrade,,Customer
+CHG001292,CUST02338,2023-08-10,Premium,Basic,Downgrade,Better Value,Customer
+CHG001293,CUST02341,2021-04-21,Enterprise,Standard,Downgrade,Usage Needs,Agent
+CHG001294,CUST02341,2022-06-30,Standard,Basic,Downgrade,Online Browse,Agent
+CHG001295,CUST02344,2022-02-01,Premium,Enterprise,Upgrade,Online Browse,Agent
+CHG001296,CUST02346,2021-11-20,Premium,Basic,Downgrade,Agent Recommendation,Customer
+CHG001297,CUST02350,2022-07-18,Basic,Standard,Upgrade,Agent Recommendation,Customer
+CHG001298,CUST02351,2023-11-21,Enterprise,Standard,Downgrade,Agent Recommendation,System
+CHG001299,CUST02352,2023-07-10,Enterprise,Basic,Downgrade,,System
+CHG001300,CUST02352,2024-01-04,Basic,Enterprise,Upgrade,Better Value,Agent
+CHG001301,CUST02356,2023-04-08,Premium,Enterprise,Upgrade,Too Expensive,Agent
+CHG001302,CUST02357,2021-09-17,Enterprise,Premium,Downgrade,Usage Needs,Agent
+CHG001303,CUST02358,2021-11-21,Premium,Enterprise,Upgrade,Promotion Offer,System
+CHG001304,CUST02358,2022-01-02,Enterprise,Premium,Downgrade,Better Value,System
+CHG001305,CUST02361,2021-01-25,Standard,Basic,Downgrade,,Customer
+CHG001306,CUST02361,2020-12-31,Basic,Standard,Upgrade,Promotion Offer,System
+CHG001307,CUST02367,2022-11-11,Basic,Standard,Upgrade,Promotion Offer,Agent
+CHG001308,CUST02370,2023-03-26,Basic,Enterprise,Upgrade,Usage Needs,System
+CHG001309,CUST02370,2022-05-11,Enterprise,Premium,Downgrade,Online Browse,System
+CHG001310,CUST02374,2021-04-07,Standard,Enterprise,Upgrade,Too Expensive,Agent
+CHG001311,CUST02376,2023-10-27,Standard,Basic,Downgrade,Too Expensive,System
+CHG001312,CUST02378,2024-01-12,Premium,Enterprise,Upgrade,Better Value,Agent
+CHG001313,CUST02378,2023-03-05,Enterprise,Premium,Downgrade,Usage Needs,System
+CHG001314,CUST02378,2023-04-07,Premium,Basic,Downgrade,,Agent
+CHG001315,CUST02386,2021-12-18,Basic,Premium,Upgrade,Online Browse,Customer
+CHG001316,CUST02387,2021-06-25,Basic,Standard,Upgrade,Promotion Offer,Agent
+CHG001317,CUST02388,2023-08-01,Enterprise,Basic,Downgrade,Usage Needs,Agent
+CHG001318,CUST02393,2023-07-15,Enterprise,Basic,Downgrade,Online Browse,Customer
+CHG001319,CUST02394,2023-06-25,Standard,Premium,Upgrade,Online Browse,Customer
+CHG001320,CUST02395,2024-04-27,Standard,Basic,Downgrade,,Customer
+CHG001321,CUST02401,2020-11-19,Basic,Standard,Upgrade,Online Browse,System
+CHG001322,CUST02401,2020-12-17,Standard,Basic,Downgrade,Usage Needs,Customer
+CHG001323,CUST02402,2022-08-10,Enterprise,Basic,Downgrade,Promotion Offer,Agent
+CHG001324,CUST02402,2022-08-02,Basic,Standard,Upgrade,Too Expensive,Agent
+CHG001325,CUST02408,2020-12-27,Enterprise,Basic,Downgrade,Agent Recommendation,System
+CHG001326,CUST02410,2021-01-17,Premium,Enterprise,Upgrade,Too Expensive,System
+CHG001327,CUST02415,2023-10-10,Basic,Premium,Upgrade,Better Value,System
+CHG001328,CUST02418,2023-04-02,Premium,Enterprise,Upgrade,Agent Recommendation,System
+CHG001329,CUST02420,2023-05-11,Standard,Premium,Upgrade,,Agent
+CHG001330,CUST02421,2023-10-22,Premium,Basic,Downgrade,Usage Needs,Customer
+CHG001331,CUST02425,2023-07-18,Basic,Standard,Upgrade,Agent Recommendation,Agent
+CHG001332,CUST02425,2024-01-07,Standard,Enterprise,Upgrade,,Customer
+CHG001333,CUST02425,2024-04-09,Enterprise,Premium,Downgrade,Too Expensive,Customer
+CHG001334,CUST02426,2021-10-29,Standard,Premium,Upgrade,Better Value,Customer
+CHG001335,CUST02426,2021-06-14,Premium,Basic,Downgrade,Usage Needs,System
+CHG001336,CUST02427,2021-03-16,Standard,Premium,Upgrade,Better Value,Agent
+CHG001337,CUST02428,2021-01-04,Basic,Enterprise,Upgrade,,Agent
+CHG001338,CUST02428,2021-06-18,Enterprise,Basic,Downgrade,Promotion Offer,Agent
+CHG001339,CUST02438,2023-05-16,Premium,Standard,Downgrade,Too Expensive,Customer
+CHG001340,CUST02439,2023-12-27,Basic,Standard,Upgrade,Online Browse,System
+CHG001341,CUST02441,2020-09-24,Enterprise,Premium,Downgrade,Better Value,Agent
+CHG001342,CUST02450,2024-02-21,Standard,Enterprise,Upgrade,,Customer
+CHG001343,CUST02451,2023-07-09,Basic,Premium,Upgrade,Better Value,Customer
+CHG001344,CUST02453,2021-12-29,Enterprise,Premium,Downgrade,Promotion Offer,Agent
+CHG001345,CUST02453,2022-10-04,Premium,Enterprise,Upgrade,Better Value,Customer
+CHG001346,CUST02454,2024-01-11,Enterprise,Premium,Downgrade,Too Expensive,System
+CHG001347,CUST02456,2021-08-23,Standard,Premium,Upgrade,Too Expensive,Agent
+CHG001348,CUST02456,2021-08-13,Premium,Basic,Downgrade,Better Value,System
+CHG001349,CUST02457,2023-06-15,Basic,Standard,Upgrade,Online Browse,Agent
+CHG001350,CUST02458,2024-01-29,Basic,Standard,Upgrade,,Agent
+CHG001351,CUST02463,2022-12-28,Premium,Standard,Downgrade,Too Expensive,Customer
+CHG001352,CUST02463,2023-07-31,Standard,Enterprise,Upgrade,,System
+CHG001353,CUST02463,2024-02-16,Enterprise,Standard,Downgrade,Promotion Offer,Agent
+CHG001354,CUST02467,2023-08-31,Enterprise,Premium,Downgrade,Promotion Offer,Customer
+CHG001355,CUST02469,2023-10-15,Enterprise,Standard,Downgrade,Usage Needs,Customer
+CHG001356,CUST02470,2020-11-22,Basic,Premium,Upgrade,Agent Recommendation,Customer
+CHG001357,CUST02471,2023-01-15,Basic,Enterprise,Upgrade,Online Browse,System
+CHG001358,CUST02471,2022-07-21,Enterprise,Standard,Downgrade,Too Expensive,Agent
+CHG001359,CUST02474,2021-03-20,Premium,Enterprise,Upgrade,Usage Needs,System
+CHG001360,CUST02476,2024-05-04,Basic,Enterprise,Upgrade,Promotion Offer,System
+CHG001361,CUST02484,2024-04-20,Premium,Standard,Downgrade,Usage Needs,Customer
+CHG001362,CUST02485,2023-12-18,Enterprise,Premium,Downgrade,Online Browse,Agent
+CHG001363,CUST02487,2022-06-21,Premium,Standard,Downgrade,Too Expensive,Agent
+CHG001364,CUST02490,2023-04-05,Premium,Basic,Downgrade,Agent Recommendation,Agent
+CHG001365,CUST02492,2023-11-22,Basic,Enterprise,Upgrade,Better Value,Agent
+CHG001366,CUST02492,2023-01-31,Enterprise,Standard,Downgrade,Agent Recommendation,Customer
+CHG001367,CUST02494,2023-10-13,Standard,Basic,Downgrade,Too Expensive,Customer
+CHG001368,CUST02497,2024-05-07,Basic,Premium,Upgrade,Usage Needs,Customer
+CHG001369,CUST02497,2024-03-26,Premium,Enterprise,Upgrade,Usage Needs,Agent
+CHG001370,CUST02500,2023-09-26,Premium,Standard,Downgrade,Promotion Offer,System
+CHG001371,CUST02500,2023-09-12,Standard,Basic,Downgrade,Better Value,Customer
+CHG001372,CUST02501,2024-03-01,Basic,Standard,Upgrade,Usage Needs,Agent
+CHG001373,CUST02502,2021-09-15,Premium,Enterprise,Upgrade,Agent Recommendation,Customer
+CHG001374,CUST02502,2021-04-01,Enterprise,Basic,Downgrade,Too Expensive,System
+CHG001375,CUST02508,2021-01-20,Premium,Standard,Downgrade,Too Expensive,System
+CHG001376,CUST02508,2021-06-03,Standard,Enterprise,Upgrade,Promotion Offer,Agent
+CHG001377,CUST02510,2024-01-16,Basic,Enterprise,Upgrade,Usage Needs,System
+CHG001378,CUST02511,2021-11-01,Standard,Basic,Downgrade,Too Expensive,Customer
+CHG001379,CUST02511,2021-07-07,Basic,Standard,Upgrade,Agent Recommendation,Customer
+CHG001380,CUST02516,2020-08-16,Basic,Premium,Upgrade,Usage Needs,Agent
+CHG001381,CUST02518,2021-11-03,Basic,Standard,Upgrade,Better Value,System
+CHG001382,CUST02518,2021-03-05,Standard,Basic,Downgrade,Promotion Offer,Agent
+CHG001383,CUST02521,2023-06-24,Standard,Basic,Downgrade,Too Expensive,System
+CHG001384,CUST02523,2024-02-28,Basic,Standard,Upgrade,,System
+CHG001385,CUST02523,2023-10-19,Standard,Enterprise,Upgrade,Agent Recommendation,Customer
+CHG001386,CUST02523,2024-03-13,Enterprise,Premium,Downgrade,Better Value,Customer
+CHG001387,CUST02524,2023-01-22,Premium,Standard,Downgrade,Promotion Offer,System
+CHG001388,CUST02524,2022-10-19,Standard,Enterprise,Upgrade,Too Expensive,System
+CHG001389,CUST02526,2022-07-09,Basic,Premium,Upgrade,Usage Needs,Agent
+CHG001390,CUST02527,2023-02-04,Standard,Enterprise,Upgrade,Online Browse,Customer
+CHG001391,CUST02527,2022-12-27,Enterprise,Standard,Downgrade,Promotion Offer,Customer
+CHG001392,CUST02528,2021-05-14,Basic,Enterprise,Upgrade,Agent Recommendation,Agent
+CHG001393,CUST02530,2024-05-10,Standard,Basic,Downgrade,Promotion Offer,System
+CHG001394,CUST02530,2023-04-19,Basic,Enterprise,Upgrade,Online Browse,Customer
+CHG001395,CUST02538,2022-04-17,Basic,Standard,Upgrade,,System
+CHG001396,CUST02539,2023-08-23,Premium,Basic,Downgrade,Usage Needs,System
+CHG001397,CUST02540,2023-07-31,Premium,Basic,Downgrade,Too Expensive,Customer
+CHG001398,CUST02540,2023-06-07,Basic,Standard,Upgrade,Too Expensive,System
+CHG001399,CUST02540,2023-12-28,Standard,Basic,Downgrade,Promotion Offer,System
+CHG001400,CUST02541,2021-11-27,Premium,Enterprise,Upgrade,Too Expensive,Customer
+CHG001401,CUST02542,2021-06-21,Basic,Premium,Upgrade,Agent Recommendation,Customer
+CHG001402,CUST02547,2022-07-19,Basic,Standard,Upgrade,Agent Recommendation,Customer
+CHG001403,CUST02550,2022-04-28,Premium,Basic,Downgrade,Agent Recommendation,Customer
+CHG001404,CUST02550,2022-07-20,Basic,Enterprise,Upgrade,Usage Needs,Customer
+CHG001405,CUST02550,2022-03-03,Enterprise,Standard,Downgrade,Usage Needs,Agent
+CHG001406,CUST02552,2024-01-29,Basic,Standard,Upgrade,Promotion Offer,Customer
+CHG001407,CUST02557,2024-04-16,Standard,Premium,Upgrade,Promotion Offer,System
+CHG001408,CUST02557,2024-02-16,Premium,Enterprise,Upgrade,Usage Needs,Customer
+CHG001409,CUST02558,2022-08-29,Premium,Basic,Downgrade,Better Value,Customer
+CHG001410,CUST02558,2022-07-20,Basic,Standard,Upgrade,Too Expensive,System
+CHG001411,CUST02558,2021-10-13,Standard,Basic,Downgrade,Too Expensive,Agent
+CHG001412,CUST02559,2021-12-08,Basic,Enterprise,Upgrade,Better Value,Customer
+CHG001413,CUST02559,2021-09-12,Enterprise,Premium,Downgrade,Usage Needs,Agent
+CHG001414,CUST02559,2021-11-21,Premium,Standard,Downgrade,Too Expensive,System
+CHG001415,CUST02566,2022-09-23,Basic,Standard,Upgrade,Too Expensive,System
+CHG001416,CUST02570,2022-04-10,Standard,Basic,Downgrade,Better Value,System
+CHG001417,CUST02571,2021-03-18,Basic,Standard,Upgrade,Usage Needs,Agent
+CHG001418,CUST02571,2020-07-31,Standard,Premium,Upgrade,,Customer
+CHG001419,CUST02573,2023-03-13,Basic,Enterprise,Upgrade,Too Expensive,Customer
+CHG001420,CUST02573,2022-10-04,Enterprise,Basic,Downgrade,Usage Needs,Agent
+CHG001421,CUST02573,2022-11-01,Basic,Standard,Upgrade,,System
+CHG001422,CUST02574,2023-12-28,Standard,Premium,Upgrade,Better Value,Agent
+CHG001423,CUST02574,2024-01-23,Premium,Basic,Downgrade,Usage Needs,Customer
+CHG001424,CUST02574,2023-10-18,Basic,Enterprise,Upgrade,Usage Needs,System
+CHG001425,CUST02575,2021-09-26,Basic,Standard,Upgrade,Promotion Offer,Customer
+CHG001426,CUST02580,2021-08-25,Standard,Enterprise,Upgrade,,Customer
+CHG001427,CUST02581,2023-12-10,Enterprise,Standard,Downgrade,,Customer
+CHG001428,CUST02583,2022-01-21,Enterprise,Standard,Downgrade,Too Expensive,Agent
+CHG001429,CUST02583,2021-09-12,Standard,Basic,Downgrade,Agent Recommendation,Customer
+CHG001430,CUST02589,2021-07-22,Basic,Premium,Upgrade,Agent Recommendation,Customer
+CHG001431,CUST02589,2022-01-01,Premium,Basic,Downgrade,,Customer
+CHG001432,CUST02592,2023-03-05,Enterprise,Standard,Downgrade,Better Value,Agent
+CHG001433,CUST02593,2022-06-15,Basic,Enterprise,Upgrade,Too Expensive,Customer
+CHG001434,CUST02593,2022-03-27,Enterprise,Premium,Downgrade,Agent Recommendation,Agent
+CHG001435,CUST02593,2021-11-16,Premium,Basic,Downgrade,Online Browse,Customer
+CHG001436,CUST02595,2022-09-03,Enterprise,Premium,Downgrade,,Agent
+CHG001437,CUST02595,2022-05-13,Premium,Basic,Downgrade,Agent Recommendation,Agent
+CHG001438,CUST02595,2022-04-11,Basic,Standard,Upgrade,Promotion Offer,Agent
+CHG001439,CUST02596,2021-04-26,Enterprise,Basic,Downgrade,Better Value,System
+CHG001440,CUST02602,2023-12-05,Standard,Basic,Downgrade,Too Expensive,System
+CHG001441,CUST02602,2023-11-29,Basic,Enterprise,Upgrade,Promotion Offer,Customer
+CHG001442,CUST02602,2024-03-04,Enterprise,Premium,Downgrade,Promotion Offer,System
+CHG001443,CUST02604,2021-05-26,Enterprise,Premium,Downgrade,Online Browse,Customer
+CHG001444,CUST02604,2021-03-07,Premium,Enterprise,Upgrade,Better Value,System
+CHG001445,CUST02605,2023-10-03,Basic,Enterprise,Upgrade,Too Expensive,Agent
+CHG001446,CUST02606,2021-01-30,Premium,Basic,Downgrade,Better Value,Agent
+CHG001447,CUST02606,2022-01-23,Basic,Premium,Upgrade,Too Expensive,Customer
+CHG001448,CUST02607,2022-05-30,Basic,Enterprise,Upgrade,Agent Recommendation,Customer
+CHG001449,CUST02607,2023-03-28,Enterprise,Premium,Downgrade,Better Value,Agent
+CHG001450,CUST02607,2023-03-20,Premium,Basic,Downgrade,Online Browse,System
+CHG001451,CUST02611,2023-12-31,Standard,Enterprise,Upgrade,Too Expensive,Customer
+CHG001452,CUST02613,2021-10-12,Standard,Basic,Downgrade,Online Browse,System
+CHG001453,CUST02614,2022-03-04,Premium,Enterprise,Upgrade,Promotion Offer,Agent
+CHG001454,CUST02616,2023-10-18,Standard,Enterprise,Upgrade,Promotion Offer,Customer
+CHG001455,CUST02616,2024-02-01,Enterprise,Basic,Downgrade,Promotion Offer,System
+CHG001456,CUST02620,2024-01-19,Enterprise,Basic,Downgrade,Too Expensive,System
+CHG001457,CUST02624,2021-05-16,Enterprise,Standard,Downgrade,Promotion Offer,Agent
+CHG001458,CUST02626,2022-01-10,Standard,Enterprise,Upgrade,Promotion Offer,Customer
+CHG001459,CUST02630,2021-08-13,Premium,Basic,Downgrade,Promotion Offer,Agent
+CHG001460,CUST02631,2021-12-01,Premium,Enterprise,Upgrade,Promotion Offer,System
+CHG001461,CUST02633,2020-05-05,Premium,Basic,Downgrade,Usage Needs,Customer
+CHG001462,CUST02633,2021-03-13,Basic,Standard,Upgrade,,System
+CHG001463,CUST02636,2024-03-03,Premium,Basic,Downgrade,Online Browse,Customer
+CHG001464,CUST02636,2023-09-13,Basic,Standard,Upgrade,Better Value,System
+CHG001465,CUST02638,2022-01-04,Standard,Basic,Downgrade,Better Value,Customer
+CHG001466,CUST02640,2022-12-26,Basic,Standard,Upgrade,Promotion Offer,Agent
+CHG001467,CUST02643,2023-09-10,Standard,Basic,Downgrade,Usage Needs,Agent
+CHG001468,CUST02645,2021-03-09,Standard,Basic,Downgrade,,System
+CHG001469,CUST02645,2021-02-04,Basic,Premium,Upgrade,Too Expensive,System
+CHG001470,CUST02645,2020-12-15,Premium,Enterprise,Upgrade,Promotion Offer,Agent
+CHG001471,CUST02648,2022-07-16,Basic,Premium,Upgrade,Better Value,System
+CHG001472,CUST02650,2021-07-20,Premium,Enterprise,Upgrade,Better Value,Customer
+CHG001473,CUST02652,2021-08-01,Standard,Premium,Upgrade,Too Expensive,System
+CHG001474,CUST02653,2023-09-27,Standard,Basic,Downgrade,,Customer
+CHG001475,CUST02656,2021-04-26,Premium,Enterprise,Upgrade,,Agent
+CHG001476,CUST02664,2024-05-01,Standard,Enterprise,Upgrade,,Agent
+CHG001477,CUST02664,2023-10-28,Enterprise,Basic,Downgrade,Online Browse,System
+CHG001478,CUST02665,2023-10-16,Standard,Premium,Upgrade,Promotion Offer,Agent
+CHG001479,CUST02668,2023-11-23,Premium,Basic,Downgrade,Better Value,System
+CHG001480,CUST02672,2024-01-17,Basic,Standard,Upgrade,,System
+CHG001481,CUST02673,2021-02-10,Premium,Basic,Downgrade,Better Value,Customer
+CHG001482,CUST02676,2023-09-27,Enterprise,Basic,Downgrade,Too Expensive,Customer
+CHG001483,CUST02679,2021-01-16,Enterprise,Basic,Downgrade,Usage Needs,Customer
+CHG001484,CUST02679,2020-10-21,Basic,Premium,Upgrade,Too Expensive,System
+CHG001485,CUST02681,2022-10-01,Basic,Enterprise,Upgrade,Too Expensive,System
+CHG001486,CUST02682,2021-09-18,Basic,Enterprise,Upgrade,Usage Needs,Customer
+CHG001487,CUST02682,2022-08-22,Enterprise,Premium,Downgrade,Online Browse,Agent
+CHG001488,CUST02682,2021-10-22,Premium,Basic,Downgrade,Better Value,System
+CHG001489,CUST02683,2022-09-17,Premium,Standard,Downgrade,Too Expensive,Agent
+CHG001490,CUST02684,2021-09-05,Enterprise,Standard,Downgrade,,Customer
+CHG001491,CUST02686,2022-01-03,Basic,Enterprise,Upgrade,Too Expensive,Customer
+CHG001492,CUST02692,2022-05-13,Standard,Enterprise,Upgrade,Usage Needs,Customer
+CHG001493,CUST02692,2022-05-27,Enterprise,Basic,Downgrade,Promotion Offer,Agent
+CHG001494,CUST02692,2022-07-25,Basic,Premium,Upgrade,,System
+CHG001495,CUST02695,2021-03-16,Basic,Premium,Upgrade,Better Value,System
+CHG001496,CUST02696,2024-02-28,Basic,Premium,Upgrade,Too Expensive,Agent
+CHG001497,CUST02696,2024-05-20,Premium,Enterprise,Upgrade,Usage Needs,Customer
+CHG001498,CUST02698,2023-08-06,Basic,Standard,Upgrade,Promotion Offer,Agent
+CHG001499,CUST02700,2022-01-05,Enterprise,Basic,Downgrade,Agent Recommendation,Agent
+CHG001500,CUST02700,2022-02-11,Basic,Standard,Upgrade,Agent Recommendation,Agent
+CHG001501,CUST02704,2024-03-03,Standard,Premium,Upgrade,,Agent
+CHG001502,CUST02707,2021-07-10,Standard,Basic,Downgrade,Online Browse,Customer
+CHG001503,CUST02709,2022-08-22,Enterprise,Premium,Downgrade,Usage Needs,System
+CHG001504,CUST02709,2022-11-19,Premium,Standard,Downgrade,Too Expensive,Customer
+CHG001505,CUST02709,2022-10-08,Standard,Premium,Upgrade,Better Value,Customer
+CHG001506,CUST02710,2023-01-13,Premium,Standard,Downgrade,Promotion Offer,System
+CHG001507,CUST02710,2022-05-23,Standard,Basic,Downgrade,Online Browse,Customer
+CHG001508,CUST02710,2022-06-29,Basic,Enterprise,Upgrade,Promotion Offer,System
+CHG001509,CUST02712,2021-12-06,Premium,Basic,Downgrade,,System
+CHG001510,CUST02712,2022-03-29,Basic,Standard,Upgrade,,Agent
+CHG001511,CUST02713,2022-01-21,Enterprise,Basic,Downgrade,Better Value,Customer
+CHG001512,CUST02713,2022-03-14,Basic,Standard,Upgrade,Promotion Offer,Agent
+CHG001513,CUST02717,2023-04-03,Standard,Enterprise,Upgrade,Promotion Offer,System
+CHG001514,CUST02718,2024-05-13,Premium,Basic,Downgrade,Usage Needs,System
+CHG001515,CUST02720,2023-03-11,Basic,Enterprise,Upgrade,Promotion Offer,Agent
+CHG001516,CUST02725,2024-02-05,Basic,Premium,Upgrade,Promotion Offer,System
+CHG001517,CUST02725,2024-05-15,Premium,Enterprise,Upgrade,,Customer
+CHG001518,CUST02726,2022-07-01,Standard,Basic,Downgrade,Agent Recommendation,System
+CHG001519,CUST02727,2021-08-24,Standard,Premium,Upgrade,,Customer
+CHG001520,CUST02730,2021-09-14,Premium,Basic,Downgrade,Too Expensive,System
+CHG001521,CUST02730,2020-11-06,Basic,Premium,Upgrade,Better Value,System
+CHG001522,CUST02731,2023-08-01,Basic,Enterprise,Upgrade,Promotion Offer,Customer
+CHG001523,CUST02738,2021-06-01,Basic,Enterprise,Upgrade,Too Expensive,Customer
+CHG001524,CUST02738,2021-10-23,Enterprise,Standard,Downgrade,,Customer
+CHG001525,CUST02740,2023-06-11,Standard,Basic,Downgrade,Promotion Offer,Customer
+CHG001526,CUST02742,2021-09-14,Basic,Enterprise,Upgrade,Usage Needs,Agent
+CHG001527,CUST02745,2021-03-15,Basic,Premium,Upgrade,Promotion Offer,System
+CHG001528,CUST02746,2021-03-22,Basic,Standard,Upgrade,Better Value,Agent
+CHG001529,CUST02750,2021-06-05,Standard,Enterprise,Upgrade,Usage Needs,Agent
+CHG001530,CUST02751,2024-01-28,Basic,Standard,Upgrade,,System
+CHG001531,CUST02758,2020-09-25,Standard,Premium,Upgrade,Online Browse,System
+CHG001532,CUST02759,2023-08-27,Enterprise,Premium,Downgrade,Agent Recommendation,Agent
+CHG001533,CUST02762,2023-04-09,Enterprise,Basic,Downgrade,Agent Recommendation,Customer
+CHG001534,CUST02770,2021-04-18,Enterprise,Basic,Downgrade,Agent Recommendation,System
+CHG001535,CUST02772,2022-06-16,Premium,Standard,Downgrade,Better Value,Customer
+CHG001536,CUST02779,2022-02-12,Basic,Premium,Upgrade,Promotion Offer,System
+CHG001537,CUST02780,2024-04-28,Basic,Standard,Upgrade,Usage Needs,Agent
+CHG001538,CUST02780,2024-03-01,Standard,Premium,Upgrade,Usage Needs,Customer
+CHG001539,CUST02783,2021-05-06,Premium,Basic,Downgrade,Usage Needs,System
+CHG001540,CUST02788,2023-06-14,Premium,Basic,Downgrade,Promotion Offer,Customer
+CHG001541,CUST02788,2022-10-01,Basic,Standard,Upgrade,Better Value,System
+CHG001542,CUST02789,2021-06-17,Standard,Basic,Downgrade,Promotion Offer,System
+CHG001543,CUST02789,2022-04-21,Basic,Enterprise,Upgrade,Better Value,Customer
+CHG001544,CUST02791,2023-12-26,Enterprise,Premium,Downgrade,Usage Needs,System
+CHG001545,CUST02791,2023-10-18,Premium,Enterprise,Upgrade,Usage Needs,System
+CHG001546,CUST02791,2024-02-27,Enterprise,Premium,Downgrade,Online Browse,Agent
+CHG001547,CUST02800,2024-01-27,Standard,Premium,Upgrade,Too Expensive,System
+CHG001548,CUST02800,2024-02-25,Premium,Enterprise,Upgrade,Agent Recommendation,Agent
+CHG001549,CUST02802,2023-05-13,Premium,Standard,Downgrade,Online Browse,Agent
+CHG001550,CUST02802,2023-11-02,Standard,Enterprise,Upgrade,Promotion Offer,Agent
+CHG001551,CUST02802,2024-04-24,Enterprise,Standard,Downgrade,Better Value,System
+CHG001552,CUST02811,2021-03-08,Basic,Enterprise,Upgrade,,System
+CHG001553,CUST02814,2021-03-21,Basic,Standard,Upgrade,Online Browse,Agent
+CHG001554,CUST02816,2022-11-20,Standard,Enterprise,Upgrade,Promotion Offer,Customer
+CHG001555,CUST02816,2023-06-01,Enterprise,Premium,Downgrade,Promotion Offer,Customer
+CHG001556,CUST02818,2023-07-06,Enterprise,Standard,Downgrade,Better Value,Customer
+CHG001557,CUST02820,2023-08-04,Basic,Standard,Upgrade,Online Browse,System
+CHG001558,CUST02820,2024-01-17,Standard,Basic,Downgrade,Online Browse,Customer
+CHG001559,CUST02824,2023-04-08,Standard,Basic,Downgrade,,System
+CHG001560,CUST02824,2023-02-20,Basic,Standard,Upgrade,Online Browse,Customer
+CHG001561,CUST02825,2022-04-24,Premium,Enterprise,Upgrade,Usage Needs,System
+CHG001562,CUST02828,2022-03-05,Standard,Enterprise,Upgrade,Agent Recommendation,Agent
+CHG001563,CUST02829,2021-10-11,Standard,Basic,Downgrade,Too Expensive,System
+CHG001564,CUST02829,2021-07-03,Basic,Premium,Upgrade,Online Browse,Customer
+CHG001565,CUST02829,2021-12-17,Premium,Standard,Downgrade,Usage Needs,Customer
+CHG001566,CUST02831,2024-03-08,Standard,Basic,Downgrade,Agent Recommendation,Agent
+CHG001567,CUST02831,2023-10-18,Basic,Premium,Upgrade,,Customer
+CHG001568,CUST02831,2023-12-25,Premium,Basic,Downgrade,Too Expensive,Agent
+CHG001569,CUST02832,2022-12-12,Basic,Premium,Upgrade,Agent Recommendation,Agent
+CHG001570,CUST02834,2020-07-14,Premium,Enterprise,Upgrade,Promotion Offer,Agent
+CHG001571,CUST02838,2021-10-18,Basic,Premium,Upgrade,,System
+CHG001572,CUST02842,2023-10-24,Premium,Standard,Downgrade,,System
+CHG001573,CUST02847,2021-02-24,Enterprise,Premium,Downgrade,Too Expensive,Customer
+CHG001574,CUST02848,2022-10-23,Standard,Premium,Upgrade,Too Expensive,Customer
+CHG001575,CUST02848,2022-08-02,Premium,Enterprise,Upgrade,Better Value,System
+CHG001576,CUST02850,2021-06-18,Premium,Standard,Downgrade,Agent Recommendation,Agent
+CHG001577,CUST02854,2021-07-10,Enterprise,Basic,Downgrade,,Customer
+CHG001578,CUST02854,2021-05-09,Basic,Standard,Upgrade,Too Expensive,Customer
+CHG001579,CUST02858,2023-09-11,Basic,Standard,Upgrade,Too Expensive,System
+CHG001580,CUST02858,2023-12-28,Standard,Enterprise,Upgrade,Agent Recommendation,Agent
+CHG001581,CUST02861,2023-09-15,Standard,Enterprise,Upgrade,,System
+CHG001582,CUST02861,2024-01-14,Enterprise,Premium,Downgrade,Online Browse,System
+CHG001583,CUST02861,2023-06-28,Premium,Basic,Downgrade,Better Value,Agent
+CHG001584,CUST02862,2023-12-26,Basic,Standard,Upgrade,Too Expensive,Customer
+CHG001585,CUST02866,2022-02-02,Enterprise,Standard,Downgrade,Promotion Offer,System
+CHG001586,CUST02867,2023-11-01,Premium,Enterprise,Upgrade,Promotion Offer,Agent
+CHG001587,CUST02869,2022-07-15,Basic,Standard,Upgrade,Online Browse,Customer
+CHG001588,CUST02869,2021-05-16,Standard,Basic,Downgrade,Agent Recommendation,System
+CHG001589,CUST02870,2022-11-27,Enterprise,Basic,Downgrade,Usage Needs,Agent
+CHG001590,CUST02870,2022-09-27,Basic,Enterprise,Upgrade,Promotion Offer,System
+CHG001591,CUST02870,2023-07-07,Enterprise,Basic,Downgrade,Online Browse,Customer
+CHG001592,CUST02877,2024-02-07,Basic,Premium,Upgrade,Better Value,Customer
+CHG001593,CUST02877,2024-05-30,Premium,Enterprise,Upgrade,Online Browse,Customer
+CHG001594,CUST02880,2023-07-08,Standard,Enterprise,Upgrade,Better Value,Agent
+CHG001595,CUST02880,2023-10-26,Enterprise,Standard,Downgrade,Promotion Offer,Customer
+CHG001596,CUST02885,2024-03-30,Premium,Standard,Downgrade,Promotion Offer,Customer
+CHG001597,CUST02885,2024-01-20,Standard,Enterprise,Upgrade,Too Expensive,Agent
+CHG001598,CUST02885,2024-01-14,Enterprise,Standard,Downgrade,Better Value,System
+CHG001599,CUST02886,2022-05-09,Premium,Standard,Downgrade,Promotion Offer,Customer
+CHG001600,CUST02891,2023-01-18,Standard,Premium,Upgrade,Promotion Offer,System
+CHG001601,CUST02893,2022-03-24,Basic,Enterprise,Upgrade,,Customer
+CHG001602,CUST02893,2022-03-31,Enterprise,Premium,Downgrade,,Customer
+CHG001603,CUST02897,2023-08-25,Premium,Enterprise,Upgrade,Usage Needs,Customer
+CHG001604,CUST02898,2022-05-05,Standard,Enterprise,Upgrade,Online Browse,System
+CHG001605,CUST02902,2021-02-02,Basic,Enterprise,Upgrade,,Customer
+CHG001606,CUST02902,2021-12-14,Enterprise,Premium,Downgrade,Online Browse,Customer
+CHG001607,CUST02902,2020-12-18,Premium,Standard,Downgrade,Online Browse,Agent
+CHG001608,CUST02903,2023-08-27,Enterprise,Standard,Downgrade,,Agent
+CHG001609,CUST02903,2023-02-27,Standard,Premium,Upgrade,Usage Needs,Agent
+CHG001610,CUST02904,2020-06-07,Enterprise,Premium,Downgrade,Promotion Offer,System
+CHG001611,CUST02911,2022-06-13,Premium,Basic,Downgrade,Too Expensive,Agent
+CHG001612,CUST02913,2021-09-08,Enterprise,Basic,Downgrade,Too Expensive,System
+CHG001613,CUST02916,2023-09-16,Premium,Basic,Downgrade,Agent Recommendation,System
+CHG001614,CUST02917,2021-02-01,Premium,Enterprise,Upgrade,Promotion Offer,System
+CHG001615,CUST02922,2022-03-09,Enterprise,Basic,Downgrade,Better Value,Agent
+CHG001616,CUST02924,2022-08-24,Enterprise,Premium,Downgrade,Too Expensive,System
+CHG001617,CUST02925,2022-07-29,Standard,Basic,Downgrade,,System
+CHG001618,CUST02925,2022-12-04,Basic,Enterprise,Upgrade,Too Expensive,Agent
+CHG001619,CUST02926,2024-03-17,Enterprise,Basic,Downgrade,Better Value,Agent
+CHG001620,CUST02926,2024-02-09,Basic,Enterprise,Upgrade,Online Browse,Customer
+CHG001621,CUST02926,2023-11-28,Enterprise,Premium,Downgrade,Online Browse,Customer
+CHG001622,CUST02932,2024-02-24,Basic,Premium,Upgrade,,System
+CHG001623,CUST02932,2023-09-14,Premium,Enterprise,Upgrade,Agent Recommendation,System
+CHG001624,CUST02933,2024-02-24,Standard,Basic,Downgrade,Better Value,Agent
+CHG001625,CUST02938,2021-12-22,Basic,Premium,Upgrade,Promotion Offer,Customer
+CHG001626,CUST02939,2023-01-09,Enterprise,Standard,Downgrade,Promotion Offer,System
+CHG001627,CUST02942,2022-04-08,Enterprise,Basic,Downgrade,Promotion Offer,System
+CHG001628,CUST02944,2023-05-24,Premium,Enterprise,Upgrade,Better Value,Agent
+CHG001629,CUST02944,2023-07-06,Enterprise,Standard,Downgrade,Agent Recommendation,Customer
+CHG001630,CUST02947,2023-08-02,Standard,Enterprise,Upgrade,Better Value,Agent
+CHG001631,CUST02951,2021-08-21,Enterprise,Premium,Downgrade,,Agent
+CHG001632,CUST02951,2022-08-07,Premium,Standard,Downgrade,Promotion Offer,Agent
+CHG001633,CUST02952,2023-05-30,Basic,Enterprise,Upgrade,Better Value,Agent
+CHG001634,CUST02953,2022-01-25,Standard,Enterprise,Upgrade,Too Expensive,Customer
+CHG001635,CUST02957,2023-05-23,Enterprise,Standard,Downgrade,Promotion Offer,Agent
+CHG001636,CUST02959,2022-05-27,Premium,Standard,Downgrade,Usage Needs,System
+CHG001637,CUST02959,2023-03-19,Standard,Enterprise,Upgrade,Usage Needs,Customer
+CHG001638,CUST02959,2022-03-14,Enterprise,Basic,Downgrade,Online Browse,Customer
+CHG001639,CUST02961,2022-07-14,Premium,Enterprise,Upgrade,Online Browse,Customer
+CHG001640,CUST02964,2023-04-15,Enterprise,Premium,Downgrade,Usage Needs,System
+CHG001641,CUST02965,2023-01-30,Standard,Enterprise,Upgrade,Online Browse,Customer
+CHG001642,CUST02970,2022-06-28,Standard,Basic,Downgrade,Too Expensive,System
+CHG001643,CUST02970,2023-04-15,Basic,Enterprise,Upgrade,Too Expensive,Agent
+CHG001644,CUST02971,2022-07-25,Basic,Premium,Upgrade,Better Value,Agent
+CHG001645,CUST02974,2023-07-24,Basic,Premium,Upgrade,Usage Needs,System
+CHG001646,CUST02974,2023-07-22,Premium,Standard,Downgrade,Online Browse,System
+CHG001647,CUST02975,2021-06-04,Enterprise,Basic,Downgrade,Promotion Offer,Customer
+CHG001648,CUST02975,2022-07-08,Basic,Enterprise,Upgrade,Online Browse,System
+CHG001649,CUST02980,2024-03-13,Enterprise,Premium,Downgrade,,Customer
+CHG001650,CUST02980,2023-10-14,Premium,Standard,Downgrade,Online Browse,Customer
+CHG001651,CUST02981,2023-05-07,Enterprise,Basic,Downgrade,Better Value,System
+CHG001652,CUST02983,2022-11-05,Standard,Premium,Upgrade,,System
+CHG001653,CUST02985,2022-04-30,Basic,Standard,Upgrade,Better Value,Agent
+CHG001654,CUST02996,2022-03-03,Standard,Premium,Upgrade,Usage Needs,Agent
+CHG001655,CUST02997,2023-05-06,Premium,Basic,Downgrade,,Customer
